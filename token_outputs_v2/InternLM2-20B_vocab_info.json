@@ -1,0 +1,9 @@
+{
+  "model_name": "InternLM2-20B",
+  "repo_id": "internlm/internlm2-20b",
+  "vocab_size": 92544,
+  "full_vocab_extracted": 92544,
+  "tokenizer_class": "TokenizersBackend",
+  "total_corpus_tokens": 54587,
+  "unique_corpus_tokens": 11984
+}

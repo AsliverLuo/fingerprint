@@ -1,0 +1,2944 @@
+=== CATEGORY: Common English Text ===
+
+[Wikipedia - Artificial intelligence]
+Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.
+
+High-profile applications of AI include advanced web search engines (e.g., Google Search); recommendation systems (used by YouTube, Amazon, and Netflix); virtual assistants (e.g., Google Assistant, Siri, and Alexa); autonomous vehicles (e.g., Waymo); generative and creative tools (e.g., language models and AI art); and superhuman play and analysis in strategy games (e.g., chess and Go). However, many AI applications are not perceived as AI: "A lot of cutting edge AI has filtered into general applications, often without being called AI because once something becomes useful enough and common enough it's not labeled AI anymore."
+
+[Wikipedia - Machine learning]
+Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus perform tasks without explicit instructions. Within a subdiscipline of machine learning, advances in the field of deep learning have allowed neural networks, a class of statistical algorithms, to surpass many previous machine learning approaches in performance.
+
+Statistics and mathematical optimisation (mathematical programming) methods compose the foundations of machine learning. Data mining is a related field of study, focusing on exploratory data analysis (EDA) through unsupervised learning.
+
+From a theoretical viewpoint, probably approximately correct learning provides a mathematical and statistical framework for describing machine learning. Most traditional machine learning and deep learning algorithms can be described as empirical risk minimisation under this framework.
+
+[Wikipedia - Solar System]
+The Solar System is the gravitationally bound system of the Sun and the masses that orbit it, most prominently its eight planets, of which Earth is one. The system formed about 4.6 billion years ago when a dense region of a molecular cloud collapsed, creating the Sun and a protoplanetary disc from which the orbiting bodies assembled.
+
+The Sun accounts for 99.86% of the Solar System's total mass. Inside the Sun's core, hydrogen is fused into helium, releasing energy that is emitted through the Sun's photosphere. This creates the heliosphere and a decreasing temperature gradient across the Solar System.
+
+The next most massive objects of the system are the eight planets, which by definition dominate the orbits they occupy. Closest to the Sun in order of increasing distance are the terrestrial planets – Mercury, Venus, Earth and Mars. These are the planets of the inner Solar System. Earth and Mars are the only planets that orbit within the Sun's habitable zone, in which sunlight can keep surface water liquid under atmospheric pressure. Beyond the frost line at about five astronomical units (AU),[d] are the planets of the outer Solar System: two gas giants – Jupiter and Saturn – and two ice giants – Uranus and Neptune. Jupiter and Saturn possess nearly 90% of the non-stellar mass of the Solar System.
+
+[Wikipedia - World War II]
+World War II,[b] or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries participated. Tanks and aircraft played major roles, the latter enabling the strategic bombing of cities and delivery of the only nuclear weapons used in war. World War II was the deadliest conflict in history, causing the death of 60 to 75 million people. Millions died in genocides, including the Holocaust, and by massacres, starvation, and disease. After the Allied victory, Germany, Austria, Japan, and Korea were occupied, and German and Japanese leaders were tried for war crimes.
+
+The causes of World War II included unresolved tensions in the aftermath of World War I, and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War, the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland. World War II is generally considered to have begun on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between Germany and the Soviet Union under the Molotov–Ribbentrop Pact. In 1940, the Soviet Union annexed the Baltic states and parts of Finland and Romania, while Germany conquered Norway, Denmark, Belgium, Luxembourg, and the Netherlands. After the fall of France in June 1940, the war continued mainly between Germany, now assisted by Fascist Italy, and the British Empire/British Commonwealth, with fighting in the Balkans, Mediterranean, and Middle East, East Africa, the aerial Battle of Britain and the Blitz, and the naval Battle of the Atlantic. By mid-1941, Yugoslavia and Greece had also been defeated by Axis countries. In June 1941, Germany invaded the Soviet Union, opening the Eastern Front.
+
+In December 1941, Japan attacked American and British territories in Asia and the Pacific, including Pearl Harbor in Hawaii, leading the United States to enter the war against the Axis. Japan conquered much of coastal China and Southeast Asia, but its advances in the Pacific were halted in June 1942 at the Battle of Midway. In early 1943, Axis forces were defeated in North Africa and at Stalingrad in the Soviet Union. An Allied invasion of Italy in July resulted in the fall of its fascist regime, and Allied offensives in the Pacific and the Soviet Union forced the Axis to retreat on all fronts. In 1944, the Western Allies invaded France at Normandy, and the Soviet Union advanced into Central Europe. During the same period, Japan suffered major setbacks, including the crippling of its navy by the United States, the loss of key Western Pacific islands, and defeats in South-Central China and Burma.
+
+[Wikipedia - Renaissance]
+The Renaissance (UK: /rɪˈneɪsəns/ rin-AY-sənss, US: /ˈrɛnəsɑːns/ ⓘ REN-ə-sahnss)[a] is a European period of history and cultural movement, very roughly defined as covering the 14th through 17th centuries, though sometimes more narrowly defined for instance as only covering the 15th through 16th centuries. It marked the transition from the Middle Ages to modernity and was characterized by the European rediscovery and revival of the literary, philosophical, and artistic achievements of classical antiquity. Associated with great social change in most fields and disciplines, including art, architecture, politics, literature, exploration and science, the Renaissance was first centered in the Republic of Florence, then spread to the rest of Italy and later throughout Europe. The term rinascita ('rebirth') first appeared in Lives of the Artists (c. 1550) by Giorgio Vasari, while the corresponding French word renaissance was adopted into English as the term for this period during the 1830s.[b]
+
+The Renaissance's intellectual basis was founded in its version of humanism, derived from the concept of Roman humanitas and the rediscovery of classical Greek philosophy, such as that of Protagoras, who said that "man is the measure of all things". Although the invention of metal movable type sped the dissemination of ideas from the later 15th century, the changes of the Renaissance were not uniform across Europe: the first traces appear in Italy as early as the late 13th century, in particular with the writings of Dante and the paintings of Giotto.
+
+[Wikipedia - Photosynthesis]
+Photosynthesis (/ˌfoʊtəˈsɪnθəsɪs/ FOH-tə-SINTH-ə-sis) is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy — typically from sunlight — into the chemical energy necessary to fuel their metabolism. The term photosynthesis usually refers to oxygenic photosynthesis, a process that releases oxygen as a byproduct of water splitting. Photosynthetic organisms store the converted chemical energy within the bonds of intracellular organic compounds (complex compounds containing carbon), typically carbohydrates like sugars (mainly glucose, fructose and sucrose), starches, phytoglycogen and cellulose. When needing to use this stored energy, an organism's cells then metabolize the organic compounds through cellular respiration. Photosynthesis plays a critical role in producing and maintaining the oxygen content of the Earth's atmosphere, and it supplies most of the biological energy necessary for complex life on Earth.
+
+Some organisms also perform anoxygenic photosynthesis, which does not produce oxygen. Some bacteria (e.g. purple bacteria) use bacteriochlorophyll to split hydrogen sulfide as a reductant instead of water, releasing sulfur instead of oxygen, which was a dominant form of photosynthesis in the euxinic Canfield oceans during the Boring Billion. Archaea such as Halobacterium also perform a type of non-carbon-fixing anoxygenic photosynthesis, where the simpler photopigment retinal and its microbial rhodopsin derivatives are used to absorb green light and produce a proton (hydron) gradient across the cell membrane, and the subsequent ion movement powers transmembrane proton pumps to directly synthesize adenosine triphosphate (ATP), the "energy currency" of cells. Such archaeal photosynthesis might have been the earliest form of photosynthesis that evolved on Earth, as far back as the Paleoarchean, preceding that of cyanobacteria (see Purple Earth hypothesis).
+
+While the details may differ between species, the process always begins when light energy is absorbed by the reaction centers, proteins that contain photosynthetic pigments or chromophores. In plants, these pigments are chlorophylls (a porphyrin derivative that absorbs the red and blue spectra of light, thus reflecting green) held inside chloroplasts, abundant in leaf cells. In cyanobacteria, they are embedded in the plasma membrane. In these light-dependent reactions, some energy is used to strip electrons from suitable substances, such as water, producing oxygen gas. The hydrogen freed by the splitting of water is used in the creation of two important molecules that participate in energetic processes: reduced nicotinamide adenine dinucleotide phosphate (NADPH) and ATP.
+
+[Wikipedia - Quantum mechanics]
+Quantum mechanics is the fundamental physical theory that describes the behavior of matter and of light; its unusual characteristics typically occur at and below the scale of atoms.: 1.1  It is the foundation of all quantum physics, which includes quantum chemistry, quantum biology, quantum field theory, quantum technology, and quantum information science.
+
+Quantum mechanics can describe many systems that classical physics cannot. Classical physics can describe many aspects of nature at an ordinary (macroscopic and (optical) microscopic) scale, but is not sufficient for describing them at very small submicroscopic (atomic and subatomic) scales. Classical mechanics can be derived from quantum mechanics as an approximation that is valid at ordinary scales.
+
+Quantum systems have bound states that are quantized to discrete values of energy, momentum, angular momentum, and other quantities, in contrast to classical systems where these quantities can be measured continuously. Measurements of quantum systems show characteristics of both particles and waves (wave–particle duality), and there are limits to how accurately the value of a physical quantity can be predicted prior to its measurement, given a complete set of initial conditions (the uncertainty principle).
+
+Quantum mechanics arose gradually from theories to explain observations that could not be reconciled with classical physics, such as Max Planck's solution in 1900 to the black-body radiation problem, and the correspondence between energy and frequency in Albert Einstein's 1905 paper, which explained the photoelectric effect. These early attempts to understand microscopic phenomena, now known as the "old quantum theory", led to the full development of quantum mechanics in the mid-1920s by Niels Bohr, Erwin Schrödinger, Werner Heisenberg, Max Born, Paul Dirac and others. The modern theory is formulated in various specially developed mathematical formalisms. In one of them, a mathematical entity called the wave function provides information, in the form of probability amplitudes, about what measurements of a particle's energy, momentum, and other physical properties may yield.
+
+[Wikipedia - Climate change]
+Present-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. Climate change in a broader sense also includes previous long-term changes to Earth's climate. The modern-day rise in global temperatures is driven by human activities, especially fossil fuel (coal, oil and natural gas) burning since the Industrial Revolution. Fossil fuel use, deforestation, and some agricultural and industrial practices release greenhouse gases. These gases absorb some of the heat that the Earth radiates after it warms from sunlight, warming the lower atmosphere. Earth's atmosphere now has roughly 50% more carbon dioxide, the main gas driving global warming, than it did at the end of the pre-industrial era, reaching levels not seen for millions of years.
+
+Climate change has an increasingly large impact on the environment. Deserts are expanding, while heat waves and wildfires are becoming more common. Amplified warming in the Arctic has contributed to thawing permafrost, retreat of glaciers and sea ice decline. Higher temperatures are also causing more intense storms, droughts, and other weather extremes. Rapid environmental change in mountains, coral reefs, and the Arctic is forcing many species to relocate or become extinct. Even if efforts to minimize future warming are successful, some effects will continue for centuries. These include ocean heating, ocean acidification and sea level rise.
+
+Climate change threatens people with increased flooding, extreme heat, increased food and water scarcity, more disease, and economic loss. Human migration and conflict can also be a result. The World Health Organization calls climate change one of the biggest threats to global health in the 21st century. Societies and ecosystems will experience more severe risks without action to limit warming. Adapting to climate change through efforts like flood control measures or drought-resistant crops partially reduces climate change risks, although some limits to adaptation have already been reached. Poorer communities are responsible for a small share of global emissions, yet have the least ability to adapt and are most vulnerable to climate change.
+
+[Wikipedia - DNA]
+Deoxyribonucleic acid (pronunciationⓘ; DNA) is a polymer composed of two polynucleotide chains that coil around each other to form a double helix. The polymer carries genetic instructions for the development, functioning, growth and reproduction of all known organisms and many viruses. DNA and ribonucleic acid (RNA) are nucleic acids. Alongside proteins, lipids and complex carbohydrates (polysaccharides), nucleic acids are one of the four major types of macromolecules that are essential for all known forms of life.
+
+The two DNA strands are known as polynucleotides as they are composed of simpler monomeric units called nucleotides. Each nucleotide is composed of one of four nitrogen-containing nucleobases (cytosine [C], guanine [G], adenine [A] or thymine [T]), a sugar called deoxyribose, and a phosphate group. The nucleotides are joined to one another in a chain by covalent bonds (known as the phosphodiester linkage) between the sugar of one nucleotide and the phosphate of the next, resulting in an alternating sugar-phosphate backbone. The nitrogenous bases of the two separate polynucleotide strands are bound together, according to base pairing rules (A with T and C with G), with hydrogen bonds to make double-stranded DNA. The complementary nitrogenous bases are divided into two groups, the single-ringed pyrimidines and the double-ringed purines. In DNA, the pyrimidines are thymine and cytosine; the purines are adenine and guanine.
+
+[Wikipedia - Olympic Games]
+The modern Olympic Games (Olympics; French: Jeux olympiques)[a] are the world's preeminent international sporting events. They feature summer and winter sports events in which thousands of athletes from around the world participate in a variety of athletic competitions. The Olympic Games, open to both amateur and professional athletes, involve more than 200 teams, each team representing a sovereign state or territory. The Games often, but not always, substitute for any world championships during the year in which they take place. The Olympics are staged every four years. Since 1994, they have alternated between the Summer and Winter Olympics every two years during the four-year Olympiad.
+
+Their creation was inspired by the ancient Olympic Games, held in Olympia, Greece, from the 8th century BC to the 4th century AD. Baron Pierre de Coubertin founded the International Olympic Committee (IOC) in 1894, leading to the first modern Games in Athens in 1896. The IOC is the governing body of the Olympic Movement, which encompasses all entities and individuals involved in the Olympic Games. The Olympic Charter defines their structure and authority.
+
+The evolution of the Olympic Movement during the 20th and 21st centuries has resulted in numerous changes to the Olympic Games. Some of these adjustments include the creation of the Winter Olympic Games for snow and ice sports, the Paralympic Games for athletes with disabilities, the Youth Olympic Games for athletes aged 14 to 18, the five Continental Games (Pan American, African, Asian, European, and Pacific), and the World Games for sports that are not contested in the Olympic Games. The IOC also endorses the Deaflympics and the Special Olympics. The IOC has adapted to a variety of economic, political, and technological advancements. The abuse of amateur rules prompted the IOC to shift away from pure amateurism, as envisioned by Coubertin, to the acceptance of professional athletes participating at the Games. The growing importance of mass media has created the issue of corporate sponsorship and general commercialisation of the Games. World Wars I and II led to the cancellation of the 1916, 1940, and 1944 Olympics; large-scale boycotts during the Cold War limited participation in the 1980 and 1984 Olympics; and the 2020 Olympics were postponed until 2021 because of the COVID-19 restrictions.
+
+[Wikipedia - Shakespeare]
+William Shakespeare[a] (c. 23 April 1564[b] – 23 April 1616)[c] was an English playwright, poet and actor. He is widely regarded as the greatest writer in the English language and the world's pre-eminent dramatist. He is often called England's national poet and the "Bard of Avon" or simply "the Bard". His extant works, including collaborations, consist of some 39 plays, 154 sonnets, three long narrative poems and a few other verses, some of uncertain authorship. His plays have been translated into every major living language and are performed more often than those of any other playwright. Shakespeare remains arguably the most influential writer in the English language, and his works continue to be studied and reinterpreted.
+
+Shakespeare was born and raised in Stratford-upon-Avon, Warwickshire. At the age of 18, he married Anne Hathaway, with whom he had three children: Susanna, and twins Hamnet and Judith. Sometime between 1585 and 1592 he began a successful career in London as an actor, writer, and part-owner ("sharer") of a playing company called the Lord Chamberlain's Men, later known as the King's Men after the ascension of King James VI of Scotland to the English throne. At age 49 (around 1613) he appears to have retired to Stratford, where he died three years later. Few records of Shakespeare's private life survive; this has stimulated considerable speculation about such matters as his physical appearance, his sexuality, his religious beliefs and even certain fringe theories as to whether the works attributed to him were written by others.
+
+[Wikipedia - Internet]
+The Internet (or internet)[a] is the global system of interconnected computer networks that uses the Internet protocol suite (TCP/IP)[b] to communicate between networks and devices. It is a network of networks that comprises private, public, academic, business, and government networks of local to global scope, linked by electronic, wireless, and optical networking technologies. The Internet carries a vast range of information services and resources, such as the interlinked hypertext documents and applications of the World Wide Web (WWW), electronic mail, discussion groups, internet telephony, streaming media and file sharing.
+
+Most traditional communication media, including telephone, radio, television, paper mail, newspapers, and print publishing, have been transformed by the Internet, giving rise to new media such as email, online music, digital newspapers, news aggregators, and audio and video streaming websites. The Internet has enabled and accelerated new forms of personal interaction through instant messaging, Internet forums, and social networking services. Online shopping has also grown to occupy a significant market across industries, enabling firms to extend brick and mortar presences to serve larger markets. Business-to-business and financial services on the Internet affect supply chains across entire industries.
+
+[Wikipedia - Biodiversity]
+Biodiversity is the variability of life on Earth. It can be measured on various levels, for example, genetic variability, species diversity, ecosystem diversity and phylogenetic diversity. Diversity is not distributed evenly on Earth—it is greater in the tropics as a result of the warm climate and high primary productivity in the region near the equator. Tropical forest ecosystems cover less than one-fifth of Earth's terrestrial area and contain about 50% of the world's species. There are latitudinal gradients in species diversity for both marine and terrestrial taxa.
+
+Since life began on Earth, six  major mass extinctions and several minor events have led to large and sudden drops in biodiversity. The Phanerozoic aeon (the last 540 million years) marked a rapid growth in biodiversity via the Cambrian explosion. In this period, the majority of multicellular phyla first appeared. The next 400 million years included repeated, massive biodiversity losses. Those events have been classified as mass extinction events. In the Carboniferous, rainforest collapse may have led to a great loss of plant and animal life. The Permian–Triassic extinction event, 251 million years ago, was the worst; vertebrate recovery took 30 million years.
+
+[Wikipedia - Human brain]
+The human brain is the central organ of the nervous system, and with the spinal cord, comprises the central nervous system. It consists of the cerebrum, the brainstem and the cerebellum. The brain controls most of the activities of the body, processing, integrating, and coordinating the information it receives from the sensory nervous system. The brain integrates sensory information and coordinates instructions sent to the rest of the body.
+
+The cerebrum, the largest part of the human brain, consists of two cerebral hemispheres. Each hemisphere has an inner core composed of white matter, and an outer surface – the cerebral cortex – composed of grey matter. The cortex has an outer layer, the neocortex, and an inner allocortex. The neocortex is made up of six neuronal layers, while the allocortex has three or four. Each hemisphere is divided into four lobes – the frontal, parietal, temporal, and occipital lobes. The frontal lobe is associated with executive functions including self-control, planning, reasoning, and abstract thought, while the occipital lobe is dedicated to vision. Within each lobe, cortical areas are associated with specific functions, such as the sensory, motor, and association regions. Although the left and right hemispheres are broadly similar in shape and function, some functions are associated with one side, such as language in the left and visual-spatial ability in the right. The hemispheres are connected by commissural nerve tracts, the largest being the corpus callosum.
+
+[Wikipedia - Democracy]
+Democracy (from Ancient Greek: δημοκρατία, romanized: dēmokratía, from dēmos 'people' and krátos 'rule') is a form of government in which political power is vested in the people or the population of a state. Under a minimalist definition of democracy, rulers are elected through competitive elections while more expansive or maximalist definitions link democracy to guarantees of civil liberties and human rights in addition to competitive elections.
+
+In a direct democracy, the people have the direct authority to deliberate and decide legislation. In a representative democracy, the people choose governing officials through elections to do so. The definition of "the people" and the ways authority is shared among them or delegated by them have changed over time and at varying rates in different countries. Features of democracy often include freedom of assembly, association, personal property, freedom of religion and speech, citizenship, consent of the governed, voting rights, freedom from unwarranted governmental deprivation of the right to life and liberty, and minority rights.
+
+The notion of democracy has evolved considerably over time. Throughout history, one can find evidence of direct democracy, in which communities make decisions through popular assembly. Today, the dominant form of democracy is representative democracy, where citizens elect government officials to govern on their behalf such as in a parliamentary or presidential democracy. In the common variant of liberal democracy, the powers of the majority are exercised within the framework of a representative democracy, but a constitution and supreme court limit the majority and protect the minority—usually through securing the enjoyment by all of certain individual rights, such as freedom of speech or freedom of association.
+
+[Wikipedia - Vaccination]
+Vaccination is the administration of a vaccine to help the immune system develop immunity from a disease. Vaccines contain a microorganism or virus in a weakened, live or killed state, or proteins or toxins from the organism. In stimulating the body's adaptive immunity, they help prevent sickness from an infectious disease. When a sufficiently large percentage of a population has been vaccinated, herd immunity results. Herd immunity protects those who may be immunocompromised and cannot get a vaccine because even a weakened version would harm them.
+
+The effectiveness of vaccination has been widely studied and verified. Vaccination is the most effective method of preventing infectious diseases; widespread immunity due to vaccination is largely responsible for the worldwide eradication of smallpox and the elimination of diseases such as polio and tetanus from much of the world. According to the World Health Organization (WHO), vaccination prevents 3.5–5 million deaths per year. A WHO-funded study by The Lancet estimates that, during the 50-year period starting in 1974, vaccination prevented 154 million deaths, including 146 million among children under age 5. However, some diseases have seen rising cases due to relatively low vaccination rates attributable partly to vaccine hesitancy.
+
+[Wikipedia - Black hole]
+A black hole is an astronomical body so compact that its gravity prevents anything, including light, from escaping. Albert Einstein's theory of general relativity, which describes gravitation as the curvature of spacetime, predicts that any sufficiently compact mass will form a black hole. The boundary of no escape is called the event horizon. In general relativity, crossing a black hole's event horizon seals an object's fate but produces no locally detectable change. General relativity also predicts that every black hole should have a central singularity, where the curvature of spacetime is infinite.
+
+Objects whose gravitational fields are too strong for light to escape were first considered in the 18th century. In 1916, the first solution of general relativity that would characterise a black hole was found. By the late 1950s, this solution began to be interpreted physically as a region of space from which nothing can escape. Black holes were long considered a mathematical curiosity; it was not until the 1960s that theoretical work showed they were a generic prediction of general relativity. The first widely-accepted black hole was Cygnus X-1, identified by several researchers independently in 1971.
+
+Black holes typically form when very massive stars collapse at the end of their life cycle. After a black hole has formed, it can grow by absorbing mass from its surroundings. Supermassive black holes of millions of solar masses may form by absorbing stars and merging with other black holes, or via direct collapse of gas clouds. There is consensus that supermassive black holes exist in the centres of most galaxies.
+
+[Wikipedia - Antibiotic]
+An antibiotic is a type of antimicrobial substance active against bacteria. It is the most important type of antibacterial agent for fighting bacterial infections, and antibiotic medications are widely used in the treatment and prevention of such infections. They may either kill or inhibit the growth of bacteria. A limited number of antibiotics also possess antiprotozoal activity. Antibiotics are not effective against viruses such as the ones which cause the common cold or influenza. Drugs which inhibit growth of viruses are termed antiviral drugs or antivirals. Antibiotics are also not effective against fungi. Drugs which inhibit growth of fungi are called antifungal drugs.
+
+Sometimes, the term antibiotic—literally "opposing life", from the Greek roots ἀντι anti, "against" and βίος bios, "life"—is broadly used to refer to any substance used against microbes, but in the usual medical usage, antibiotics (such as penicillin) are those produced naturally (by one microorganism fighting another), whereas non-antibiotic antibacterials (such as sulfonamides and antiseptics) are fully synthetic. However, both classes have the same effect of killing or preventing the growth of microorganisms, and both are included in antimicrobial chemotherapy. "Antibacterials" include bactericides, bacteriostatics, antibacterial soaps, and chemical disinfectants, whereas antibiotics are an important class of antibacterials used more specifically in medicine and sometimes in livestock feed.
+
+The earliest use of antibiotics was found in northern Sudan, where ancient Sudanese societies as early as 350–550 CE were systematically consuming antibiotics as part of their diet. Chemical analyses of Nubian skeletons show consistent, high levels of tetracycline, a powerful antibiotic. Researchers believe they were brewing beverages from grain fermented with Streptomyces, a bacterium that naturally produces tetracycline. This intentional routine use of antibiotics marks a foundational moment in medical history.
+
+[Wikipedia - Evolution]
+Evolution is the change in the heritable characteristics of biological populations over successive generations. It occurs when evolutionary processes such as genetic drift and natural selection act on genetic variation, resulting in certain characteristics becoming more or less common within a population over successive generations. The process of evolution has given rise to biodiversity at every level of biological organisation.
+
+The scientific theory of evolution by natural selection was conceived independently by two British naturalists, Charles Darwin and Alfred Russel Wallace, in the mid-19th century as an explanation for why organisms are adapted to their physical and biological environments. The theory was first set out in detail in Darwin's book On the Origin of Species. Evolution by natural selection is established by observable facts about living organisms: (1) more offspring are often produced than can possibly survive; (2) traits vary among individuals with respect to their morphology, physiology, and behaviour; (3) different traits confer different rates of survival and reproduction (differential fitness); and (4) traits can be passed from generation to generation (heritability of fitness). In successive generations, members of a population are therefore more likely to be replaced by the offspring of parents with favourable characteristics for that environment.
+
+In the early 20th century, competing ideas of evolution were refuted and evolution was combined with Mendelian inheritance and population genetics to give rise to modern evolutionary theory. In this synthesis the basis for heredity is in DNA molecules that pass information from generation to generation. The processes that change DNA in a population include natural selection, genetic drift, mutation, and gene flow.
+
+[Wikipedia - Programming language]
+Execution of a program requires an implementation. There are two main approaches for implementing a programming language – compilation, where programs are compiled ahead-of-time to machine code, and interpretation, where programs are directly executed. In addition to these two extremes, some implementations use hybrid approaches such as just-in-time compilation and bytecode interpreters.
+
+The design of programming languages has been strongly influenced by computer architecture, with most imperative languages designed around the ubiquitous von Neumann architecture. While early programming languages were closely tied to the hardware, modern languages often hide hardware details via abstraction in an effort to enable better software with less effort.
+
+[Gutenberg - Alice in Wonderland]
+There was a table set out under a tree in front of the house, and the
+March Hare and the Hatter were having tea at it: a Dormouse was sitting
+between them, fast asleep, and the other two were using it as a
+cushion, resting their elbows on it, and talking over its head. “Very
+uncomfortable for the Dormouse,” thought Alice; “only, as it’s asleep,
+I suppose it doesn’t mind.”
+
+The table was a large one, but the three were all crowded together at
+one corner of it: “No room! No room!” they cried out when they saw
+Alice coming. “There’s _plenty_ of room!” said Alice indignantly, and
+she sat down in a large arm-chair at one end of the table.
+
+“Have some wine,” the March Hare said in an encouraging tone.
+
+Alice looked all round the table, but there was nothing on it but tea.
+“I don’t see any wine,” she remarked.
+
+“There isn’t any,” said the March Hare.
+
+“Then it wasn’t very civil of you to offer it,” said Alice angrily.
+
+“It wasn’t very civil of you to sit down without being invited,” said
+the March Hare.
+
+“I didn’t know it was _your_ table,” said Alice; “it’s laid for a great
+many more than three.”
+
+“Your hair wants cutting,” said the Hatter. He had been looking at
+Alice for some time with great curiosity, and this was his first
+speech.
+
+“You should learn not to make personal remarks,” Alice said with some
+severity; “it’s very rude.”
+
+The Hatter opened his eyes very wide on hearing this; but all he _said_
+was, “Why is a raven like a writing-desk?”
+
+“Come, we shall have some fun now!” thought Alice. “I’m glad they’ve
+begun asking riddles.—I believe I can guess that,” she added aloud.
+
+“Do you mean that you think you can find out the answer to it?” said
+the March Hare.
+
+[Gutenberg - Pride and Prejudice]
+This was spoken jestingly, but it appeared to her so just a picture of
+Mr. Darcy, that she would not trust herself with an answer; and,
+therefore, abruptly changing the conversation, talked on indifferent
+matters till they reached the Parsonage. There, shut into her own room,
+as soon as their visitor left them, she could think without interruption
+of all that she had heard. It was not to be supposed that any other
+people could be meant than those with whom she was connected. There
+could not exist in the world _two_ men over whom Mr. Darcy could have
+such boundless influence. That he had been concerned in the measures
+taken to separate Mr. Bingley and Jane, she had never doubted; but she
+had always attributed to Miss Bingley the principal design and
+arrangement of them. If his own vanity, however, did not mislead him,
+_he_ was the cause--his pride and caprice were the cause--of all that
+Jane had suffered, and still continued to suffer. He had ruined for a
+while every hope of happiness for the most affectionate, generous heart
+in the world; and no one could say how lasting an evil he might have
+inflicted.
+
+“There were some very strong objections against the lady,” were Colonel
+Fitzwilliam’s words; and these strong objections probably were, her
+having one uncle who was a country attorney, and another who was in
+business in London.
+
+“To Jane herself,” she exclaimed, “there could be no possibility of
+objection,--all loveliness and goodness as she is! Her understanding
+excellent, her mind improved, and her manners captivating. Neither could
+anything be urged against my father, who, though with some
+peculiarities, has abilities which Mr. Darcy himself need not disdain,
+and respectability which he will probably never reach.” When she thought
+of her mother, indeed, her confidence gave way a little; but she would
+not allow that any objections _there_ had material weight with Mr.
+Darcy, whose pride, she was convinced, would receive a deeper wound from
+the want of importance in his friend’s connections than from their want
+of sense; and she was quite decided, at last, that he had been partly
+governed by this worst kind of pride, and partly by the wish of
+retaining Mr. Bingley for his sister.
+
+[Gutenberg - Frankenstein]
+“The book from which Felix instructed Safie was Volney’s _Ruins
+of Empires_. I should not have understood the purport of this book had not
+Felix, in reading it, given very minute explanations. He had chosen this
+work, he said, because the declamatory style was framed in imitation of the
+Eastern authors. Through this work I obtained a cursory knowledge of history
+and a view of the several empires at present existing in the world; it gave
+me an insight into the manners, governments, and religions of the different
+nations of the earth. I heard of the slothful Asiatics, of the stupendous
+genius and mental activity of the Grecians, of the wars and wonderful virtue
+of the early Romans—of their subsequent degenerating—of the
+decline of that mighty empire, of chivalry, Christianity, and kings. I heard
+of the discovery of the American hemisphere and wept with Safie over the
+hapless fate of its original inhabitants.
+
+“These wonderful narrations inspired me with strange feelings. Was
+man, indeed, at once so powerful, so virtuous and magnificent, yet so
+vicious and base? He appeared at one time a mere scion of the evil
+principle and at another as all that can be conceived of noble and
+godlike. To be a great and virtuous man appeared the highest honour
+that can befall a sensitive being; to be base and vicious, as many on
+record have been, appeared the lowest degradation, a condition more
+abject than that of the blind mole or harmless worm. For a long time I
+could not conceive how one man could go forth to murder his fellow, or
+even why there were laws and governments; but when I heard details of
+vice and bloodshed, my wonder ceased and I turned away with disgust and
+loathing.
+
+“Every conversation of the cottagers now opened new wonders to me.
+While I listened to the instructions which Felix bestowed upon the
+Arabian, the strange system of human society was explained to me. I
+heard of the division of property, of immense wealth and squalid
+poverty, of rank, descent, and noble blood.
+
+[Gutenberg - Sherlock Holmes]
+red silk, but
+was a good deal discoloured. There was no maker’s name; but, as Holmes
+had remarked, the initials “H. B.” were scrawled upon one side. It was
+pierced in the brim for a hat-securer, but the elastic was missing. For
+the rest, it was cracked, exceedingly dusty, and spotted in several
+places, although there seemed to have been some attempt to hide the
+discoloured patches by smearing them with ink.
+
+“I can see nothing,” said I, handing it back to my friend.
+
+“On the contrary, Watson, you can see everything. You fail, however, to
+reason from what you see. You are too timid in drawing your
+inferences.”
+
+“Then, pray tell me what it is that you can infer from this hat?”
+
+He picked it up and gazed at it in the peculiar introspective fashion
+which was characteristic of him. “It is perhaps less suggestive than it
+might have been,” he remarked, “and yet there are a few inferences
+which are very distinct, and a few others which represent at least a
+strong balance of probability. That the man was highly intellectual is
+of course obvious upon the face of it, and also that he was fairly
+well-to-do within the last three years, although he has now fallen upon
+evil days. He had foresight, but has less now than formerly, pointing
+to a moral retrogression, which, when taken with the decline of his
+fortunes, seems to indicate some evil influence, probably drink, at
+work upon him. This may account also for the obvious fact that his wife
+has ceased to love him.”
+
+“My dear Holmes!”
+
+“He has, however, retained some degree of self-respect,” he continued,
+disregarding my remonstrance. “He is a man who leads a sedentary life,
+goes out little, is out of training entirely, is middle-aged, has
+grizzled hair which he has had cut within the last few days, and which
+he anoints with lime-cream. These are the more patent facts which are
+to be deduced from his hat. Also, by the way, that it is extremely
+improbable that he has gas laid on in his house.”
+
+“You are certainly joking, Holmes.”
+
+“Not in the least. Is it possible that even now, when I give you these
+results, you are unable to see how they are attained?”
+
+“I have no doubt that I am very stupid, but I must confess that I am
+unable to follow you. For example, how did you deduce that this man was
+intellectual?”
+
+For answer Holmes clapped the hat upon his head. It came right over the
+forehead and settled upon the bridge of his nose. “It is a question of
+cubic capacity,” said he; “a man with so large a brain must have
+something in it.”
+
+“The decline of his fortunes, then?”
+
+“This hat is three years old. These flat brims curled at the edge came
+in then. It is a hat of the very best quality. Look at the band of
+ribbed silk and the excellent lining. If this man could afford to buy
+so expensive a hat three years ago, and has had no hat since, then he
+has assuredly gone down in the world.”
+
+“Well, that is clear enough, certainly. But how about the foresight and
+the moral retrogression?”
+
+Sherlock Holmes laughed. “Here is the foresight,” said he putting his
+finger upon the little disc and loop of the hat-securer. “They are
+never sold upon hats. If this man ordered one, it is a sign of a
+certain amount of foresight, since he went out of his way to take this
+precaution against the wind. But since we see that he has broken the
+elastic and has not troubled to replace it, it is obvious that he has
+less foresight now than formerly, which is a distinc
+
+[Gutenberg - A Tale of Two Cities]
+All things, however, were in their places; all was quiet; and he lay
+asleep, his white hair picturesque on the untroubled pillow, and his
+hands lying quiet on the coverlet. She put her needless candle in the
+shadow at a distance, crept up to his bed, and put her lips to his;
+then, leaned over him, and looked at him.
+
+Into his handsome face, the bitter waters of captivity had worn; but, he
+covered up their tracks with a determination so strong, that he held the
+mastery of them even in his sleep. A more remarkable face in its quiet,
+resolute, and guarded struggle with an unseen assailant, was not to be
+beheld in all the wide dominions of sleep, that night.
+
+She timidly laid her hand on his dear breast, and put up a prayer that
+she might ever be as true to him as her love aspired to be, and as his
+sorrows deserved. Then, she withdrew her hand, and kissed his lips once
+more, and went away. So, the sunrise came, and the shadows of the leaves
+of the plane-tree moved upon his face, as softly as her lips had moved
+in praying for him.
+
+CHAPTER XVIII.
+Nine Days
+
+The marriage-day was shining brightly, and they were ready outside the
+closed door of the Doctor’s room, where he was speaking with Charles
+Darnay. They were ready to go to church; the beautiful bride, Mr.
+Lorry, and Miss Pross--to whom the event, through a gradual process of
+reconcilement to the inevitable, would have been one of absolute bliss,
+but for the yet lingering consideration that her brother Solomon should
+have been the bridegroom.
+
+“And so,” said Mr. Lorry, who could not sufficiently admire the bride,
+and who had been moving round her to take in every point of her quiet,
+pretty dress; “and so it was for this, my sweet Lucie, that I brought
+you across the Channel, such a baby! Lord bless me! How little I thought
+what I was doing! How lightly I valued the obligation I was conferring
+on my friend Mr. Charles!”
+
+[English - Various styles and topics]
+
+The remarkable advances in renewable energy technology over the past decade have fundamentally altered the global energy landscape. Solar photovoltaic costs have declined by approximately 90 percent since 2010, making solar power competitive with or cheaper than fossil fuels in many markets. Wind energy has experienced similar cost reductions, particularly for offshore installations where larger turbines and improved manufacturing techniques have driven economies of scale.
+
+In the realm of modern architecture, sustainable design principles have moved from niche concern to mainstream practice. Green building certifications such as LEED and BREEAM now influence the planning and construction of commercial and residential buildings worldwide. Architects increasingly incorporate passive heating and cooling strategies, natural ventilation systems, and locally sourced materials into their designs.
+
+The history of mathematics reveals a fascinating interplay between abstract thought and practical application. Ancient Babylonian mathematicians developed sophisticated methods for solving quadratic equations nearly four thousand years ago, while Greek geometers like Euclid established the axiomatic method that remains foundational to mathematical reasoning today. The development of calculus by Newton and Leibniz in the seventeenth century opened entirely new domains of scientific inquiry.
+
+Global supply chains have undergone dramatic restructuring in recent years, driven by a combination of geopolitical tensions, pandemic disruptions, and growing awareness of environmental impacts. Companies that once optimized purely for cost efficiency are now building resilience through diversification of suppliers, nearshoring of critical manufacturing, and investment in digital supply chain monitoring technologies.
+
+The field of marine biology continues to reveal astonishing discoveries about ocean ecosystems. Deep-sea expeditions using advanced remotely operated vehicles have documented thriving communities of organisms around hydrothermal vents, challenging previous assumptions about the limits of life. Meanwhile, coral reef systems face unprecedented threats from ocean acidification, rising temperatures, and human activities such as overfishing and coastal development.
+
+Educational philosophy has evolved considerably since the early twentieth century. Progressive educators like John Dewey advocated for experiential learning and democratic classrooms, while more recent approaches emphasize metacognition, growth mindsets, and culturally responsive teaching. The rapid adoption of technology in education, accelerated by the global pandemic, has raised important questions about digital equity, screen time, and the irreplaceable value of in-person human interaction.
+
+The psychology of decision-making has been transformed by behavioral economics research. Daniel Kahneman and Amos Tversky's prospect theory demonstrated systematic biases in human judgment, including loss aversion, anchoring effects, and the availability heuristic. These insights have practical applications in fields ranging from public health policy to financial regulation, where choice architecture and nudging techniques can guide people toward better outcomes without restricting their freedom.
+
+Contemporary literature reflects the increasingly interconnected nature of global culture. Novels by authors such as Chimamanda Ngozi Adichie, Haruki Murakami, and Elena Ferrante explore themes of identity, migration, and belonging that resonate across cultural boundaries. The rise of literary translation has made works from previously underrepresented languages more accessible to English-speaking audiences, enriching the global literary conversation.
+
+Urban planning in the twenty-first century must balance competing demands for housing, transportation, green space, and economic development. Transit-oriented development strategies aim to concentrate higher-density housing and commercial activity near public transportation hubs, reducing automobile dependency and associated emissions. Mixed-use zoning, pedestrian-friendly streetscapes, and protected cycling infrastructure are increasingly recognized as essential components of livable cities.
+
+The science of nutrition has grown more nuanced as researchers move beyond simple calorie counting to examine the complex interactions between diet, gut microbiome, genetics, and metabolic health. Large-scale epidemiological studies have highlighted the benefits of plant-rich dietary patterns, while precision nutrition approaches promise to tailor dietary recommendations to individual biological profiles.
+
+
+=== CATEGORY: Technical / Scientific Text ===
+
+[arXiv] TEAL: Tokenize and Embed ALL for Multi-modal Large Language Models
+Despite Multi-modal Large Language Models (MM-LLMs) have made exciting strides recently, they are still struggling to efficiently model the interactions among multi-modal inputs and the generation in non-textual modalities. In this work, we propose TEAL (Tokenize and Embed ALl)}, an approach to treat the input from any modality as a token sequence and learn a joint embedding space for all modalities. Specifically, for the input from any modality, TEAL first discretizes it into a token sequence with the off-the-shelf tokenizer and embeds the token sequence into a joint embedding space with a learnable embedding matrix. MM-LLMs just need to predict the multi-modal tokens autoregressively as the textual LLMs do. Finally, the corresponding de-tokenizer is applied to generate the output in each modality based on the predicted token sequence. With the joint embedding space, TEAL enables the frozen LLMs to perform both understanding and generation tasks involving non-textual modalities, such as image and audio. Thus, the textual LLM can just work as an interface and maintain its high performance in textual understanding and generation. Experiments show that TEAL achieves substantial improvements in multi-modal understanding, and implements a simple scheme for multi-modal generations.
+
+[arXiv] Learning From Failure: Integrating Negative Examples when Fine-tuning Large Language Models as Agents
+Large language models (LLMs) have achieved success in acting as agents, which interact with environments through tools such as search engines. However, LLMs are optimized for language generation instead of tool use during training or alignment, limiting their effectiveness as agents. To resolve this problem, previous work has first collected interaction trajectories between LLMs and environments, using only trajectories that successfully finished the task to fine-tune smaller models, making fine-tuning data scarce and acquiring it both difficult and costly. Discarding failed trajectories also leads to significant wastage of data and resources and limits the possible optimization paths during fine-tuning. In this paper, we argue that unsuccessful trajectories offer valuable insights, and LLMs can learn from these trajectories through appropriate quality control and fine-tuning strategies. By simply adding a prefix or suffix that tells the model whether to generate a successful trajectory during training, we improve model performance by a large margin on mathematical reasoning, multi-hop question answering, and strategic question answering tasks. We further analyze the inference results and find that our method provides a better trade-off between valuable information and errors in unsuccessful trajectories. To our knowledge, we are the first to demonstrate the value of negative trajectories and their application in agent-tunning scenarios. Our findings offer guidance for developing better agent-tuning methods and low-resource data usage techniques.
+
+[arXiv] Demystifying Instruction Mixing for Fine-tuning Large Language Models
+Instruction tuning significantly enhances the performance of large language models (LLMs) across various tasks. However, the procedure to optimizing the mixing of instruction datasets for LLM fine-tuning is still poorly understood. This study categorizes instructions into three primary types: NLP downstream tasks, coding, and general chat. We explore the effects of instruction tuning on different combinations of datasets on LLM performance, and find that certain instruction types are more advantageous for specific applications but can negatively impact other areas. This work provides insights into instruction mixtures, laying the foundations for future research.
+
+[arXiv] Transformer-based Personalized Attention Mechanism for Medical Images with Clinical Records
+In medical image diagnosis, identifying the attention region, i.e., the region of interest for which the diagnosis is made, is an important task. Various methods have been developed to automatically identify target regions from given medical images. However, in actual medical practice, the diagnosis is made based not only on the images but also on a variety of clinical records. This means that pathologists examine medical images with some prior knowledge of the patients and that the attention regions may change depending on the clinical records. In this study, we propose a method called the Personalized Attention Mechanism (PersAM), by which the attention regions in medical images are adaptively changed according to the clinical records. The primary idea of the PersAM method is to encode the relationships between the medical images and clinical records using a variant of Transformer architecture. To demonstrate the effectiveness of the PersAM method, we applied it to a large-scale digital pathology problem of identifying the subtypes of 842 malignant lymphoma patients based on their gigapixel whole slide images and clinical records.
+
+[arXiv] Dilated Neighborhood Attention Transformer
+Transformers are quickly becoming one of the most heavily applied deep learning architectures across modalities, domains, and tasks. In vision, on top of ongoing efforts into plain transformers, hierarchical transformers have also gained significant attention, thanks to their performance and easy integration into existing frameworks. These models typically employ localized attention mechanisms, such as the sliding-window Neighborhood Attention (NA) or Swin Transformer's Shifted Window Self Attention. While effective at reducing self attention's quadratic complexity, local attention weakens two of the most desirable properties of self attention: long range inter-dependency modeling, and global receptive field. In this paper, we introduce Dilated Neighborhood Attention (DiNA), a natural, flexible and efficient extension to NA that can capture more global context and expand receptive fields exponentially at no additional cost. NA's local attention and DiNA's sparse global attention complement each other, and therefore we introduce Dilated Neighborhood Attention Transformer (DiNAT), a new hierarchical vision transformer built upon both. DiNAT variants enjoy significant improvements over strong baselines such as NAT, Swin, and ConvNeXt. Our large model is faster and ahead of its Swin counterpart by 1.6% box AP in COCO object detection, 1.4% mask AP in COCO instance segmentation, and 1.4% mIoU in ADE20K semantic segmentation. Paired with new frameworks, our large variant is the new state of the art panoptic segmentation model on COCO (58.5 PQ) and ADE20K (49.4 PQ), and instance segmentation model on Cityscapes (45.1 AP) and ADE20K (35.4 AP) (no extra data). It also matches the state of the art specialized semantic segmentation models on ADE20K (58.1 mIoU), and ranks second on Cityscapes (84.5 mIoU) (no extra data).
+
+[arXiv] Music Transformer
+Music relies heavily on repetition to build structure and meaning. Self-reference occurs on multiple timescales, from motifs to phrases to reusing of entire sections of music, such as in pieces with ABA structure. The Transformer (Vaswani et al., 2017), a sequence model based on self-attention, has achieved compelling results in many generation tasks that require maintaining long-range coherence. This suggests that self-attention might also be well-suited to modeling music. In musical composition and performance, however, relative timing is critically important. Existing approaches for representing relative positional information in the Transformer modulate attention based on pairwise distance (Shaw et al., 2018). This is impractical for long sequences such as musical compositions since their memory complexity for intermediate relative information is quadratic in the sequence length. We propose an algorithm that reduces their intermediate memory requirement to linear in the sequence length. This enables us to demonstrate that a Transformer with our modified relative attention mechanism can generate minute-long compositions (thousands of steps, four times the length modeled in Oore et al., 2018) with compelling structure, generate continuations that coherently elaborate on a given motif, and in a seq2seq setup generate accompaniments conditioned on melodies. We evaluate the Transformer with our relative attention mechanism on two datasets, JSB Chorales and Piano-e-Competition, and obtain state-of-the-art results on the latter.
+
+[arXiv] RLHF-Blender: A Configurable Interactive Interface for Learning from Diverse Human Feedback
+To use reinforcement learning from human feedback (RLHF) in practical applications, it is crucial to learn reward models from diverse sources of human feedback and to consider human factors involved in providing feedback of different types. However, the systematic study of learning from diverse types of feedback is held back by limited standardized tooling available to researchers. To bridge this gap, we propose RLHF-Blender, a configurable, interactive interface for learning from human feedback. RLHF-Blender provides a modular experimentation framework and implementation that enables researchers to systematically investigate the properties and qualities of human feedback for reward learning. The system facilitates the exploration of various feedback types, including demonstrations, rankings, comparisons, and natural language instructions, as well as studies considering the impact of human factors on their effectiveness. We discuss a set of concrete research opportunities enabled by RLHF-Blender. More information is available at https://rlhfblender.info/.
+
+[arXiv] Value Bonuses using Ensemble Errors for Exploration in Reinforcement Learning
+Optimistic value estimates provide one mechanism for directed exploration in reinforcement learning (RL). The agent acts greedily with respect to an estimate of the value plus what can be seen as a value bonus. The value bonus can be learned by estimating a value function on reward bonuses, propagating local uncertainties around rewards. However, this approach only increases the value bonus for an action retroactively, after seeing a higher reward bonus from that state and action. Such an approach does not encourage the agent to visit a state and action for the first time. In this work, we introduce an algorithm for exploration called Value Bonuses with Ensemble errors (VBE), that maintains an ensemble of random action-value functions (RQFs). VBE uses the errors in the estimation of these RQFs to design value bonuses that provide first-visit optimism and deep exploration. The key idea is to design the rewards for these RQFs in such a way that the value bonus can decrease to zero. We show that VBE outperforms Bootstrap DQN and two reward bonus approaches (RND and ACB) on several classic environments used to test exploration and provide demonstrative experiments that it can scale easily to more complex environments like Atari.
+
+[arXiv] Reinforcement Learning from Human Feedback: Whose Culture, Whose Values, Whose Perspectives?
+We argue for the epistemic and ethical advantages of pluralism in Reinforcement Learning from Human Feedback (RLHF) in the context of Large Language Models (LLM). Drawing on social epistemology and pluralist philosophy of science, we suggest ways in which RHLF can be made more responsive to human needs and how we can address challenges along the way. The paper concludes with an agenda for change, i.e. concrete, actionable steps to improve LLM development.
+
+[arXiv] Continuous-time quantum error correction
+Continuous-time quantum error correction (CTQEC) is an approach to protecting quantum information from noise in which both the noise and the error correcting operations are treated as processes that are continuous in time. This chapter investigates CTQEC based on continuous weak measurements and feedback from the point of view of the subsystem principle, which states that protected quantum information is contained in a subsystem of the Hilbert space. We study how to approach the problem of constructing CTQEC protocols by looking at the evolution of the state of the system in an encoded basis in which the subsystem containing the protected information is explicit. This point of view allows us to reduce the problem to that of protecting a known state, and to design CTQEC procedures from protocols for the protection of a single qubit. We show how previously studied CTQEC schemes with both direct and indirect feedback can be obtained from strategies for the protection of a single qubit via weak measurements and weak unitary operations. We also review results on the performance of CTQEC with direct feedback in cases of Markovian and non-Markovian decoherence, where we have shown that due to the existence of a Zeno regime in non-Markovian dynamics, the performance of CTQEC can exhibit a quadratic improvement if the time resolution of the weak error-correcting operations is high enough to reveal the non-Markovian character of the noise process.
+
+[arXiv] Entanglement-Assisted Quantum Error-Correcting Codes
+We provide a self-contained introduction for entanglement-assisted quantum error-correcting codes in this book chapter.
+
+[arXiv] Quantum Computing and Error Correction
+The main ideas of quantum error correction are introduced. These are encoding, extraction of syndromes, error operators, and code construction. It is shown that general noise and relaxation of a set of 2-state quantum systems can always be understood as a combination of Pauli operators acting on the system. Each quantum error correcting code allows a subset of these errors to be corrected. In many situations the noise is such that the remaining uncorrectable errors are unlikely to arise, and hence quantum error correction has a high probability of success. In order to achieve the best noise tolerance in the presence of noise and imprecision throughout the computer, a hierarchical construction of a quantum computer is proposed.
+
+[arXiv] Primer on the Gene Ontology
+The Gene Ontology (GO) project is the largest resource for cataloguing gene function. The combination of solid conceptual underpinnings and a practical set of features have made the GO a widely adopted resource in the research community and an essential resource for data analysis. In this chapter, we provide a concise primer for all users of the GO. We briefly introduce the structure of the ontology and explain how to interpret annotations associated with the GO.
+
+[arXiv] CRISPR-GPT for Agentic Automation of Gene-editing Experiments
+The introduction of genome engineering technology has transformed biomedical research, making it possible to make precise changes to genetic information. However, creating an efficient gene-editing system requires a deep understanding of CRISPR technology, and the complex experimental systems under investigation. While Large Language Models (LLMs) have shown promise in various tasks, they often lack specific knowledge and struggle to accurately solve biological design problems. In this work, we introduce CRISPR-GPT, an LLM agent augmented with domain knowledge and external tools to automate and enhance the design process of CRISPR-based gene-editing experiments. CRISPR-GPT leverages the reasoning ability of LLMs to facilitate the process of selecting CRISPR systems, designing guide RNAs, recommending cellular delivery methods, drafting protocols, and designing validation experiments to confirm editing outcomes. We showcase the potential of CRISPR-GPT for assisting non-expert researchers with gene-editing experiments from scratch and validate the agent's effectiveness in a real-world use case. Furthermore, we explore the ethical and regulatory considerations associated with automated gene-editing design, highlighting the need for responsible and transparent use of these tools. Our work aims to bridge the gap between beginner biological researchers and CRISPR genome engineering techniques, and demonstrate the potential of LLM agents in facilitating complex biological discovery tasks. The published version of this draft is available at https://www.nature.com/articles/s41551-025-01463-z.
+
+[arXiv] Gene Ontology: Pitfalls, Biases, Remedies
+The Gene Ontology (GO) is a formidable resource but there are several considerations about it that are essential to understand the data and interpret it correctly. The GO is sufficiently simple that it can be used without deep understanding of its structure or how it is developed, which is both a strength and a weakness. In this chapter, we discuss some common misinterpretations of the ontology and the annotations. A better understanding of the pitfalls and the biases in the GO should help users make the most of this very rich resource. We also review some of the misconceptions and misleading assumptions commonly made about GO, including the effect of data incompleteness, the importance of annotation qualifiers, and the transitivity or lack thereof associated with different ontology relations. We also discuss several biases that can confound aggregate analyses such as gene enrichment analyses. For each of these pitfalls and biases, we suggest remedies and best practices.
+
+[arXiv] A Tutorial about Random Neural Networks in Supervised Learning
+Random Neural Networks (RNNs) are a class of Neural Networks (NNs) that can also be seen as a specific type of queuing network. They have been successfully used in several domains during the last 25 years, as queuing networks to analyze the performance of resource sharing in many engineering areas, as learning tools and in combinatorial optimization, where they are seen as neural systems, and also as models of neurological aspects of living beings. In this article we focus on their learning capabilities, and more specifically, we present a practical guide for using the RNN to solve supervised learning problems. We give a general description of these models using almost indistinctly the terminology of Queuing Theory and the neural one. We present the standard learning procedures used by RNNs, adapted from similar well-established improvements in the standard NN field. We describe in particular a set of learning algorithms covering techniques based on the use of first order and, then, of second order derivatives. We also discuss some issues related to these objects and present new perspectives about their use in supervised learning problems. The tutorial describes their most relevant applications, and also provides a large bibliography.
+
+[arXiv] Predicting concentration levels of air pollutants by transfer learning and recurrent neural network
+Air pollution (AP) poses a great threat to human health, and people are paying more attention than ever to its prediction. Accurate prediction of AP helps people to plan for their outdoor activities and aids protecting human health. In this paper, long-short term memory (LSTM) recurrent neural networks (RNNs) have been used to predict the future concentration of air pollutants (APS) in Macau. Additionally, meteorological data and data on the concentration of APS have been utilized. Moreover, in Macau, some air quality monitoring stations (AQMSs) have less observed data in quantity, and, at the same time, some AQMSs recorded less observed data of certain types of APS. Therefore, the transfer learning and pre-trained neural networks have been employed to assist AQMSs with less observed data to build a neural network with high prediction accuracy. The experimental sample covers a period longer than 12-year and includes daily measurements from several APS as well as other more classical meteorological values. Records from five stations, four out of them are AQMSs and the remaining one is an automatic weather station, have been prepared from the aforesaid period and eventually underwent to computational intelligence techniques to build and extract a prediction knowledge-based system. As shown by experimentation, LSTM RNNs initialized with transfer learning methods have higher prediction accuracy; it incurred shorter training time than randomly initialized recurrent neural networks.
+
+[arXiv] Survey Descent: A Multipoint Generalization of Gradient Descent for Nonsmooth Optimization
+For strongly convex objectives that are smooth, the classical theory of gradient descent ensures linear convergence relative to the number of gradient evaluations. An analogous nonsmooth theory is challenging. Even when the objective is smooth at every iterate, the corresponding local models are unstable and the number of cutting planes invoked by traditional remedies is difficult to bound, leading to convergences guarantees that are sublinear relative to the cumulative number of gradient evaluations. We instead propose a multipoint generalization of the gradient descent iteration for local optimization. While designed with general objectives in mind, we are motivated by a ``max-of-smooth'' model that captures the subdifferential dimension at optimality. We prove linear convergence when the objective is itself max-of-smooth, and experiments suggest a more general phenomenon.
+
+[arXiv] An Open Natural Language Processing Development Framework for EHR-based Clinical Research: A case demonstration using the National COVID Cohort Collaborative (N3C)
+While we pay attention to the latest advances in clinical natural language processing (NLP), we can notice some resistance in the clinical and translational research community to adopt NLP models due to limited transparency, interpretability, and usability. In this study, we proposed an open natural language processing development framework. We evaluated it through the implementation of NLP algorithms for the National COVID Cohort Collaborative (N3C). Based on the interests in information extraction from COVID-19 related clinical notes, our work includes 1) an open data annotation process using COVID-19 signs and symptoms as the use case, 2) a community-driven ruleset composing platform, and 3) a synthetic text data generation workflow to generate texts for information extraction tasks without involving human subjects. The corpora were derived from texts from three different institutions (Mayo Clinic, University of Kentucky, University of Minnesota). The gold standard annotations were tested with a single institution's (Mayo) ruleset. This resulted in performances of 0.876, 0.706, and 0.694 in F-scores for Mayo, Minnesota, and Kentucky test datasets, respectively. The study as a consortium effort of the N3C NLP subgroup demonstrates the feasibility of creating a federated NLP algorithm development and benchmarking platform to enhance multi-institution clinical NLP study and adoption. Although we use COVID-19 as a use case in this effort, our framework is general enough to be applied to other domains of interest in clinical NLP.
+
+[arXiv] A Comprehensive Review of State-of-The-Art Methods for Java Code Generation from Natural Language Text
+Java Code Generation consists in generating automatically Java code from a Natural Language Text. This NLP task helps in increasing programmers' productivity by providing them with immediate solutions to the simplest and most repetitive tasks. Code generation is a challenging task because of the hard syntactic rules and the necessity of a deep understanding of the semantic aspect of the programming language. Many works tried to tackle this task using either RNN-based, or Transformer-based models. The latter achieved remarkable advancement in the domain and they can be divided into three groups: (1) encoder-only models, (2) decoder-only models, and (3) encoder-decoder models. In this paper, we provide a comprehensive review of the evolution and progress of deep learning models in Java code generation task. We focus on the most important methods and present their merits and limitations, as well as the objective functions used by the community. In addition, we provide a detailed description of datasets and evaluation metrics used in the literature. Finally, we discuss results of different models on CONCODE dataset, then propose some future directions.
+
+[arXiv] Towards the Study of Morphological Processing of the Tangkhul Language
+There is no or little work on natural language processing of Tangkhul language. The current work is a humble beginning of morphological processing of this language using an unsupervised approach. We use a small corpus collected from different sources of text books, short stories and articles of other topics. Based on the experiments carried out, the morpheme identification task using morphessor gives reasonable and interesting output despite using a small corpus.
+
+[arXiv] Universal Object Detection with Large Vision Model
+Over the past few years, there has been growing interest in developing a broad, universal, and general-purpose computer vision system. Such systems have the potential to address a wide range of vision tasks simultaneously, without being limited to specific problems or data domains. This universality is crucial for practical, real-world computer vision applications. In this study, our focus is on a specific challenge: the large-scale, multi-domain universal object detection problem, which contributes to the broader goal of achieving a universal vision system. This problem presents several intricate challenges, including cross-dataset category label duplication, label conflicts, and the necessity to handle hierarchical taxonomies. To address these challenges, we introduce our approach to label handling, hierarchy-aware loss design, and resource-efficient model training utilizing a pre-trained large vision model. Our method has demonstrated remarkable performance, securing a prestigious second-place ranking in the object detection track of the Robust Vision Challenge 2022 (RVC 2022) on a million-scale cross-dataset object detection benchmark. We believe that our comprehensive study will serve as a valuable reference and offer an alternative approach for addressing similar challenges within the computer vision community. The source code for our work is openly available at https://github.com/linfeng93/Large-UniDet.
+
+[arXiv] Vision-Language Model for Object Detection and Segmentation: A Review and Evaluation
+Vision-Language Model (VLM) have gained widespread adoption in Open-Vocabulary (OV) object detection and segmentation tasks. Despite they have shown promise on OV-related tasks, their effectiveness in conventional vision tasks has thus far been unevaluated. In this work, we present the systematic review of VLM-based detection and segmentation, view VLM as the foundational model and conduct comprehensive evaluations across multiple downstream tasks for the first time: 1) The evaluation spans eight detection scenarios (closed-set detection, domain adaptation, crowded objects, etc.) and eight segmentation scenarios (few-shot, open-world, small object, etc.), revealing distinct performance advantages and limitations of various VLM architectures across tasks. 2) As for detection tasks, we evaluate VLMs under three finetuning granularities: \textit{zero prediction}, \textit{visual fine-tuning}, and \textit{text prompt}, and further analyze how different finetuning strategies impact performance under varied task. 3) Based on empirical findings, we provide in-depth analysis of the correlations between task characteristics, model architectures, and training methodologies, offering insights for future VLM design. 4) We believe that this work shall be valuable to the pattern recognition experts working in the fields of computer vision, multimodal learning, and vision foundation models by introducing them to the problem, and familiarizing them with the current status of the progress while providing promising directions for future research. A project associated with this review and evaluation has been created at https://github.com/better-chao/perceptual_abilities_evaluation.
+
+[arXiv] Object Detection with Multimodal Large Vision-Language Models: An In-depth Review
+The fusion of language and vision in large vision-language models (LVLMs) has revolutionized deep learning-based object detection by enhancing adaptability, contextual reasoning, and generalization beyond traditional architectures. This in-depth review presents a structured exploration of the state-of-the-art in LVLMs, systematically organized through a three-step research review process. First, we discuss the functioning of vision language models (VLMs) for object detection, describing how these models harness natural language processing (NLP) and computer vision (CV) techniques to revolutionize object detection and localization. We then explain the architectural innovations, training paradigms, and output flexibility of recent LVLMs for object detection, highlighting how they achieve advanced contextual understanding for object detection. The review thoroughly examines the approaches used in integration of visual and textual information, demonstrating the progress made in object detection using VLMs that facilitate more sophisticated object detection and localization strategies. This review presents comprehensive visualizations demonstrating LVLMs' effectiveness in diverse scenarios including localization and segmentation, and then compares their real-time performance, adaptability, and complexity to traditional deep learning systems. Based on the review, its is expected that LVLMs will soon meet or surpass the performance of conventional methods in object detection. The review also identifies a few major limitations of the current LVLM modes, proposes solutions to address those challenges, and presents a clear roadmap for the future advancement in this field. We conclude, based on this study, that the recent advancement in LVLMs have made and will continue to make a transformative impact on object detection and robotic applications in the future.
+
+[arXiv] VAFL: a Method of Vertical Asynchronous Federated Learning
+Horizontal Federated learning (FL) handles multi-client data that share the same set of features, and vertical FL trains a better predictor that combine all the features from different clients. This paper targets solving vertical FL in an asynchronous fashion, and develops a simple FL method. The new method allows each client to run stochastic gradient algorithms without coordination with other clients, so it is suitable for intermittent connectivity of clients. This method further uses a new technique of perturbed local embedding to ensure data privacy and improve communication efficiency. Theoretically, we present the convergence rate and privacy level of our method for strongly convex, nonconvex and even nonsmooth objectives separately. Empirically, we apply our method to FL on various image and healthcare datasets. The results compare favorably to centralized and synchronous FL methods.
+
+
+=== CATEGORY: Code Snippets ===
+
+// === Python - Collections ===
+// Source: github.com/python/cpython
+
+################################################################################
+
+class _OrderedDictKeysView(_collections_abc.KeysView):
+
+    def __reversed__(self):
+        yield from reversed(self._mapping)
+
+class _OrderedDictItemsView(_collections_abc.ItemsView):
+
+    def __reversed__(self):
+        for key in reversed(self._mapping):
+            yield (key, self._mapping[key])
+
+class _OrderedDictValuesView(_collections_abc.ValuesView):
+
+    def __reversed__(self):
+        for key in reversed(self._mapping):
+            yield self._mapping[key]
+
+class _Link(object):
+    __slots__ = 'prev', 'next', 'key', '__weakref__'
+
+class OrderedDict(dict):
+    'Dictionary that remembers insertion order'
+    # An inherited dict maps keys to values.
+    # The inherited dict provides __getitem__, __len__, __contains__, and get.
+    # The remaining methods are order-aware.
+    # Big-O running times for all methods are the same as regular dictionaries.
+
+    # The internal self.__map dict maps keys to links in a doubly linked list.
+    # The circular doubly linked list starts and ends with a sentinel element.
+    # The sentinel element never gets deleted (this simplifies the algorithm).
+    # The sentinel is in self.__hardroot with a weakref proxy in self.__root.
+    # The prev links are weakref proxies (to prevent circular references).
+    # Individual links are kept alive by the hard reference in self.__map.
+    # Those hard references disappear when a key is deleted from an OrderedDict.
+
+    def __new__(cls, /, *args, **kwds):
+        "Create the ordered dict object and set up the underlying structures."
+        self = dict.__new__(cls)
+        self.__hardroot = _Link()
+        self.__root = root = _proxy(self.__hardroot)
+        root.prev = root.next = root
+        self.__map = {}
+        return self
+
+    def __init__(self, other=(), /, **kwds):
+        '''Initialize an ordered dictionary.  The signature is the same as
+        regular dictionaries.  Keyword argument order is preserved.
+        '''
+        self.__update(other, **kwds)
+
+    def __setitem__(self, key, value,
+                    dict_setitem=dict.__setitem__, proxy=_proxy, Link=_Link):
+        'od.__setitem__(i, y) <==> od[i]=y'
+        # Setting a new item creates a new link at the end of the linked list,
+        # and the inherited dictionary is updated with the new key/value pair.
+        if key not in self:
+            self.__map[key] = link = Link()
+            root = self.__root
+            last = root.prev
+            link.prev, link.next, link.key = last, root, key
+            last.next = link
+            root.prev = proxy(link)
+        dict_setitem(self, key, value)
+
+    def __delitem__(self, key, dict_delitem=dict.__delitem__):
+        'od.__delitem__(y) <==> del od[y]'
+        # Deleting an existing item uses self.__map to find the link which gets
+        # removed by updating the links in the predecessor and successor nodes.
+        dict_delitem(self, key)
+        link = self.__map.pop(key)
+        link_prev = link.prev
+        link_next = link.next
+        link_prev.next = link_next
+        link_next.prev = link_prev
+        link.prev = None
+        link.next = None
+
+    def __iter__(self):
+        'od.__iter__() <==> iter(od)'
+        # Traverse the linked list in order.
+        root = self.__root
+        curr = root.next
+        while curr is not root:
+            yield curr.key
+            curr = curr.next
+
+    def __reversed__(self):
+        'od.__reversed__() <==> reversed(od)'
+        # Traverse the linked list in reverse order.
+        root = self.__root
+        curr = root.prev
+        while curr is not root:
+            yield curr.key
+            curr = curr.prev
+
+    def clear(self):
+        'od.clear() -> None.  Remove all items from od.'
+        root = self.__root
+        root.prev = root.next = root
+        self.__map.clear()
+        dict.clear(self)
+
+    def popitem(self, last=True):
+        '''Remove and return a (key, value) pair from the dictionary.
+
+        Pairs are returned in LIFO order if last is true or FIFO order if false.
+        '''
+        if not self:
+            raise KeyError('dictionary is empty')
+        root = self.__root
+        if last:
+            link = root.prev
+            link_prev = link.prev
+            link_prev.next = root
+            root.prev = link_prev
+        else:
+            link = root.next
+            link_next = link.next
+            root.next = link_next
+            link_next.prev = root
+        key = link.key
+        del self.__map[key]
+        value = dict.pop(self, key)
+        return key, value
+
+    def move_to_end(self, key, last=True):
+        '''Move an existing element to the end (or beginning if last is false).
+
+        Raise KeyError if the element does not exist.
+        '''
+        link = self.__map[key]
+        link_prev = link.prev
+        link_next = link.next
+        soft_link = link_next.prev
+
+// === Python - Django ORM ===
+// Source: github.com/django/django
+
+class BaseIterable:
+    def __init__(
+        self, queryset, chunked_fetch=False, chunk_size=GET_ITERATOR_CHUNK_SIZE
+    ):
+        self.queryset = queryset
+        self.chunked_fetch = chunked_fetch
+        self.chunk_size = chunk_size
+
+    async def _async_generator(self):
+        # Generators don't actually start running until the first time you call
+        # next() on them, so make the generator object in the async thread and
+        # then repeatedly dispatch to it in a sync thread.
+        sync_generator = self.__iter__()
+
+        def next_slice(gen):
+            return list(islice(gen, self.chunk_size))
+
+        while True:
+            chunk = await sync_to_async(next_slice)(sync_generator)
+            for item in chunk:
+                yield item
+            if len(chunk) < self.chunk_size:
+                break
+
+    # __aiter__() is a *synchronous* method that has to then return an
+    # *asynchronous* iterator/generator. Thus, nest an async generator inside
+    # it.
+    # This is a generic iterable converter for now, and is going to suffer a
+    # performance penalty on large sets of items due to the cost of crossing
+    # over the sync barrier for each chunk. Custom __aiter__() methods should
+    # be added to each Iterable subclass, but that needs some work in the
+    # Compiler first.
+    def __aiter__(self):
+        return self._async_generator()
+
+class ModelIterable(BaseIterable):
+    """Iterable that yields a model instance for each row."""
+
+    def __iter__(self):
+        queryset = self.queryset
+        db = queryset.db
+        compiler = queryset.query.get_compiler(using=db)
+        fetch_mode = queryset._fetch_mode
+        # Execute the query. This will also fill compiler.select, klass_info,
+        # and annotations.
+        results = compiler.execute_sql(
+            chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+        )
+        select, klass_info, annotation_col_map = (
+            compiler.select,
+            compiler.klass_info,
+            compiler.annotation_col_map,
+        )
+        model_cls = klass_info["model"]
+        select_fields = klass_info["select_fields"]
+        model_fields_start, model_fields_end = select_fields[0], select_fields[-1] + 1
+        init_list = [
+            f[0].target.attname for f in select[model_fields_start:model_fields_end]
+        ]
+        related_populators = get_related_populators(klass_info, select, db, fetch_mode)
+        known_related_objects = [
+            (
+                field,
+                related_objs,
+                attnames := [
+                    (
+                        field.attname
+                        if from_field == "self"
+                        else queryset.model._meta.get_field(from_field).attname
+                    )
+                    for from_field in field.from_fields
+                ],
+                operator.attrgetter(*attnames),
+            )
+            for field, related_objs in queryset._known_related_objects.items()
+        ]
+        peers = []
+        for row in compiler.results_iter(results):
+            obj = model_cls.from_db(
+                db,
+                init_list,
+                row[model_fields_start:model_fields_end],
+                fetch_mode=fetch_mode,
+            )
+            if fetch_mode.track_peers:
+                peers.append(weak_ref(obj))
+                obj._state.peers = peers
+            for rel_populator in related_populators:
+                rel_populator.populate(row, obj)
+            if annotation_col_map:
+                for attr_name, col_pos in annotation_col_map.items():
+                    setattr(obj, attr_name, row[col_pos])
+
+            # Add the known related objects to the model.
+            for field, rel_objs, rel_attnames, rel_getter in known_related_objects:
+                # Avoid overwriting objects loaded by, e.g., select_related().
+                if field.is_cached(obj):
+                    continue
+                # Avoid fetching potentially deferred attributes that would
+                # result in unexpected queries.
+                if any(attname not in obj.__dict__ for attname in rel_attnames):
+                    continue
+                rel_obj_id = rel_getter(obj)
+                try:
+                    rel_obj = rel_objs[rel_obj_id]
+                except KeyError:
+                    pass  # May happen in qs1 | qs2 scenarios.
+
+// === TypeScript - Vue3 ===
+// Source: github.com/vuejs/core
+
+declare const RefSymbol: unique symbol
+export declare const RawSymbol: unique symbol
+
+export interface Ref<T = any, S = T> {
+  get value(): T
+  set value(_: S)
+  /**
+   * Type differentiator only.
+   * We need this to be in public d.ts but don't want it to show up in IDE
+   * autocomplete, so we use a private Symbol instead.
+   */
+  [RefSymbol]: true
+}
+
+/**
+ * Checks if a value is a ref object.
+ *
+ * @param r - The value to inspect.
+ * @see {@link https://vuejs.org/api/reactivity-utilities.html#isref}
+ */
+export function isRef<T>(r: Ref<T> | unknown): r is Ref<T>
+/*@__NO_SIDE_EFFECTS__*/
+export function isRef(r: any): r is Ref {
+  return r ? r[ReactiveFlags.IS_REF] === true : false
+}
+
+/**
+ * Takes an inner value and returns a reactive and mutable ref object, which
+ * has a single property `.value` that points to the inner value.
+ *
+ * @param value - The object to wrap in the ref.
+ * @see {@link https://vuejs.org/api/reactivity-core.html#ref}
+ */
+export function ref<T>(
+  value: T,
+): [T] extends [Ref] ? IfAny<T, Ref<T>, T> : Ref<UnwrapRef<T>, UnwrapRef<T> | T>
+export function ref<T = any>(): Ref<T | undefined>
+/*@__NO_SIDE_EFFECTS__*/
+export function ref(value?: unknown) {
+  return createRef(value, false)
+}
+
+declare const ShallowRefMarker: unique symbol
+
+export type ShallowRef<T = any, S = T> = Ref<T, S> & {
+  [ShallowRefMarker]?: true
+}
+
+/**
+ * Shallow version of {@link ref}.
+ *
+ * @example
+ * ```js
+ * const state = shallowRef({ count: 1 })
+ *
+ * // does NOT trigger change
+ * state.value.count = 2
+ *
+ * // does trigger change
+ * state.value = { count: 2 }
+ * ```
+ *
+ * @param value - The "inner value" for the shallow ref.
+ * @see {@link https://vuejs.org/api/reactivity-advanced.html#shallowref}
+ */
+export function shallowRef<T>(
+  value: T,
+): Ref extends T
+  ? T extends Ref
+    ? IfAny<T, ShallowRef<T>, T>
+    : ShallowRef<T>
+  : ShallowRef<T>
+export function shallowRef<T = any>(): ShallowRef<T | undefined>
+/*@__NO_SIDE_EFFECTS__*/
+export function shallowRef(value?: unknown) {
+  return createRef(value, true)
+}
+
+function createRef(rawValue: unknown, shallow: boolean) {
+  if (isRef(rawValue)) {
+    return rawValue
+  }
+  return new RefImpl(rawValue, shallow)
+}
+
+/**
+ * @internal
+ */
+class RefImpl<T = any> {
+  _value: T
+  private _rawValue: T
+
+  dep: Dep = new Dep()
+
+  public readonly [ReactiveFlags.IS_REF] = true
+  public readonly [ReactiveFlags.IS_SHALLOW]: boolean = false
+
+  constructor(value: T, isShallow: boolean) {
+    this._rawValue = isShallow ? value : toRaw(value)
+    this._value = isShallow ? value : toReactive(value)
+    this[ReactiveFlags.IS_SHALLOW] = isShallow
+
+// === Rust - HashMap ===
+// Source: github.com/rust-lang/rust
+
+    #[must_use]
+    #[stable(feature = "rust1", since = "1.0.0")]
+    pub fn new() -> HashMap<K, V, RandomState> {
+        Default::default()
+    }
+
+    /// Creates an empty `HashMap` with at least the specified capacity.
+    ///
+    /// The hash map will be able to hold at least `capacity` elements without
+    /// reallocating. This method is allowed to allocate for more elements than
+    /// `capacity`. If `capacity` is zero, the hash map will not allocate.
+    ///
+    /// # Examples
+    ///
+    /// ```
+    /// use std::collections::HashMap;
+    /// let mut map: HashMap<&str, i32> = HashMap::with_capacity(10);
+    /// ```
+    #[inline]
+    #[must_use]
+    #[stable(feature = "rust1", since = "1.0.0")]
+    pub fn with_capacity(capacity: usize) -> HashMap<K, V, RandomState> {
+        HashMap::with_capacity_and_hasher(capacity, Default::default())
+    }
+}
+
+impl<K, V, A: Allocator> HashMap<K, V, RandomState, A> {
+    /// Creates an empty `HashMap` using the given allocator.
+    ///
+    /// The hash map is initially created with a capacity of 0, so it will not allocate until it
+    /// is first inserted into.
+    ///
+    /// # Examples
+    ///
+    /// ```
+    /// use std::collections::HashMap;
+    /// let mut map: HashMap<&str, i32> = HashMap::new();
+    /// ```
+    #[inline]
+    #[must_use]
+    #[unstable(feature = "allocator_api", issue = "32838")]
+    pub fn new_in(alloc: A) -> Self {
+        HashMap::with_hasher_in(Default::default(), alloc)
+    }
+
+    /// Creates an empty `HashMap` with at least the specified capacity using
+    /// the given allocator.
+    ///
+    /// The hash map will be able to hold at least `capacity` elements without
+    /// reallocating. This method is allowed to allocate for more elements than
+    /// `capacity`. If `capacity` is zero, the hash map will not allocate.
+    ///
+    /// # Examples
+    ///
+    /// ```
+    /// use std::collections::HashMap;
+    /// let mut map: HashMap<&str, i32> = HashMap::with_capacity(10);
+    /// ```
+    #[inline]
+    #[must_use]
+    #[unstable(feature = "allocator_api", issue = "32838")]
+    pub fn with_capacity_in(capacity: usize, alloc: A) -> Self {
+        HashMap::with_capacity_and_hasher_in(capacity, Default::default(), alloc)
+    }
+}
+
+impl<K, V, S> HashMap<K, V, S> {
+    /// Creates an empty `HashMap` which will use the given hash builder to hash
+    /// keys.
+    ///
+    /// The created map has the default initial capacity.
+    ///
+    /// Warning: `hash_builder` is normally randomly generated, and
+    /// is designed to allow HashMaps to be resistant to attacks that
+    /// cause many collisions and very poor performance. Setting it
+    /// manually using this function can expose a DoS attack vector.
+    ///
+    /// The `hash_builder` passed should implement the [`BuildHasher`] trait for
+    /// the `HashMap` to be useful, see its documentation for details.
+    ///
+    /// # Examples
+    ///
+    /// ```
+    /// use std::collections::HashMap;
+    /// use std::hash::RandomState;
+    ///
+    /// let s = RandomState::new();
+    /// let mut map = HashMap::with_hasher(s);
+    /// map.insert(1, 2);
+    /// ```
+    #[inline]
+    #[must_use]
+    #[stable(feature = "hashmap_build_hasher", since = "1.7.0")]
+    #[rustc_const_stable(feature = "const_collections_with_hasher", since = "1.85.0")]
+    pub const fn with_hasher(hash_builder: S) -> HashMap<K, V, S> {
+        HashMap { base: base::HashMap::with_hasher(hash_builder) }
+    }
+
+    /// Creates an empty `HashMap` with at least the specified capacity, using
+    /// `hasher` to hash the keys.
+    ///
+    /// The hash map will be able to hold at least `capacity` elements without
+    /// reallocating. This method is allowed to allocate for more elements than
+    /// `capacity`. If `capacity` is zero, the hash map will not allocate.
+    ///
+    /// Warning: `hasher` is normally randomly generated, and
+    /// is designed to allow HashMaps to be resistant to attacks that
+    /// cause many collisions and very poor performance. Setting it
+    /// manually using this function can expose a DoS attack vector.
+    ///
+    /// The `hasher` passed should implement the [`BuildHasher`] trait for
+    /// the `HashMap` to be useful, see its documentation for details.
+    ///
+    /// # Examples
+    ///
+    /// ```
+    /// use std::collections::HashMap;
+    /// use std::hash::RandomState;
+    ///
+    /// let s = RandomState::new();
+    /// let mut map = HashMap::with_capacity_and_hasher(10, s);
+    /// map.insert(1, 2);
+    /// ```
+    #[inline]
+    #[must_use]
+    #[stable(feature = "hashmap_build_hasher", since = "1.7.0")]
+    pub fn with_capacity_and_hasher(capacity: usize, hasher: S) -> HashMap<K, V, S> {
+        HashMap { base: base::HashMap::with_capacity_and_hasher(capacity, hasher) }
+    }
+}
+
+impl<K, V, S, A: Allocator> HashMap<K, V, S, A> {
+    /// Creates an empty `HashMap` which will use the given hash builder and
+    /// allocator.
+    ///
+    /// The created map has the default initial capacity.
+    ///
+    /// Warning: `hash_builder` is normally randomly generated, and
+    /// is designed to allow HashMaps to be resistant to attacks that
+    /// cause many collisions and very poor performance. Setting it
+    /// manually using this function can expose a DoS attack vector.
+    ///
+    /// The `hash_builder` passed should implement the [`BuildHasher`] trait for
+    /// the `HashMap` to be useful, see its documentation for details.
+    #[inline]
+
+// === Go - HTTP Server ===
+// Source: github.com/golang/go
+
+}
+
+func (c *conn) hijacked() bool {
+	c.mu.Lock()
+	defer c.mu.Unlock()
+	return c.hijackedv
+}
+
+// c.mu must be held.
+func (c *conn) hijackLocked() (rwc net.Conn, buf *bufio.ReadWriter, err error) {
+	if c.hijackedv {
+		return nil, nil, ErrHijacked
+	}
+	c.r.abortPendingRead()
+
+	c.hijackedv = true
+	rwc = c.rwc
+	rwc.SetDeadline(time.Time{})
+
+	if c.r.hasByte {
+		if _, err := c.bufr.Peek(c.bufr.Buffered() + 1); err != nil {
+			return nil, nil, fmt.Errorf("unexpected Peek failure reading buffered byte: %v", err)
+		}
+	}
+	c.bufw.Reset(rwc)
+	buf = bufio.NewReadWriter(c.bufr, c.bufw)
+
+	c.setState(rwc, StateHijacked, runHooks)
+	return
+}
+
+// This should be >= 512 bytes for DetectContentType,
+// but otherwise it's somewhat arbitrary.
+const bufferBeforeChunkingSize = 2048
+
+// chunkWriter writes to a response's conn buffer, and is the writer
+// wrapped by the response.w buffered writer.
+//
+// chunkWriter also is responsible for finalizing the Header, including
+// conditionally setting the Content-Type and setting a Content-Length
+// in cases where the handler's final output is smaller than the buffer
+// size. It also conditionally adds chunk headers, when in chunking mode.
+//
+// See the comment above (*response).Write for the entire write flow.
+type chunkWriter struct {
+	res *response
+
+	// header is either nil or a deep clone of res.handlerHeader
+	// at the time of res.writeHeader, if res.writeHeader is
+	// called and extra buffering is being done to calculate
+	// Content-Type and/or Content-Length.
+	header Header
+
+	// wroteHeader tells whether the header's been written to "the
+	// wire" (or rather: w.conn.buf). this is unlike
+	// (*response).wroteHeader, which tells only whether it was
+	// logically written.
+	wroteHeader bool
+
+	// set by the writeHeader method:
+	chunking bool // using chunked transfer encoding for reply body
+}
+
+var (
+	crlf       = []byte("\r\n")
+	colonSpace = []byte(": ")
+)
+
+func (cw *chunkWriter) Write(p []byte) (n int, err error) {
+	if !cw.wroteHeader {
+		cw.writeHeader(p)
+	}
+	if cw.res.req.Method == "HEAD" {
+		// Eat writes.
+		return len(p), nil
+	}
+	if cw.chunking {
+		_, err = fmt.Fprintf(cw.res.conn.bufw, "%x\r\n", len(p))
+		if err != nil {
+			cw.res.conn.rwc.Close()
+			return
+		}
+	}
+	n, err = cw.res.conn.bufw.Write(p)
+	if cw.chunking && err == nil {
+		_, err = cw.res.conn.bufw.Write(crlf)
+	}
+	if err != nil {
+		cw.res.conn.rwc.Close()
+	}
+	return
+}
+
+func (cw *chunkWriter) flush() error {
+	if !cw.wroteHeader {
+		cw.writeHeader(nil)
+	}
+	return cw.res.conn.bufw.Flush()
+}
+
+func (cw *chunkWriter) close() {
+	if !cw.wroteHeader {
+		cw.writeHeader(nil)
+	}
+	if cw.chunking {
+		bw := cw.res.conn.bufw // conn's bufio writer
+		// zero chunk to mark EOF
+		bw.WriteString("0\r\n")
+		if trailers := cw.res.finalTrailers(); trailers != nil {
+			trailers.Write(bw) // the writer handles noting errors
+		}
+		// final blank line after the trailers (whether
+		// present or not)
+		bw.WriteString("\r\n")
+	}
+}
+
+// A response represents the server side of an HTTP response.
+type response struct {
+	conn             *conn
+	req              *Request // request for this response
+
+// === Python - Requests ===
+// Source: github.com/psf/requests
+
+def request(method, url, **kwargs):
+    """Constructs and sends a :class:`Request <Request>`.
+
+    :param method: method for the new :class:`Request` object: ``GET``, ``OPTIONS``, ``HEAD``, ``POST``, ``PUT``, ``PATCH``, or ``DELETE``.
+    :param url: URL for the new :class:`Request` object.
+    :param params: (optional) Dictionary, list of tuples or bytes to send
+        in the query string for the :class:`Request`.
+    :param data: (optional) Dictionary, list of tuples, bytes, or file-like
+        object to send in the body of the :class:`Request`.
+    :param json: (optional) A JSON serializable Python object to send in the body of the :class:`Request`.
+    :param headers: (optional) Dictionary of HTTP Headers to send with the :class:`Request`.
+    :param cookies: (optional) Dict or CookieJar object to send with the :class:`Request`.
+    :param files: (optional) Dictionary of ``'name': file-like-objects`` (or ``{'name': file-tuple}``) for multipart encoding upload.
+        ``file-tuple`` can be a 2-tuple ``('filename', fileobj)``, 3-tuple ``('filename', fileobj, 'content_type')``
+        or a 4-tuple ``('filename', fileobj, 'content_type', custom_headers)``, where ``'content_type'`` is a string
+        defining the content type of the given file and ``custom_headers`` a dict-like object containing additional headers
+        to add for the file.
+    :param auth: (optional) Auth tuple to enable Basic/Digest/Custom HTTP Auth.
+    :param timeout: (optional) How many seconds to wait for the server to send data
+        before giving up, as a float, or a :ref:`(connect timeout, read
+        timeout) <timeouts>` tuple.
+    :type timeout: float or tuple
+    :param allow_redirects: (optional) Boolean. Enable/disable GET/OPTIONS/POST/PUT/PATCH/DELETE/HEAD redirection. Defaults to ``True``.
+    :type allow_redirects: bool
+    :param proxies: (optional) Dictionary mapping protocol to the URL of the proxy.
+    :param verify: (optional) Either a boolean, in which case it controls whether we verify
+            the server's TLS certificate, or a string, in which case it must be a path
+            to a CA bundle to use. Defaults to ``True``.
+    :param stream: (optional) if ``False``, the response content will be immediately downloaded.
+    :param cert: (optional) if String, path to ssl client cert file (.pem). If Tuple, ('cert', 'key') pair.
+    :return: :class:`Response <Response>` object
+    :rtype: requests.Response
+
+    Usage::
+
+      >>> import requests
+      >>> req = requests.request('GET', 'https://httpbin.org/get')
+      >>> req
+      <Response [200]>
+    """
+
+    # By using the 'with' statement we are sure the session is closed, thus we
+    # avoid leaving sockets open which can trigger a ResourceWarning in some
+    # cases, and look like a memory leak in others.
+    with sessions.Session() as session:
+        return session.request(method=method, url=url, **kwargs)
+
+def get(url, params=None, **kwargs):
+    r"""Sends a GET request.
+
+    :param url: URL for the new :class:`Request` object.
+    :param params: (optional) Dictionary, list of tuples or bytes to send
+        in the query string for the :class:`Request`.
+    :param \*\*kwargs: Optional arguments that ``request`` takes.
+    :return: :class:`Response <Response>` object
+    :rtype: requests.Response
+    """
+
+    return request("get", url, params=params, **kwargs)
+
+def options(url, **kwargs):
+    r"""Sends an OPTIONS request.
+
+    :param url: URL for the new :class:`Request` object.
+    :param \*\*kwargs: Optional arguments that ``request`` takes.
+    :return: :class:`Response <Response>` object
+    :rtype: requests.Response
+    """
+
+    return request("options", url, **kwargs)
+
+def head(url, **kwargs):
+    r"""Sends a HEAD request.
+
+    :param url: URL for the new :class:`Request` object.
+    :param \*\*kwargs: Optional arguments that ``request`` takes. If
+        `allow_redirects` is not provided, it will be set to `False` (as
+        opposed to the default :meth:`request` behavior).
+    :return: :class:`Response <Response>` object
+
+// === Python - Click ===
+// Source: github.com/pallets/click
+
+def _complete_visible_commands(
+    ctx: Context, incomplete: str
+) -> cabc.Iterator[tuple[str, Command]]:
+    """List all the subcommands of a group that start with the
+    incomplete value and aren't hidden.
+
+    :param ctx: Invocation context for the group.
+    :param incomplete: Value being completed. May be empty.
+    """
+    multi = t.cast(Group, ctx.command)
+
+    for name in multi.list_commands(ctx):
+        if name.startswith(incomplete):
+            command = multi.get_command(ctx, name)
+
+            if command is not None and not command.hidden:
+                yield name, command
+
+def _check_nested_chain(
+    base_command: Group, cmd_name: str, cmd: Command, register: bool = False
+) -> None:
+    if not base_command.chain or not isinstance(cmd, Group):
+        return
+
+    if register:
+        message = (
+            f"It is not possible to add the group {cmd_name!r} to another"
+            f" group {base_command.name!r} that is in chain mode."
+        )
+    else:
+        message = (
+            f"Found the group {cmd_name!r} as subcommand to another group "
+            f" {base_command.name!r} that is in chain mode. This is not supported."
+        )
+
+    raise RuntimeError(message)
+
+def batch(iterable: cabc.Iterable[V], batch_size: int) -> list[tuple[V, ...]]:
+    return list(zip(*repeat(iter(iterable), batch_size), strict=False))
+
+@contextmanager
+def augment_usage_errors(
+    ctx: Context, param: Parameter | None = None
+) -> cabc.Iterator[None]:
+    """Context manager that attaches extra information to exceptions."""
+    try:
+        yield
+    except BadParameter as e:
+        if e.ctx is None:
+            e.ctx = ctx
+        if param is not None and e.param is None:
+            e.param = param
+        raise
+    except UsageError as e:
+        if e.ctx is None:
+            e.ctx = ctx
+        raise
+
+def iter_params_for_processing(
+    invocation_order: cabc.Sequence[Parameter],
+    declaration_order: cabc.Sequence[Parameter],
+) -> list[Parameter]:
+    """Returns all declared parameters in the order they should be processed.
+
+    The declared parameters are re-shuffled depending on the order in which
+    they were invoked, as well as the eagerness of each parameters.
+
+    The invocation order takes precedence over the declaration order. I.e. the
+    order in which the user provided them to the CLI is respected.
+
+    This behavior and its effect on callback evaluation is detailed at:
+    https://click.palletsprojects.com/en/stable/advanced/#callback-evaluation-order
+    """
+
+    def sort_key(item: Parameter) -> tuple[bool, float]:
+        try:
+            idx: float = invocation_order.index(item)
+        except ValueError:
+            idx = float("inf")
+
+        return not item.is_eager, idx
+
+    return sorted(declaration_order, key=sort_key)
+
+class ParameterSource(enum.Enum):
+    """This is an :class:`~enum.Enum` that indicates the source of a
+    parameter's value.
+
+    Use :meth:`click.Context.get_parameter_source` to get the
+    source for a parameter by name.
+
+    .. versionchanged:: 8.0
+        Use :class:`~enum.Enum` and drop the ``validate`` method.
+
+    .. versionchanged:: 8.0
+        Added the ``PROMPT`` value.
+    """
+
+    COMMANDLINE = enum.auto()
+    """The value was provided by the command line args."""
+
+// === Python - FastAPI ===
+// Source: github.com/tiangolo/fastapi
+
+class FastAPI(Starlette):
+    """
+    `FastAPI` app class, the main entrypoint to use FastAPI.
+
+    Read more in the
+    [FastAPI docs for First Steps](https://fastapi.tiangolo.com/tutorial/first-steps/).
+
+    ## Example
+
+    ```python
+    from fastapi import FastAPI
+
+    app = FastAPI()
+    ```
+    """
+
+    def __init__(
+        self: AppType,
+        *,
+        debug: Annotated[
+            bool,
+            Doc(
+                """
+                Boolean indicating if debug tracebacks should be returned on server
+                errors.
+
+                Read more in the
+                [Starlette docs for Applications](https://www.starlette.dev/applications/#instantiating-the-application).
+                """
+            ),
+        ] = False,
+        routes: Annotated[
+            list[BaseRoute] | None,
+            Doc(
+                """
+                **Note**: you probably shouldn't use this parameter, it is inherited
+                from Starlette and supported for compatibility.
+
+                ---
+
+                A list of routes to serve incoming HTTP and WebSocket requests.
+                """
+            ),
+            deprecated(
+                """
+                You normally wouldn't use this parameter with FastAPI, it is inherited
+                from Starlette and supported for compatibility.
+
+                In FastAPI, you normally would use the *path operation methods*,
+                like `app.get()`, `app.post()`, etc.
+                """
+            ),
+        ] = None,
+        title: Annotated[
+            str,
+            Doc(
+                """
+                The title of the API.
+
+                It will be added to the generated OpenAPI (e.g. visible at `/docs`).
+
+                Read more in the
+                [FastAPI docs for Metadata and Docs URLs](https://fastapi.tiangolo.com/tutorial/metadata/#metadata-for-api).
+
+                **Example**
+
+                ```python
+                from fastapi import FastAPI
+
+                app = FastAPI(title="ChimichangApp")
+                ```
+                """
+            ),
+        ] = "FastAPI",
+        summary: Annotated[
+            str | None,
+            Doc(
+                """
+                A short summary of the API.
+
+                It will be added to the generated OpenAPI (e.g. visible at `/docs`).
+
+                Read more in the
+                [FastAPI docs for Metadata and Docs URLs](https://fastapi.tiangolo.com/tutorial/metadata/#metadata-for-api).
+
+                **Example**
+
+                ```python
+                from fastapi import FastAPI
+
+                app = FastAPI(summary="Deadpond's favorite app. Nuff said.")
+                ```
+                """
+            ),
+        ] = None,
+        description: Annotated[
+            str,
+            Doc(
+                '''
+                A description of the API. Supports Markdown (using
+                [CommonMark syntax](https://commonmark.org/)).
+
+                It will be added to the generated OpenAPI (e.g. visible at `/docs`).
+
+                Read more in the
+                [FastAPI docs for Metadata and Docs URLs](https://fastapi.tiangolo.com/tutorial/metadata/#metadata-for-api).
+
+                **Example**
+
+                ```python
+                from fastapi import FastAPI
+
+                app = FastAPI(
+                    description="""
+                                ChimichangApp API helps you do awesome stuff. 🚀
+
+                                ## Items
+
+                                You can **read items**.
+
+                                ## Users
+
+                                You will be able to:
+
+                                * **Create users** (_not implemented_).
+                                * **Read users** (_not implemented_).
+
+                                """
+                )
+                ```
+                '''
+            ),
+        ] = "",
+        version: Annotated[
+            str,
+            Doc(
+                """
+                The version of the API.
+
+                **Note** This is the version of your application, not the version of
+
+-- SQL - Complex Analytics Query
+WITH monthly_stats AS (
+    SELECT 
+        DATE_TRUNC('month', created_at) AS month,
+        model_name,
+        COUNT(*) AS token_count,
+        AVG(frequency) AS avg_freq,
+        PERCENTILE_CONT(0.95) WITHIN GROUP (ORDER BY frequency) AS p95_freq
+    FROM token_frequencies
+    WHERE created_at >= '2024-01-01'
+    GROUP BY 1, 2
+),
+ranked AS (
+    SELECT *,
+        ROW_NUMBER() OVER (PARTITION BY month ORDER BY token_count DESC) AS rank,
+        LAG(token_count) OVER (PARTITION BY model_name ORDER BY month) AS prev_count
+    FROM monthly_stats
+)
+SELECT 
+    month,
+    model_name,
+    token_count,
+    avg_freq,
+    p95_freq,
+    CASE 
+        WHEN prev_count IS NULL THEN NULL
+        ELSE ROUND((token_count - prev_count)::numeric / prev_count * 100, 2)
+    END AS growth_pct
+FROM ranked
+WHERE rank <= 5
+ORDER BY month DESC, rank;
+
+CREATE INDEX CONCURRENTLY idx_token_freq_model 
+    ON token_frequencies (model_name, frequency DESC)
+    WHERE frequency > 0;
+
+-- SQL - Window Functions and CTEs
+WITH RECURSIVE category_tree AS (
+    SELECT id, name, parent_id, 1 AS depth, CAST(name AS VARCHAR(1000)) AS path
+    FROM categories WHERE parent_id IS NULL
+    UNION ALL
+    SELECT c.id, c.name, c.parent_id, ct.depth + 1, 
+           CAST(ct.path || ' > ' || c.name AS VARCHAR(1000))
+    FROM categories c JOIN category_tree ct ON c.parent_id = ct.id
+    WHERE ct.depth < 5
+)
+SELECT * FROM category_tree ORDER BY path;
+
+-- SQL - Pivot and Aggregation
+SELECT 
+    product_category,
+    SUM(CASE WHEN quarter = 'Q1' THEN revenue ELSE 0 END) AS q1_revenue,
+    SUM(CASE WHEN quarter = 'Q2' THEN revenue ELSE 0 END) AS q2_revenue,
+    SUM(CASE WHEN quarter = 'Q3' THEN revenue ELSE 0 END) AS q3_revenue,
+    SUM(CASE WHEN quarter = 'Q4' THEN revenue ELSE 0 END) AS q4_revenue,
+    SUM(revenue) AS total_revenue,
+    ROUND(SUM(revenue) / NULLIF(SUM(units_sold), 0), 2) AS avg_price_per_unit
+FROM quarterly_sales
+WHERE fiscal_year = 2024
+GROUP BY ROLLUP (product_category)
+HAVING SUM(revenue) > 10000
+ORDER BY total_revenue DESC;
+
+#!/bin/bash
+# === Shell - Automated Corpus Collection Pipeline ===
+set -euo pipefail
+IFS=$'\n\t'
+
+readonly CORPUS_DIR="${HOME}/project/corpus"
+readonly LOG_FILE="${CORPUS_DIR}/collection.log"
+readonly MAX_RETRIES=3
+readonly CHUNK_SIZE=400
+
+log() { echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*" | tee -a "$LOG_FILE"; }
+
+collect_wikipedia() {
+    local topic="$1"
+    local output="${CORPUS_DIR}/wiki_${topic}.txt"
+    
+    for ((i=1; i<=MAX_RETRIES; i++)); do
+        if curl -sfL "https://en.wikipedia.org/wiki/${topic}" \
+            -H "User-Agent: CorpusBuilder/1.0" \
+            -o "${output}.html" 2>/dev/null; then
+            
+            sed -e 's/<[^>]*>//g' -e '/^$/d' "${output}.html" > "$output"
+            local size=$(wc -c < "$output")
+            log "OK: ${topic} (${size} bytes)"
+            rm -f "${output}.html"
+            return 0
+        fi
+        log "RETRY ${i}/${MAX_RETRIES}: ${topic}"
+        sleep $((i * 2))
+    done
+    log "FAIL: ${topic}"
+    return 1
+}
+
+process_jsonl() {
+    local input="$1"
+    local output="$2"
+    
+    jq -r '.text' "$input" | while IFS= read -r line; do
+        echo "$line" | fold -s -w 80
+    done > "$output"
+    
+    local lines=$(wc -l < "$output")
+    local bytes=$(wc -c < "$output")
+    log "Processed: ${lines} lines, ${bytes} bytes"
+}
+
+main() {
+    mkdir -p "$CORPUS_DIR"
+    log "Starting corpus collection..."
+    
+    local topics=("Artificial_intelligence" "Machine_learning" "Natural_language_processing")
+    local success=0 fail=0
+    
+    for topic in "${topics[@]}"; do
+        if collect_wikipedia "$topic"; then
+            ((success++))
+        else
+            ((fail++))
+        fi
+        sleep 2
+    done
+    
+    cat "${CORPUS_DIR}"/wiki_*.txt > "${CORPUS_DIR}/raw_corpus.txt"
+    local total=$(wc -c < "${CORPUS_DIR}/raw_corpus.txt")
+    log "Done: ${success} succeeded, ${fail} failed, total ${total} bytes"
+}
+
+main "$@"
+
+# === Python - Data Science / Pandas ===
+import pandas as pd
+import numpy as np
+from scipy.stats import spearmanr
+from sklearn.metrics.pairwise import cosine_similarity
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+def analyze_tokenizer_similarity(hit_vectors_path: str, labels_path: str):
+    """Complete tokenizer similarity analysis pipeline."""
+    
+    df = pd.read_csv(hit_vectors_path)
+    labels = pd.read_csv(labels_path)
+    
+    model_names = df['model_name'].values
+    paths = df['path'].values
+    vectors = df.iloc[:, 2:].values.astype(np.float64)
+    
+    n_models = len(model_names)
+    
+    # 1. Jaccard Similarity
+    jaccard_sim = np.zeros((n_models, n_models))
+    for i in range(n_models):
+        for j in range(n_models):
+            intersection = np.sum(np.minimum(vectors[i], vectors[j]))
+            union = np.sum(np.maximum(vectors[i], vectors[j]))
+            jaccard_sim[i, j] = intersection / union if union > 0 else 0.0
+    
+    # 2. Cosine Similarity
+    cos_sim = cosine_similarity(vectors)
+    
+    # 3. Weighted Overlap
+    weighted_sim = np.zeros((n_models, n_models))
+    for i in range(n_models):
+        for j in range(n_models):
+            min_sum = np.sum(np.minimum(vectors[i], vectors[j]))
+            max_sum = np.sum(np.maximum(vectors[i], vectors[j]))
+            weighted_sim[i, j] = min_sum / max_sum if max_sum > 0 else 0.0
+    
+    # Visualization
+    fig, axes = plt.subplots(1, 3, figsize=(24, 7))
+    for ax, sim, title in zip(axes,
+                               [jaccard_sim, cos_sim, weighted_sim],
+                               ['Jaccard', 'Cosine', 'Weighted Overlap']):
+        sns.heatmap(sim, xticklabels=model_names, yticklabels=model_names,
+                    annot=True, fmt='.3f', cmap='YlOrRd', ax=ax,
+                    vmin=0, vmax=1, square=True)
+        ax.set_title(title, fontsize=14, fontweight='bold')
+        ax.tick_params(axis='x', rotation=45)
+    
+    plt.tight_layout()
+    plt.savefig('analysis/similarity_heatmap.png', dpi=150, bbox_inches='tight')
+    
+    rho, p_value = spearmanr(labels['tokenizer_family'].values, jaccard_sim.mean(axis=1))
+    
+    return {
+        'jaccard': jaccard_sim,
+        'cosine': cos_sim,
+        'weighted': weighted_sim,
+        'spearman_rho': rho,
+        'spearman_p': p_value
+    }
+
+# === Python - Async Web Scraper ===
+import asyncio
+import aiohttp
+from dataclasses import dataclass, field
+from typing import Optional
+from urllib.parse import urljoin, urlparse
+
+@dataclass
+class CrawlResult:
+    url: str
+    status: int
+    content_type: str
+    body: str = ""
+    error: Optional[str] = None
+    links: list[str] = field(default_factory=list)
+
+class AsyncCrawler:
+    def __init__(self, max_concurrent: int = 10, timeout: int = 30):
+        self.semaphore = asyncio.Semaphore(max_concurrent)
+        self.timeout = aiohttp.ClientTimeout(total=timeout)
+        self.visited: set[str] = set()
+        self.results: list[CrawlResult] = []
+    
+    async def fetch(self, session: aiohttp.ClientSession, url: str) -> CrawlResult:
+        async with self.semaphore:
+            try:
+                async with session.get(url, timeout=self.timeout) as response:
+                    body = await response.text()
+                    return CrawlResult(
+                        url=url,
+                        status=response.status,
+                        content_type=response.content_type or "",
+                        body=body[:10000],
+                    )
+            except Exception as e:
+                return CrawlResult(url=url, status=0, content_type="", error=str(e))
+    
+    async def crawl(self, urls: list[str]) -> list[CrawlResult]:
+        async with aiohttp.ClientSession() as session:
+            tasks = [self.fetch(session, url) for url in urls if url not in self.visited]
+            self.visited.update(urls)
+            results = await asyncio.gather(*tasks, return_exceptions=True)
+            for r in results:
+                if isinstance(r, CrawlResult):
+                    self.results.append(r)
+            return self.results
+
+# === JavaScript/TypeScript - Modern Patterns ===
+// Tokenizer comparison web interface
+import React, { useState, useEffect, useMemo, useCallback } from 'react';
+import { createContext, useContext, useReducer } from 'react';
+
+interface TokenizerModel {
+  name: string;
+  vocabSize: number;
+  family: string;
+  path: 'A' | 'B';
+  hitVector: number[];
+}
+
+interface ComparisonState {
+  models: TokenizerModel[];
+  selectedPair: [string, string] | null;
+  similarityMetric: 'jaccard' | 'cosine' | 'weighted';
+  loading: boolean;
+  error: string | null;
+}
+
+type Action =
+  | { type: 'SET_MODELS'; payload: TokenizerModel[] }
+  | { type: 'SELECT_PAIR'; payload: [string, string] }
+  | { type: 'SET_METRIC'; payload: ComparisonState['similarityMetric'] }
+  | { type: 'SET_LOADING'; payload: boolean }
+  | { type: 'SET_ERROR'; payload: string | null };
+
+function comparisonReducer(state: ComparisonState, action: Action): ComparisonState {
+  switch (action.type) {
+    case 'SET_MODELS':
+      return { ...state, models: action.payload, loading: false };
+    case 'SELECT_PAIR':
+      return { ...state, selectedPair: action.payload };
+    case 'SET_METRIC':
+      return { ...state, similarityMetric: action.payload };
+    case 'SET_LOADING':
+      return { ...state, loading: action.payload };
+    case 'SET_ERROR':
+      return { ...state, error: action.payload, loading: false };
+    default:
+      return state;
+  }
+}
+
+const useTokenizerComparison = () => {
+  const [state, dispatch] = useReducer(comparisonReducer, {
+    models: [],
+    selectedPair: null,
+    similarityMetric: 'jaccard',
+    loading: true,
+    error: null,
+  });
+
+  const similarity = useMemo(() => {
+    if (!state.selectedPair) return null;
+    const [a, b] = state.selectedPair;
+    const modelA = state.models.find(m => m.name === a);
+    const modelB = state.models.find(m => m.name === b);
+    if (!modelA || !modelB) return null;
+
+    const vecA = modelA.hitVector;
+    const vecB = modelB.hitVector;
+
+    switch (state.similarityMetric) {
+      case 'jaccard': {
+        const intersection = vecA.reduce((sum, v, i) => sum + Math.min(v, vecB[i]), 0);
+        const union = vecA.reduce((sum, v, i) => sum + Math.max(v, vecB[i]), 0);
+        return union > 0 ? intersection / union : 0;
+      }
+      case 'cosine': {
+        const dot = vecA.reduce((sum, v, i) => sum + v * vecB[i], 0);
+        const magA = Math.sqrt(vecA.reduce((sum, v) => sum + v * v, 0));
+        const magB = Math.sqrt(vecB.reduce((sum, v) => sum + v * v, 0));
+        return magA * magB > 0 ? dot / (magA * magB) : 0;
+      }
+      default:
+        return null;
+    }
+  }, [state.selectedPair, state.similarityMetric, state.models]);
+
+  return { state, dispatch, similarity };
+};
+
+// === C++ - Template Metaprogramming ===
+#include <iostream>
+#include <vector>
+#include <string>
+#include <unordered_map>
+#include <algorithm>
+#include <memory>
+#include <functional>
+#include <stdexcept>
+#include <cassert>
+
+namespace tokenizer {
+
+template <typename CharT = char>
+class BPETokenizer {
+public:
+    using StringT = std::basic_string<CharT>;
+    using VocabMap = std::unordered_map<StringT, int>;
+    using MergeRule = std::pair<StringT, StringT>;
+    
+    explicit BPETokenizer(const std::string& vocab_path) {
+        load_vocab(vocab_path);
+    }
+    
+    std::vector<StringT> tokenize(const StringT& text) const {
+        std::vector<StringT> tokens;
+        auto words = pre_tokenize(text);
+        
+        for (const auto& word : words) {
+            auto subtokens = apply_bpe(word);
+            tokens.insert(tokens.end(), subtokens.begin(), subtokens.end());
+        }
+        return tokens;
+    }
+    
+    size_t vocab_size() const noexcept { return vocab_.size(); }
+    
+    bool contains(const StringT& token) const {
+        return vocab_.find(token) != vocab_.end();
+    }
+
+private:
+    VocabMap vocab_;
+    std::vector<MergeRule> merges_;
+    
+    void load_vocab(const std::string& path) {
+        // Load vocabulary from file
+    }
+    
+    std::vector<StringT> pre_tokenize(const StringT& text) const {
+        std::vector<StringT> words;
+        StringT current;
+        for (const auto& ch : text) {
+            if (std::isspace(ch)) {
+                if (!current.empty()) {
+                    words.push_back(std::move(current));
+                    current.clear();
+                }
+                current += ch;
+            } else {
+                current += ch;
+            }
+        }
+        if (!current.empty()) words.push_back(current);
+        return words;
+    }
+    
+    std::vector<StringT> apply_bpe(const StringT& word) const {
+        std::vector<StringT> result = {word};
+        for (const auto& [left, right] : merges_) {
+            // Merge adjacent pairs matching the rule
+        }
+        return result;
+    }
+};
+
+}  // namespace tokenizer
+
+int main() {
+    try {
+        tokenizer::BPETokenizer<> tok("vocab.json");
+        auto tokens = tok.tokenize("Hello, world! This is a test.");
+        
+        std::cout << "Vocab size: " << tok.vocab_size() << std::endl;
+        std::cout << "Tokens: [";
+        for (size_t i = 0; i < tokens.size(); ++i) {
+            std::cout << "\"" << tokens[i] << "\"";
+            if (i + 1 < tokens.size()) std::cout << ", ";
+        }
+        std::cout << "]" << std::endl;
+        
+    } catch (const std::exception& e) {
+        std::cerr << "Error: " << e.what() << std::endl;
+        return 1;
+    }
+    return 0;
+}
+
+# === Rust - Async and Error Handling ===
+use std::collections::HashMap;
+use std::path::Path;
+use tokio::fs;
+use serde::{Deserialize, Serialize};
+use anyhow::{Context, Result};
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+struct TokenEntry {
+    text: String,
+    frequency: u64,
+    model_count: usize,
+}
+
+#[derive(Debug, Serialize, Deserialize)]
+struct VocabFingerprint {
+    model_name: String,
+    path_type: char,
+    hit_vector: Vec<u8>,
+}
+
+async fn load_core_vocab(path: &Path) -> Result<Vec<String>> {
+    let content = fs::read_to_string(path)
+        .await
+        .with_context(|| format!("Failed to read vocab file: {}", path.display()))?;
+    
+    let tokens: Vec<String> = serde_json::from_str(&content)
+        .context("Failed to parse vocab JSON")?;
+    
+    assert!(tokens.len() == 1000, "Expected 1000 core tokens, got {}", tokens.len());
+    Ok(tokens)
+}
+
+
+=== CATEGORY: Numbers and Mathematics ===
+
+[Integers of various sizes]
+Small: 0, 1, 2, 3, 5, 7, 10, 13, 42, 64, 99, 100, 128, 255, 256, 512, 999
+Medium: 1000, 1024, 2048, 4096, 8192, 10000, 32768, 65535, 65536, 99999
+Large: 100000, 131072, 1000000, 1048576, 10000000, 100000000, 999999999
+Very large: 1000000000, 2147483647, 4294967295, 9999999999, 1000000000000
+Negative: -1, -7, -42, -100, -255, -1000, -999999, -2147483648
+Hex: 0x0, 0xFF, 0x1A3F, 0xDEADBEEF, 0xCAFEBABE, 0x7FFFFFFF
+Octal: 0o7, 0o77, 0o777, 0o1234, 0o177777
+Binary: 0b0, 0b1, 0b1010, 0b11111111, 0b1000000000000000
+
+Powers of two: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 1048576, 2097152, 4194304, 8388608, 16777216, 33554432, 67108864, 134217728, 268435456, 536870912, 1073741824, 2147483648, 4294967296
+
+Fibonacci sequence: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465
+
+Prime numbers up to 500: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 157, 163, 167, 173, 179, 181, 191, 193, 197, 199, 211, 223, 227, 229, 233, 239, 241, 251, 257, 263, 269, 271, 277, 281, 283, 293, 307, 311, 313, 317, 331, 337, 347, 349, 353, 359, 367, 373, 379, 383, 389, 397, 401, 409, 419, 421, 431, 433, 439, 443, 449, 457, 461, 463, 467, 479, 487, 491, 499
+
+[Floating point numbers]
+Simple: 0.0, 0.1, 0.5, 1.0, 3.14, 2.72, 1.41, 1.73, 0.001, 0.0001
+High precision: 3.14159265358979323846, 2.71828182845904523536, 1.41421356237309504880
+More precision: 1.73205080756887729353, 2.23606797749978969641, 1.61803398874989484820
+Scientific: 1e0, 1e3, 1e6, 1e9, 1e-3, 1e-6, 1e-9, 1e12, 1e15, 1e-12, 1e-15
+Standard form: 2.998e8, 6.022e23, 1.602e-19, 6.626e-34, 1.381e-23, 9.109e-31
+Negative: -3.14, -0.001, -2.998e8, -273.15, -459.67
+Special: Infinity, -Infinity, NaN, 0.0, -0.0
+Repeating decimals: 0.333333333, 0.666666667, 0.142857142857, 0.090909090909
+Irrational approximations: sqrt(2)=1.414213562, sqrt(3)=1.732050808, sqrt(5)=2.236067977, sqrt(7)=2.645751311
+
+Physical constants:
+  Speed of light: 299792458 m/s = 2.998e8 m/s
+  Planck constant: 6.62607015e-34 J·s
+  Reduced Planck: 1.054571817e-34 J·s
+  Boltzmann constant: 1.380649e-23 J/K
+  Avogadro number: 6.02214076e23 mol^-1
+  Electron mass: 9.1093837015e-31 kg
+  Proton mass: 1.67262192369e-27 kg
+  Neutron mass: 1.67492749804e-27 kg
+  Elementary charge: 1.602176634e-19 C
+  Gravitational constant: 6.67430e-11 m^3 kg^-1 s^-2
+  Vacuum permittivity: 8.8541878128e-12 F/m
+  Vacuum permeability: 1.25663706212e-6 N/A^2
+  Fine structure constant: 7.2973525693e-3
+  Rydberg constant: 10973731.568160 m^-1
+  Stefan-Boltzmann: 5.670374419e-8 W m^-2 K^-4
+  Gas constant: 8.314462618 J/(mol·K)
+  Atomic mass unit: 1.66053906660e-27 kg
+
+[Date and time formats]
+ISO 8601: 2024-01-15, 2024-06-30, 2024-12-31, 2025-03-10, 2023-07-04, 2022-11-28
+US format: 01/15/2024, 06/30/2024, 12/31/2024, 03/10/2025, 07/04/2023, 11/28/2022
+EU format: 15/01/2024, 30/06/2024, 31/12/2024, 10/03/2025, 04/07/2023, 28/11/2022
+Compact: 20240115, 20240630, 20241231, 20250310, 20230704, 20221128
+Long form: January 15, 2024; June 30th, 2024; December 31st, 2024; March 10, 2025
+Chinese: 2024年1月15日, 2024年6月30日, 2025年3月10日, 2023年7月4日
+Japanese: 2024年1月15日 (月), 2024年6月30日 (日), 令和6年1月15日
+Korean: 2024년 1월 15일, 2024년 6월 30일
+
+24-hour time: 00:00:00, 06:30:15, 09:15:30, 12:00:00, 14:30:00, 18:45:22, 23:59:59
+12-hour time: 12:00 AM, 6:30 AM, 9:15 AM, 12:00 PM, 2:30 PM, 6:45 PM, 11:59 PM
+ISO 8601 datetime: 2024-01-15T09:30:00Z, 2024-06-30T14:30:00+08:00, 2024-12-31T23:59:59-05:00
+Unix timestamps: 1704067200, 1719705600, 1735689600, 0, 2147483647, 1000000000
+Duration: 2h 30m 15s, PT2H30M15S, 90 minutes, 1.5 hours, 3600 seconds
+Relative: 3 days ago, 2 weeks from now, last Monday, next Friday, yesterday, tomorrow
+Cron: 0 9 * * 1-5, */15 * * * *, 0 0 1 * *, 30 14 * * 0
+
+[Currency and financial data]
+USD: $0.01, $0.99, $1.00, $9.99, $42.50, $100.00, $999.99, $1,234.56
+USD large: $10,000.00, $100,000.00, $1,000,000.00, $1,234,567,890.12, $999,999,999.99
+EUR: €0.99, €45.00, €1,234.56, €999,999.99, €12,345,678.90
+GBP: £9.99, £45.50, £999.99, £1,234,567.89, £10,000,000.00
+JPY: ¥100, ¥1,980, ¥12,800, ¥999,999, ¥1,234,567, ¥123,456,789
+CNY: ¥2,580, ¥12,800, ¥99,999, ¥1,234,567.89, 人民币 12,345.67 元, 人民币 1,000,000.00 元
+Other: ₹999, ₹12,345, ₩15,000, ₩1,234,567, ₿0.00234, ₿1.23456789, CHF 1,234.56, CAD $99.99, AUD $150.00, SGD $2,345.67, HKD $7,800.00, TWD $30,000
+
+Financial metrics - Company A:
+Revenue: $4,567,890.12 | Growth: +23.4% YoY | Margin: 18.7%
+Market cap: $2.87T | P/E ratio: 28.3x | EPS: $6.73
+Dividend yield: 1.52% | Beta: 0.93 | 52-week range: $124.17 - $199.62
+EBITDA: $890M | Debt/Equity: 0.45 | ROE: 156.7%
+Quarterly revenue: Q1 $12.3B, Q2 $13.5B, Q3 $14.2B, Q4 $15.1B
+Free cash flow: $3.2B | Operating income: $5.6B | Net income: $4.1B
+Total assets: $365.7B | Total liabilities: $287.9B | Shareholders' equity: $77.8B
+
+Financial metrics - Company B:
+Revenue: ¥298,765,432,100 | Growth: +15.2% YoY | Margin: 22.3%
+Market cap: ¥4.5T | P/E ratio: 35.7x | EPS: ¥234.56
+ROA: 8.9% | Current ratio: 2.1 | Quick ratio: 1.8
+Revenue breakdown: 国内 65%, 海外 35%
+
+Stock prices: AAPL $187.32 (+1.24%), GOOGL $141.80 (-0.53%), MSFT $404.72 (+0.89%), AMZN $178.25 (+2.15%), NVDA $721.33 (+3.67%), TSLA $175.10 (-1.92%), META $474.99 (+0.31%)
+
+Exchange rates (2024-03-10):
+USD/EUR: 0.9178 | USD/GBP: 0.7856 | USD/JPY: 147.23 | USD/CNY: 7.1892
+EUR/GBP: 0.8560 | GBP/JPY: 187.40 | AUD/USD: 0.6589 | USD/CHF: 0.8789
+USD/CAD: 1.3478 | USD/INR: 82.87 | USD/KRW: 1326.50 | BTC/USD: 68,432.50
+
+[Mathematical expressions and formulas]
+Algebra:
+f(x) = 3x^2 + 2x - 7
+g(x, y) = x^2*y - x*y^2 + 2xy
+h(t) = e^(-t/tau) * sin(2*pi*f*t + phi)
+Quadratic formula: x = (-b +/- sqrt(b^2 - 4ac)) / 2a
+Cubic: ax^3 + bx^2 + cx + d = 0
+Polynomial: P(x) = a_n*x^n + a_(n-1)*x^(n-1) + ... + a_1*x + a_0
+
+Calculus:
+integral from 0 to infinity of e^(-x^2) dx = sqrt(pi)/2
+d/dx [sin(x)] = cos(x)
+d/dx [e^x] = e^x
+d/dx [ln(x)] = 1/x
+d/dx [x^n] = n*x^(n-1)
+partial f / partial x = 2xy + y^2
+nabla^2 phi = partial^2 phi/partial x^2 + partial^2 phi/partial y^2 + partial^2 phi/partial z^2
+lim(n->infinity) (1 + 1/n)^n = e
+integral of x^n dx = x^(n+1)/(n+1) + C for n != -1
+Taylor series: e^x = sum(n=0 to inf) x^n / n! = 1 + x + x^2/2! + x^3/3! + ...
+Fourier transform: F(omega) = integral from -inf to inf of f(t)*e^(-i*omega*t) dt
+Laplace transform: L{f(t)} = integral from 0 to inf of f(t)*e^(-st) dt
+
+Linear Algebra:
+Matrix A = [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+Matrix B = [[a, b], [c, d]], det(B) = ad - bc
+Eigenvalue equation: Av = lambda*v
+||v|| = sqrt(v_1^2 + v_2^2 + ... + v_n^2)
+A^(-1)*A = A*A^(-1) = I
+Trace: tr(A) = sum of diagonal elements
+Matrix multiplication: (AB)_ij = sum_k A_ik * B_kj
+Singular value decomposition: A = U * Sigma * V^T
+Rank: rank(A) = dim(col(A)) = dim(row(A))
+
+Statistics:
+Mean: mu = sum(i=1 to n) x_i / n
+Variance: sigma^2 = sum(i=1 to n) (x_i - mu)^2 / (n-1)
+Standard deviation: sigma = sqrt(variance)
+Bayes' theorem: P(A|B) = P(B|A) * P(A) / P(B)
+z-score: z = (x - mu) / sigma
+R^2 = 1 - SS_res / SS_tot
+Correlation: r = cov(X,Y) / (sigma_X * sigma_Y)
+Chi-squared: chi^2 = sum (O_i - E_i)^2 / E_i
+t-statistic: t = (x_bar - mu_0) / (s / sqrt(n))
+F-statistic: F = MSB / MSW
+Normal distribution: f(x) = (1/(sigma*sqrt(2*pi))) * e^(-(x-mu)^2 / (2*sigma^2))
+Binomial: P(X=k) = C(n,k) * p^k * (1-p)^(n-k)
+Poisson: P(X=k) = (lambda^k * e^(-lambda)) / k!
+Entropy: H(X) = -sum P(x) * log2(P(x))
+KL divergence: D_KL(P||Q) = sum P(x) * log(P(x)/Q(x))
+
+Complexity:
+O(1), O(log n), O(sqrt(n)), O(n), O(n log n), O(n^2), O(n^3), O(2^n), O(n!)
+Theta(n log n), Omega(n), o(n^2)
+Master theorem: T(n) = aT(n/b) + f(n)
+Amortized: O(1) for dynamic array append
+Space complexity: O(n) for merge sort, O(log n) for quicksort (average), O(1) for heapsort
+
+[Set theory and logic]
+For all x in R: x^2 >= 0
+There exists n in N: n > 10^9
+A union B, A intersect B, A \ B, A subset B, A subseteq B
+De Morgan: not(A and B) iff (not A or not B)
+not(A or B) iff (not A and not B)
+Distributive: A and (B or C) iff (A and B) or (A and C)
+Modus ponens: if (P -> Q) and P, then Q
+Modus tollens: if (P -> Q) and not Q, then not P
+Contrapositive: (P -> Q) iff (not Q -> not P)
+Power set: |P(S)| = 2^|S|
+Cardinality: |N| = |Z| = |Q| = aleph_0, |R| = 2^aleph_0 = c
+
+Famous identities:
+Euler: e^(i*pi) + 1 = 0
+Pythagorean: a^2 + b^2 = c^2
+Fibonacci: F(n) = F(n-1) + F(n-2), F(0)=0, F(1)=1
+Golden ratio: phi = (1 + sqrt(5)) / 2 = 1.6180339887...
+e = lim(n->inf) (1 + 1/n)^n = 2.7182818284...
+Catalan number: C_n = (2n)! / ((n+1)! * n!)
+Stirling's approximation: n! ~ sqrt(2*pi*n) * (n/e)^n
+Basel problem: sum(n=1 to inf) 1/n^2 = pi^2/6
+
+[Network addresses and identifiers]
+IPv4: 0.0.0.0, 127.0.0.1, 192.168.1.1, 10.0.0.1, 172.16.0.1, 255.255.255.0, 255.255.255.255
+IPv4 private: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16
+IPv4 special: 169.254.0.0/16 (link-local), 224.0.0.0/4 (multicast)
+IPv4 CIDR: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 0.0.0.0/0
+IPv6: ::1, ::, fe80::1, 2001:0db8:85a3:0000:0000:8a2e:0370:7334
+IPv6 short: 2001:db8::1, fe80::1ff:fe23:4567:890a, ::ffff:192.0.2.1
+Port numbers: :22 (SSH), :80 (HTTP), :443 (HTTPS), :3000, :3306 (MySQL), :5432 (PostgreSQL), :6379 (Redis), :8080, :8443, :27017 (MongoDB), :9200 (Elasticsearch)
+MAC address: 00:1A:2B:3C:4D:5E, FF:FF:FF:FF:FF:FF, AA:BB:CC:DD:EE:FF
+
+UUIDs: 550e8400-e29b-41d4-a716-446655440000, 6ba7b810-9dad-11d1-80b4-00c04fd430c8
+SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+MD5: d41d8cd98f00b204e9800998ecf8427e
+Base64: SGVsbG8gV29ybGQh, dG9rZW5pemVy, YXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2U=
+
+Coordinates:
+37.7749 N, 122.4194 W  (San Francisco)
+31.2304 N, 121.4737 E  (Shanghai)
+35.6762 N, 139.6503 E  (Tokyo)
+51.5074 N, 0.1278 W   (London)
+48.8566 N, 2.3522 E   (Paris)
+40.7128 N, 74.0060 W  (New York)
+-33.8688 S, 151.2093 E (Sydney)
+55.7558 N, 37.6173 E  (Moscow)
+GPS decimal: 37.422160, -122.084270  (Googleplex)
+GPS DMS: 37d25'19.8"N 122d5'3.4"W
+
+[Measurement units and conversions]
+Length: 1 inch = 2.54 cm, 1 foot = 30.48 cm, 1 mile = 1.609 km, 1 meter = 3.281 feet
+Mass: 1 pound = 453.592 g, 1 kg = 2.205 lbs, 1 ounce = 28.3495 g, 1 ton = 907.185 kg
+Volume: 1 gallon = 3.785 L, 1 liter = 0.264 gallons, 1 cup = 236.588 mL, 1 fl oz = 29.574 mL
+Temperature: F = C * 9/5 + 32, C = (F - 32) * 5/9, K = C + 273.15
+  Water boils: 100 C = 212 F = 373.15 K
+  Water freezes: 0 C = 32 F = 273.15 K
+  Absolute zero: -273.15 C = -459.67 F = 0 K
+  Room temperature: 20 C = 68 F = 293.15 K
+  Body temperature: 37 C = 98.6 F = 310.15 K
+Data: 1 KB = 1024 bytes, 1 MB = 1048576 bytes, 1 GB = 1073741824 bytes, 1 TB = 1099511627776 bytes
+Speed: 1 m/s = 3.6 km/h = 2.237 mph, Mach 1 = 343 m/s = 1235 km/h
+Pressure: 1 atm = 101325 Pa = 760 mmHg = 14.696 psi
+Energy: 1 eV = 1.602e-19 J, 1 calorie = 4.184 J, 1 kWh = 3.6e6 J
+Power: 1 horsepower = 745.7 W, 1 BTU/h = 0.293 W
+
+[Data sizes in context]
+Model parameters: GPT-4 ~1.8T params, DeepSeek-V3 671B params, LLaMA-3 70B params
+Training tokens: GPT-4 ~13T tokens, DeepSeek-V3 14.8T tokens, LLaMA-3 15T tokens
+Vocabulary sizes: GPT-4 100000, DeepSeek-V3 128000, LLaMA-3 128256, Qwen3 150000+
+Model sizes (FP16): 70B = ~140 GB, 8B = ~16 GB, 671B MoE = ~1.3 TB
+Context lengths: 4096, 8192, 16384, 32768, 65536, 131072, 1048576 tokens
+Batch sizes: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096
+Learning rates: 1e-3, 3e-4, 1e-4, 5e-5, 2e-5, 1e-5, 5e-6
+
+[Numbers in natural language context]
+The population of Tokyo is approximately 13,960,000 as of 2023, making it the world's largest metropolitan area with over 37 million people in the greater region. The city covers an area of 2,194 square kilometers.
+
+The speed of light is exactly 299,792,458 meters per second, or roughly 3.0e8 m/s. In a vacuum, light travels approximately 9.461 trillion kilometers in one year, a distance known as a light-year. The nearest star to Earth, Proxima Centauri, is about 4.24 light-years away.
+
+The human body contains approximately 37.2 trillion cells. The brain alone has roughly 86 billion neurons, each forming an average of 7,000 synaptic connections. The total length of blood vessels in the human body is estimated at 100,000 kilometers.
+
+Global GDP in 2023 was approximately $105.57 trillion, with the United States contributing about $25.46 trillion (24.1%), China about $17.96 trillion (17.0%), and Japan about $4.23 trillion (4.0%). Per capita GDP varies from over $100,000 in Luxembourg to under $300 in Burundi.
+
+The Earth is approximately 4.543 billion years old. The universe is estimated to be 13.787 billion years old. The observable universe has a diameter of about 93 billion light-years and contains approximately 2 trillion galaxies. Our Milky Way galaxy alone contains between 100 and 400 billion stars.
+
+In computing, a 64-bit integer can represent values from -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807. A 32-bit float has about 7 decimal digits of precision, while a 64-bit double has about 15-17 decimal digits. The largest representable double is approximately 1.7976931348623157e+308.
+
+
+=== CATEGORY: Proper Nouns ===
+
+[Anthropic]
+Anthropic PBC is an American artificial intelligence (AI) company headquartered in San Francisco. It has developed a family of large language models (LLMs) named Claude. Anthropic operates as a public benefit corporation, which researches and develops AI to "study their safety properties at the technological frontier" and use this research to deploy safe models for the public.
+
+Anthropic was founded in 2021 by former members of OpenAI, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively. As of February 2026,[update] Anthropic has an estimated value of $380 billion.
+
+Anthropic was founded in 2021 by seven former employees of OpenAI, including siblings Daniela Amodei and Dario Amodei, the latter of whom was OpenAI's Vice President of Research.
+
+[OpenAI]
+OpenAI is an American artificial intelligence (AI) research organization comprising both a non-profit foundation and a controlled for-profit public benefit corporation (PBC), headquartered in San Francisco. It aims to develop "safe and beneficial" artificial general intelligence (AGI), which it defines as "highly autonomous systems that outperform humans at most economically valuable work".
+
+OpenAI is widely recognized for its development of the GPT family of large language models, the DALL-E series of text-to-image models, and the Sora series of text-to-video models, which have influenced industry research and commercial applications. Its release of ChatGPT in November 2022 has been credited with catalyzing widespread interest in generative AI.
+
+OpenAI was founded in 2015 in Delaware as a nonprofit. A for-profit subsidiary was created in 2019, and restructured in 2025 to operate more independently from the nonprofit. Microsoft previously invested over $13 billion into OpenAI, and provides Azure cloud computing resources. In October 2025, OpenAI conducted a $6.6 billion share sale that valued the company at $500 billion.
+
+[Google DeepMind]
+DeepMind Technologies Limited, trading as Google DeepMind or simply DeepMind, is a British-American artificial intelligence research laboratory which serves as a subsidiary of Alphabet Inc. Founded in the UK in 2010, it was acquired by Google in 2014 and merged with Google AI's Google Brain division to become Google DeepMind in April 2023. The company is headquartered in London, with research centres in the United States, Canada, France, Germany, and Switzerland.
+
+In 2014, DeepMind introduced neural Turing machines (neural networks that can access external memory like a conventional Turing machine). The company has created many neural network models trained with reinforcement learning to play video games and board games. It made headlines in 2016 after its AlphaGo program beat Lee Sedol, a Go world champion, in a five-game match, which was later featured in the documentary AlphaGo. A more general program, AlphaZero, beat the most powerful programs playing go, chess and shogi (Japanese chess) after a few days of play against itself using reinforcement learning. DeepMind has since trained models for game-playing (MuZero, AlphaStar), for geometry (AlphaGeometry), and for algorithm discovery (AlphaEvolve, AlphaDev, AlphaTensor).
+
+In 2020, DeepMind made significant advances in the problem of protein folding with AlphaFold, which achieved state of the art records on benchmark tests for protein folding prediction. In July 2022, it was announced that over 200 million predicted protein structures, representing virtually all known proteins, would be released on the AlphaFold database.
+
+[NVIDIA]
+Nvidia Corporation[a] (/ɛnˈvɪdiə/ en-VID-ee-ə) is an American technology company headquartered in Santa Clara, California. Founded on April 5, 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem, it develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for data science, high-performance computing, video games, and mobile and automotive applications. Nvidia has been described as a Big Tech company.
+
+Originally focused on GPUs for video gaming, Nvidia broadened their use into other markets, including artificial intelligence (AI), professional visualization, and supercomputing. The company's product lines include GeForce GPUs for gaming and creative workloads, and professional GPUs for edge computing, scientific research, and industrial applications. As of the first quarter of 2025, Nvidia held a 92% share of the discrete desktop and laptop GPU market.
+
+In the early 2000s, the company invested over a billion dollars to develop CUDA, a software platform and API that enabled GPUs to run massively parallel programs for a broad range of compute-intensive applications. As a result, as of 2025, Nvidia controlled more than 80% of the market for GPUs used in training and deploying AI models, and provided chips for over 75% of the world's TOP500 supercomputers. The company has also expanded into gaming hardware and services, with products such as the Shield Portable, Shield Tablet, and Shield TV, and operates the GeForce Now cloud gaming service. Furthermore, it has developed the Tegra line of mobile processors for smartphones, tablets, and automotive infotainment systems.
+
+[Geoffrey Hinton]
+Geoffrey Everest Hinton (born 6 December 1947) is a British-Canadian computer scientist, cognitive scientist, cognitive psychologist and Nobel Prize laureate known for his work on artificial neural networks, which earned him the title "the Godfather of AI". He is University Professor Emeritus at the University of Toronto.
+
+From 2013 to 2023, he divided his time working for Google Brain and the University of Toronto before publicly announcing his departure from Google in May 2023, citing concerns about the many risks of artificial intelligence (AI) technology. In 2017, he co-founded and became the chief scientific advisor of the Vector Institute in Toronto.
+
+With David Rumelhart and Ronald J. Williams, Hinton was co-author of a highly cited paper published in 1986 that popularised the backpropagation algorithm for training multi-layer neural networks, although they were not the first to propose the approach. Hinton is viewed as a leading figure in the deep learning community. The image-recognition milestone of the AlexNet designed in collaboration with his students Alex Krizhevsky and Ilya Sutskever for the ImageNet challenge 2012 was a breakthrough in the field of computer vision.
+
+[Yann LeCun]
+Yann André Le Cun (/ləˈkʌn/ lə-KUN; French: [ləkœ̃]; usually spelled LeCun; born 8 July 1960) is a French–American computer scientist working in the fields of artificial intelligence, machine learning, computer vision, robotics and image compression. He is the Jacob T. Schwartz Professor of Computer Science at the Courant Institute of Mathematical Sciences at New York University. He served as Chief AI Scientist at Meta Platforms before leaving to work on his own startup company.
+
+He is well known for his work on optical character recognition and computer vision using convolutional neural networks (CNNs). He is also one of the main creators of the DjVu image compression technology, alongside Léon Bottou and Patrick Haffner. He co-developed the Lush programming language with Léon Bottou.
+
+In 2018, LeCun, Yoshua Bengio, and Geoffrey Hinton received the Turing Award from the Association for Computing Machinery (ACM) for their work on deep learning. The four (including Jürgen Schmidhuber
+) are sometimes referred to as the "Godfathers of AI" and "Godfathers of Deep Learning".
+
+[Meta Platforms]
+Meta Platforms, Inc. (doing business as Meta) is an American multinational technology company headquartered in Menlo Park, California. Meta owns and operates several prominent social media platforms and communication services, including Facebook, Instagram, WhatsApp, Messenger, Threads, Manus and Moltbook. The company also operates an advertising network for its own sites and third parties; as of 2023[update], advertising accounted for 97.8 percent of its total revenue. Meta has been described as a part of Big Tech, which refers to the largest six tech companies in the United States, Alphabet (Google), Amazon, Apple, Meta (Facebook), Microsoft, and Nvidia, which are also the largest companies in the world by market capitalization.
+
+The company was originally established in 2004 as TheFacebook, Inc., and was renamed Facebook, Inc. in 2005. In 2021, it rebranded as Meta Platforms, Inc. to reflect a strategic shift toward developing the metaverse—an interconnected digital ecosystem spanning virtual and augmented reality technologies.
+
+In 2023, Meta was ranked 31st on the Forbes Global 2000 list of the world's largest public companies. As of 2022, it was the world's third-largest spender on research and development, with R&D expenses totaling US$35.3 billion.
+
+[Silicon Valley]
+Silicon Valley is a region in Northern California that is a global center for high technology and innovation. Located in the southern part of the San Francisco Bay Area, it corresponds roughly to the geographical area of the Santa Clara Valley.
+
+The cities of Sunnyvale, Mountain View, Palo Alto and Menlo Park are frequently cited as the birthplace of Silicon Valley. Other major Silicon Valley cities are San Jose, Santa Clara, Redwood City and Cupertino.  As of 2015, the San Jose Metropolitan Area has the third-highest GDP per capita in the world (after Zurich and Oslo), according to the Brookings Institution. As of June 2021, it also had the highest percentage of homes valued at $1 million or more in the United States.
+
+Silicon Valley is home to many of the world's largest high-tech corporations, including the headquarters of more than 30 businesses in the Fortune 1000, and thousands of startup companies. The Bay Area also accounts for one-third of all of the venture capital investment in the United States, which has helped it to become a leading hub and startup ecosystem for high-tech innovation, although the tech ecosystem has recently become more geographically dispersed. It was in Silicon Valley that the silicon-based integrated circuit, the microprocessor, and the microcomputer, among other technologies, were developed. As of 2021[update], Santa Clara and San Mateo Counties employed about a half million information technology workers.
+
+[中国科技公司与产品]
+科大讯飞股份有限公司总部位于安徽省合肥市高新技术开发区。讯飞星火MAX-175B是其旗下大语言模型的代表作之一。科大讯飞在智能语音和自然语言处理领域拥有多项核心技术专利，其语音识别技术在国际评测中多次获得第一名。该公司由刘庆峰于1999年创立，目前在深圳证券交易所上市，股票代码002230。
+
+阿里巴巴集团旗下的通义千问团队开发了Qwen3-235B-A22B，这是一个采用MoE架构的大语言模型，激活参数为22B。通义千问系列模型在多项中英文评测中表现优异。阿里云为通义千问提供了强大的算力支持。阿里巴巴集团由马云于1999年在杭州创立，总部位于浙江省杭州市余杭区。集团旗下还包括淘宝、天猫、支付宝、菜鸟网络、达摩院等多个业务板块。
+
+智谱AI（Zhipu AI）成立于2019年，由清华大学计算机系技术成果转化而来。公司开发了GLM-4-Plus系列模型，CEO为张鹏。GLM系列使用SentencePiece分词器，与DeepSeek和Qwen的BPE分词器家族不同。智谱AI的研究团队源自清华大学知识工程实验室（KEG），由唐杰教授带领。
+
+深度求索（DeepSeek）是杭州的一家人工智能公司，开发了DeepSeek-V3和DeepSeek-R1等大语言模型。DeepSeek-V3拥有671B参数，采用Mixture of Experts架构。该公司以开源策略著称，所有模型均在HuggingFace平台上公开发布。DeepSeek由幻方量化（High-Flyer）孵化，创始人为梁文锋。
+
+百度公司推出了文心一言（ERNIE Bot），基于文心大模型4.0。百度创始人李彦宏表示公司将全面拥抱AI时代。百度在搜索引擎、自动驾驶（Apollo）和AI云服务领域均有布局。文心大模型的名称来源于文心雕龙，百度总部位于北京市海淀区。
+
+腾讯推出了混元大模型，字节跳动推出了豆包（Doubao），商汤科技推出了日日新大模型。此外，月之暗面（Moonshot AI）的Kimi、零一万物的Yi系列、百川智能的Baichuan2也是中国AI领域的重要参与者。小米集团也发布了MiLM大模型，OPPO推出了AndesGPT。
+
+华为昇腾（Ascend）系列AI芯片为国产大模型训练提供算力支持。盘古大模型是华为在AI领域的重要布局。华为海思半导体有限公司总部位于深圳市。华为由任正非于1987年创立，是全球领先的信息与通信技术解决方案供应商。
+
+[中国高校与研究机构]
+清华大学计算机科学与技术系、北京大学信息科学技术学院、中国科学院计算技术研究所、上海交通大学人工智能研究院、浙江大学计算机科学与技术学院、复旦大学自然语言处理实验室、南京大学人工智能学院、中国科学技术大学、哈尔滨工业大学计算学部、西安交通大学人工智能学院、中山大学、武汉大学、同济大学、华中科技大学、北京航空航天大学、北京理工大学。
+
+清华大学自然语言处理组（THUNLP）在机器翻译、文本生成和知识图谱方面有深入研究。北京大学计算语言学研究所是中文信息处理领域的先驱。中国科学院自动化研究所在模式识别和智能系统方面有重要贡献。
+
+[国际AI研究机构与实验室]
+Stanford HAI (Human-Centered AI Institute) led by Fei-Fei Li, MIT CSAIL (Computer Science and Artificial Intelligence Laboratory), CMU LTI (Language Technologies Institute), UC Berkeley BAIR (Berkeley Artificial Intelligence Research), Google Brain (now merged into Google DeepMind led by Demis Hassabis), Meta FAIR (Fundamental AI Research led by Yann LeCun), Microsoft Research (MSR) with labs in Redmond, Beijing, and Cambridge, Allen Institute for AI (AI2) founded by Paul Allen, Mila (Quebec AI Institute led by Yoshua Bengio), INRIA (French national institute), Max Planck Institute for Intelligent Systems, ETH Zurich AI Center, KAIST AI, University of Toronto Vector Institute.
+
+[国际科技公司与创始人]
+Google (Alphabet Inc.) was founded by Larry Page and Sergey Brin at Stanford University in 1998. The company's headquarters, known as the Googleplex, is located in Mountain View, California. Google's CEO is Sundar Pichai. Google DeepMind, led by CEO Demis Hassabis, developed AlphaFold, AlphaGo, and the Gemini family of models.
+
+Apple Inc., founded by Steve Jobs, Steve Wozniak, and Ronald Wayne in 1976, is headquartered in Cupertino, California. Its current CEO is Tim Cook. Apple's AI efforts include Apple Intelligence and on-device machine learning frameworks like Core ML.
+
+Microsoft Corporation, founded by Bill Gates and Paul Allen in 1975, is headquartered in Redmond, Washington. CEO Satya Nadella has led the company's significant investment in OpenAI and integration of AI across products including Copilot, Azure OpenAI Service, and Microsoft 365.
+
+Amazon.com, Inc., founded by Jeff Bezos in 1994, is headquartered in Seattle, Washington. Under CEO Andy Jassy, Amazon Web Services (AWS) offers AI services including Amazon Bedrock, SageMaker, and partnerships with Anthropic.
+
+Tesla, Inc., founded in 2003 by Martin Eberhard and Marc Tarpenning (with Elon Musk as chairman and later CEO), is headquartered in Austin, Texas. Tesla's AI division, led by the Autopilot and FSD teams, works on computer vision and autonomous driving.
+
+NVIDIA Corporation, founded by Jensen Huang, Chris Malachowsky, and Curtis Priem in 1993, is headquartered in Santa Clara, California. NVIDIA's GPU products (H100, A100, H200, B100/B200 Blackwell) power the majority of AI training worldwide.
+
+[AI Models and Products - Comprehensive List]
+Large Language Models (Text Generation):
+OpenAI: GPT-4o, GPT-4o-mini, GPT-4-turbo, GPT-3.5-turbo, o1, o1-mini, o3-mini
+Anthropic: Claude-3.5-Sonnet, Claude-3-Opus, Claude-3-Haiku, Claude-3.5-Haiku
+Google: Gemini-2.0-Flash, Gemini-1.5-Pro, Gemini-1.5-Flash, Gemini-Ultra, PaLM-2
+Meta: LLaMA-3.1-405B, LLaMA-3-70B, LLaMA-3-8B, LLaMA-2-70B, Code Llama
+Mistral AI: Mistral-Large-2, Mistral-Medium, Mistral-7B, Mixtral-8x22B, Mixtral-8x7B
+Cohere: Command-R+, Command-R, Embed v3
+Chinese: Qwen2.5-72B, Qwen3-235B-A22B, DeepSeek-V3, DeepSeek-R1, GLM-4-Plus, Yi-34B, Yi-6B, Baichuan2-13B, InternLM2-20B, ERNIE Bot 4.0, Spark MAX-175B, Kimi, Doubao
+Others: Phi-3-medium, Phi-3-mini, Gemma-2-27B, Gemma-2-9B, Falcon-180B
+
+Image Generation Models:
+DALL-E 3 (OpenAI), Midjourney v6, Stable Diffusion XL, Stable Diffusion 3, Flux.1 (Black Forest Labs), Adobe Firefly, Ideogram 2.0, Imagen 3 (Google), Playground v2.5
+
+Audio and Speech Models:
+Whisper (OpenAI), Eleven Labs, VALL-E (Microsoft), Bark (Suno), MusicGen (Meta), AudioLM (Google), Stable Audio
+
+Video Generation Models:
+Sora (OpenAI), Runway Gen-3, Pika, Kling (Kuaishou), Veo (Google), Animate Anyone
+
+Developer Tools and IDEs:
+GitHub Copilot, Cursor, Windsurf, Amazon CodeWhisperer (now Amazon Q Developer), Tabnine, Replit AI, Codeium, Continue, Aider, Claude Code
+
+AI Hardware Accelerators:
+NVIDIA: H100, A100, H200, B100, B200, GB200, Blackwell Ultra, DGX systems
+AMD: MI300X, MI300A, MI250X, Instinct series
+Google: TPU v5p, TPU v5e, TPU v4
+Intel: Gaudi 2, Gaudi 3
+Huawei: Ascend 910B, Ascend 910C
+Groq: LPU (Language Processing Unit)
+Cerebras: CS-3, Wafer Scale Engine 3
+
+ML Frameworks and Libraries:
+PyTorch 2.x (Meta), TensorFlow 2.x (Google), JAX (Google), Hugging Face Transformers, vLLM, TensorRT-LLM, DeepSpeed (Microsoft), Megatron-LM (NVIDIA), ColossalAI, FairScale, FSDP, Triton (OpenAI), MLX (Apple), ONNX Runtime
+
+Tokenizer Libraries and Tools:
+tiktoken (OpenAI), SentencePiece (Google), HuggingFace tokenizers, anthropic-tokenizer, BPE (Byte Pair Encoding), WordPiece, Unigram
+
+
+=== CATEGORY: Abbreviations / Special Characters ===
+
+[Technical Abbreviations in Context]
+The LLM uses a BPE tokenizer trained on multilingual data. RLHF (Reinforcement Learning from Human Feedback) and DPO (Direct Preference Optimization) are common alignment techniques. RAG (Retrieval-Augmented Generation) combines retrieval with generation for improved factuality. CoT (Chain-of-Thought) prompting enables step-by-step reasoning. SFT (Supervised Fine-Tuning) precedes RLHF in the typical training pipeline. PPO (Proximal Policy Optimization) is the most common RL algorithm used in RLHF. GRPO (Group Relative Policy Optimization) is a newer alternative. KTO (Kahneman-Tversky Optimization) draws on prospect theory.
+
+Modern NLP architectures include: Transformer (self-attention), MoE (Mixture of Experts), SSM (State Space Models like Mamba and Jamba), RNN variants (LSTM, GRU), KAN (Kolmogorov-Arnold Networks), and hybrid approaches combining CNN with attention mechanisms. The original Transformer paper introduced MHSA (Multi-Head Self-Attention) and FFN (Feed-Forward Network) layers.
+
+GPU computing stack: CUDA, cuDNN, NCCL, NVLink, TensorRT, ONNX Runtime, ROCm, HIP, oneAPI, OpenCL, Vulkan Compute, SYCL, Metal Performance Shaders (MPS), XLA (Accelerated Linear Algebra), TVM (Tensor Virtual Machine).
+
+ML metrics and benchmarks: F1-score, BLEU, ROUGE-L, METEOR, CIDEr, mAP@50, AUC-ROC, perplexity (PPL), bits-per-byte (BPB), MMLU, HumanEval, GSM8K, HellaSwag, ARC, TruthfulQA, MATH, BBH, IFEval, MT-Bench, Chatbot Arena ELO, GPQA, LiveBench, WildBench, AlpacaEval 2.0, SWE-bench.
+
+Networking protocols: TCP/IP, UDP, HTTP/2, HTTP/3, QUIC, gRPC, WebSocket, REST API, GraphQL, OAuth 2.0, JWT (JSON Web Token), TLS 1.3, SSH, SFTP, DNS, CDN, VPN, CIDR, NAT, DHCP, ARP, ICMP, BGP, OSPF, MPLS, IPsec, SNI, HSTS, CORS.
+
+Cloud services: AWS (EC2, S3, Lambda, SageMaker, Bedrock, ECS, EKS, RDS, DynamoDB), GCP (GKE, BigQuery, Vertex AI, Cloud Run, Spanner), Azure (AKS, Blob Storage, OpenAI Service, Cosmos DB), OCI, IBM Cloud, Alibaba Cloud (ECS, PAI, MaxCompute, OSS).
+
+DevOps and CI/CD: Docker, Kubernetes (k8s), Helm, Terraform, Ansible, Jenkins, GitHub Actions, GitLab CI, CircleCI, ArgoCD, Prometheus, Grafana, ELK Stack (Elasticsearch, Logstash, Kibana), Datadog, PagerDuty, Istio, Envoy, Nginx, Traefik.
+
+[URLs and API Endpoints]
+Repository URLs:
+https://github.com/javirandor/anthropic-tokenizer
+https://github.com/openai/tiktoken
+https://github.com/google/sentencepiece
+https://github.com/huggingface/tokenizers
+https://github.com/huggingface/transformers
+https://github.com/vllm-project/vllm
+https://github.com/microsoft/DeepSpeed
+https://github.com/NVIDIA/Megatron-LM
+https://huggingface.co/deepseek-ai/DeepSeek-V3
+https://huggingface.co/Qwen/Qwen3-235B-A22B
+https://huggingface.co/meta-llama/Meta-Llama-3-70B
+https://huggingface.co/mistralai/Mixtral-8x22B-v0.1
+https://huggingface.co/google/gemma-2-27b
+
+API endpoints:
+https://api.anthropic.com/v1/messages
+https://api.openai.com/v1/chat/completions
+https://api.openai.com/v1/embeddings
+https://api.openai.com/v1/audio/transcriptions
+https://generativelanguage.googleapis.com/v1/models/gemini-pro:generateContent
+http://localhost:8080/v1/tokenize?model=deepseek-v3&text=hello+world
+https://spark-api.xf-yun.com/v3.5/chat
+https://open.bigmodel.cn/api/paas/v4/chat/completions
+https://dashscope.aliyuncs.com/api/v1/services/aigc/text-generation/generation
+
+Documentation and papers:
+https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview
+https://platform.openai.com/docs/api-reference/chat/create
+https://arxiv.org/abs/2401.06066
+https://arxiv.org/abs/2307.09288
+https://arxiv.org/abs/2303.08774
+https://arxiv.org/abs/2312.11805
+ftp://files.example.com/datasets/corpus_v2.tar.gz
+ssh://git@github.com:anthropics/anthropic-sdk-python.git
+wss://realtime.openai.com/v1/audio?model=gpt-4o-realtime-preview
+
+[JSON and Structured Data]
+API Request:
+{"model": "deepseek-v3", "messages": [{"role": "system", "content": "You are a helpful assistant."}, {"role": "user", "content": "Explain BPE tokenization."}], "temperature": 0.7, "max_tokens": 1024, "top_p": 0.95, "stream": true}
+
+Tokenization Result:
+{"text": "Security by obscurity does not work :)", "tokens": ["Security", " by", " obsc", "urity", " does", " not", " work", " :", ")"], "number_of_tokens": 9, "api_total_tokens_usage": 12, "tokenization_correct": true}
+
+Model Config:
+{"model_name": "DeepSeek-V3", "architecture": "MoE", "total_params": "671B", "active_params": "37B", "num_experts": 256, "experts_per_token": 8, "vocab_size": 128000, "context_length": 128000, "training_tokens": "14.8T", "tokenizer_type": "BPE", "precision": "FP8", "training_hardware": "2048x H800"}
+
+Nested Structure:
+{"models": [{"name": "GPT-4", "params": "1.8T", "scores": {"mmlu": 86.4, "humaneval": 67.0, "gsm8k": 92.0}}, {"name": "Claude-3.5-Sonnet", "params": null, "scores": {"mmlu": 88.7, "humaneval": 92.0, "gsm8k": 96.4}}, {"name": "DeepSeek-V3", "params": "671B", "scores": {"mmlu": 87.1, "humaneval": 65.2, "gsm8k": 91.6}}], "last_updated": "2024-12-01T00:00:00Z"}
+
+Package.json:
+{"name": "tokenizer-comparison", "version": "2.0.0", "description": "LLM tokenizer vocabulary comparison tool", "main": "index.js", "scripts": {"start": "node index.js", "test": "jest --coverage", "build": "tsc && webpack --mode production", "lint": "eslint src/**/*.ts"}, "dependencies": {"@anthropic-ai/sdk": "^0.9.0", "openai": "^4.24.0", "tiktoken": "^1.0.0"}, "devDependencies": {"typescript": "^5.3.0", "@types/node": "^20.10.0", "jest": "^29.7.0"}}
+
+Array types:
+[1, 2, 3, 4, 5]
+["hello", "world", null, true, false]
+[{"id": 1, "type": "text"}, {"id": 2, "type": "code"}, {"id": 3, "type": null}]
+[[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+[]
+{}
+
+[File Paths and Environment Variables]
+Unix paths:
+/home/user/.config/tokenizer/settings.json
+/usr/local/lib/python3.11/site-packages/transformers/models/auto/tokenization_auto.py
+/opt/ml/model/tokenizer.json
+/var/log/tokenizer/access.log
+/tmp/anthropic-tokenizer/output/corpus_tokenized.jsonl
+~/projects/anthropic-tokenizer/src/consolidate_vocab.py
+../data/raw_corpus.txt
+./corpus/corpus.jsonl
+/etc/nginx/nginx.conf
+/proc/cpuinfo
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
+/dev/null
+/dev/shm/model_weights.bin
+
+Windows paths:
+C:\Users\Documents\Projects\tokenizer-analysis\raw_corpus.txt
+C:\Program Files\Python311\Lib\site-packages\transformers\
+D:\datasets\wikipedia\en\articles.jsonl
+%APPDATA%\tokenizer\config.yaml
+%USERPROFILE%\.huggingface\token
+C:\Windows\System32\drivers\etc\hosts
+
+Environment variables:
+CUDA_VISIBLE_DEVICES=0,1,2,3
+CUDA_HOME=/usr/local/cuda-12.1
+PYTHONPATH=/opt/ml/code:/home/user/lib
+ANTHROPIC_API_KEY=sk-ant-api03-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+HF_TOKEN=hf_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+OPENAI_API_KEY=sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+GOOGLE_API_KEY=AIzaSyxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+MODEL_NAME=deepseek-ai/DeepSeek-V3
+BATCH_SIZE=32 NUM_EPOCHS=3 LEARNING_RATE=2e-5
+TOKENIZERS_PARALLELISM=false
+TRANSFORMERS_CACHE=/data/.cache/huggingface
+OMP_NUM_THREADS=8 MKL_NUM_THREADS=8
+NCCL_P2P_DISABLE=0 NCCL_IB_DISABLE=0
+WANDB_PROJECT=tokenizer-comparison WANDB_ENTITY=research-team
+
+[Markdown and Rich Text Formatting]
+# Main Heading
+## Sub-heading with **bold** and *italic*
+### Third level: `inline code` and ~~strikethrough~~
+#### Fourth level heading
+##### Fifth level heading
+
+**Bold text**, *italic text*, ***bold italic***, ~~strikethrough~~, `inline code`
+[Link text](https://example.com "Optional title")
+![Alt text for image](https://example.com/image.png)
+[Reference link][ref-id]
+[ref-id]: https://example.com
+
+> Blockquote with **formatting**
+> > Nested blockquote
+> Multiple lines in blockquote
+
+Ordered list:
+1. First item
+2. Second item
+   1. Nested item 2a
+   2. Nested item 2b
+3. Third item
+
+Unordered list:
+- Item with `code`
+- Item with [link](url)
+  - Nested item
+  * Alternative bullet
+  + Another alternative
+
+Task list:
+- [ ] Unchecked task: Build corpus
+- [x] Checked task: Install dependencies
+- [ ] Pending: Run analysis
+- [x] Done: Write documentation
+
+Table:
+| Model | Params | Vocab | Context | Release |
+|:------|-------:|:-----:|---------|:-------:|
+| GPT-4 | ~1.8T | 100K | 128K | Mar 2023 |
+| Claude-3.5-Sonnet | unknown | unknown | 200K | Jun 2024 |
+| DeepSeek-V3 | 671B | 128K | 128K | Dec 2024 |
+| Qwen3-235B | 235B | 150K+ | 32K | 2025 |
+| LLaMA-3-70B | 70B | 128K | 128K | Apr 2024 |
+
+Code blocks:
+```python
+def tokenize(text: str) -> list[str]:
+    return bpe_tokenizer.encode(text)
+```
+
+```json
+{"key": "value", "number": 42, "array": [1, 2, 3]}
+```
+
+```bash
+pip install transformers tiktoken sentencepiece
+python -c "import transformers; print(transformers.__version__)"
+```
+
+Footnotes:
+This is a statement[^1] with multiple references[^2].
+[^1]: First footnote content.
+[^2]: Second footnote content.
+
+Math (LaTeX):
+$E = mc^2$
+$$\sum_{i=1}^{n} x_i = x_1 + x_2 + \cdots + x_n$$
+$\frac{d}{dx}[\sin(x)] = \cos(x)$
+
+Definition list:
+Term 1
+:   Definition of term 1
+
+Term 2
+:   Definition of term 2
+
+Horizontal rules:
+---
+***
+___
+
+Abbreviation:
+*[HTML]: Hyper Text Markup Language
+*[W3C]: World Wide Web Consortium
+
+[XML, HTML, and Config Files]
+HTML:
+<div class="container" id="main-content" data-page="analysis">
+  <header role="banner">
+    <h1>Tokenizer Analysis Dashboard</h1>
+    <nav aria-label="main navigation">
+      <a href="/models" class="active">Models</a>
+      <a href="/comparison">Comparison</a>
+      <a href="/corpus">Corpus</a>
+    </nav>
+  </header>
+  <main>
+    <section class="model-card" data-model-id="deepseek-v3">
+      <h2>DeepSeek-V3 <span class="badge">Open Source</span></h2>
+      <p>Parameters: <strong>671B</strong> | Vocab: <code>128,000</code></p>
+      <pre><code class="language-python">tokenizer = AutoTokenizer.from_pretrained("deepseek-ai/DeepSeek-V3")</code></pre>
+    </section>
+    <section class="model-card" data-model-id="qwen3-235b">
+      <h2>Qwen3-235B-A22B <span class="badge badge-moe">MoE</span></h2>
+      <p>Active Params: <strong>22B</strong> | Total: <strong>235B</strong></p>
+      <div class="metrics">
+        <span class="metric" data-value="87.1">MMLU: 87.1%</span>
+        <span class="metric" data-value="92.0">GSM8K: 92.0%</span>
+      </div>
+    </section>
+  </main>
+  <footer>&copy; 2024 Tokenizer Research Project. All rights reserved.</footer>
+</div>
+
+<!-- HTML5 semantic elements -->
+<article itemscope itemtype="https://schema.org/Article">
+  <meta itemprop="datePublished" content="2024-03-15" />
+  <time datetime="2024-03-15T10:30:00Z">March 15, 2024</time>
+  <figure>
+    <img src="similarity_heatmap.png" alt="Model similarity heatmap" loading="lazy" width="800" height="600" />
+    <figcaption>Figure 1: Jaccard similarity between tokenizer vocabularies</figcaption>
+  </figure>
+</article>
+
+XML Config:
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <models>
+    <model name="deepseek-v3" type="open-source" vocab-size="128000">
+      <tokenizer family="BPE" source="huggingface"/>
+      <path>deepseek-ai/DeepSeek-V3</path>
+    </model>
+    <model name="spark-max" type="closed-source" vocab-size="unknown">
+      <tokenizer family="unknown" source="api-probe"/>
+      <api endpoint="https://spark-api.xf-yun.com/v3.5/chat"/>
+    </model>
+  </models>
+  <corpus min-size="200KB" max-size="400KB" encoding="UTF-8"/>
+</configuration>
+
+YAML Config:
+# tokenizer_config.yaml
+project:
+  name: "tokenizer-comparison"
+  version: "2.0"
+  authors:
+    - name: "Research Team"
+      email: "team@example.com"
+models:
+  - name: "DeepSeek-V3"
+    path_type: A
+    hf_repo: "deepseek-ai/DeepSeek-V3"
+    vocab_size: 128000
+    tokenizer_type: "BPE"
+  - name: "Spark-MAX-175B"
+    path_type: B
+    api_endpoint: "https://spark-api.xf-yun.com"
+    rate_limit: 10  # requests per second
+corpus:
+  min_size_kb: 200
+  max_size_kb: 400
+  chunk_size: 400
+  categories:
+    - name: "english"
+      target_pct: 25
+    - name: "technical"
+      target_pct: 10
+    - name: "code"
+      target_pct: 15
+
+TOML Config:
+[project]
+name = "tokenizer-comparison"
+version = "2.0.0"
+python = ">=3.10"
+
+[dependencies]
+transformers = ">=4.36.0"
+tiktoken = ">=0.5.0"
+sentencepiece = ">=0.1.99"
+torch = ">=2.1.0"
+pandas = ">=2.0.0"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+Dockerfile:
+FROM python:3.11-slim AS builder
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY . .
+RUN python -m pytest tests/ -v
+
+FROM python:3.11-slim
+WORKDIR /app
+COPY --from=builder /app /app
+EXPOSE 8080
+ENV MODEL_NAME="deepseek-ai/DeepSeek-V3"
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8080"]
+
+[Special Symbols and Operators]
+Comparison: == != >= <= > < <> !== === ~= =~
+Assignment: = += -= *= /= //= **= %= &= |= ^= <<= >>= ??= &&= ||=
+Arithmetic: + - * / // ** % @ (matrix multiply)
+Logical: && || ! and or not xor nand nor
+Bitwise: & | ^ ~ << >> >>>
+Arrow and lambda: -> => <- --> <-- <-> :: ... .. ..<
+Scope/access: :: . -> => ?. ?? ?:
+Pipe and compose: | |> >> << >>= <|
+Regex metacharacters: . * + ? ^ $ [] {} () | \\ \\d \\w \\s \\b \\D \\W \\S \\B
+Escape sequences: \\n \\t \\r \\\\ \\' \\" \\0 \\x1b[31m \\u0041 \\U0001F600
+String delimiters: "double" 'single' `backtick` triple-double-quotes triple-single-quotes r"raw" b"bytes" f"format"
+Comment markers: // /* */ # -- <!-- --> ;; %% (* *)
+
+Regular expressions (email, URL, date, IP, password):
+Email: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$
+URL: ^(https?|ftp)://[^\\s/$.?#].[^\\s]*$
+Date: ^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$
+IPv4: (?:(?:25[0-5]|2[0-4]\\d|[01]?\\d\\d?)\\.){3}(?:25[0-5]|2[0-4]\\d|[01]?\\d\\d?)
+Password: ^(?=.*[A-Z])(?=.*[a-z])(?=.*\\d)(?=.*[@$!%*?&])[A-Za-z\\d@$!%*?&]{8,}$
+
+CLI commands with special characters:
+$ grep -rn "def.*tokenize" --include="*.py" | sort -t: -k3 -n | head -20
+$ find . -name '*.jsonl' -size +1M -exec wc -l {} \\; | awk '{sum+=$1} END {print sum}'
+$ curl -X POST https://api.example.com/v1/chat -H "Authorization: Bearer $TOKEN"
+$ docker run --gpus all -v $(pwd)/data:/data -e CUDA_VISIBLE_DEVICES=0,1 tokenizer:latest
+$ tar -czf corpus_$(date +%Y%m%d).tar.gz --exclude='*.pyc' corpus/
+$ ssh -L 8080:localhost:8080 -i ~/.ssh/id_rsa user@192.168.1.100
+
+Git commands:
+$ git log --oneline --graph --all --decorate | head -20
+$ git diff HEAD~3..HEAD -- '*.py' | wc -l
+$ git stash push -m "WIP: tokenizer refactor" -- src/tokenizer/*.py
+$ git rebase -i HEAD~5 --autosquash
+$ git bisect start HEAD v1.0 -- tests/test_tokenizer.py
+
+[Error Messages and Logs]
+Python tracebacks:
+Traceback (most recent call last):
+  File "/home/user/project/tokenizer.py", line 42, in tokenize
+    tokens = self.vocab[text]
+KeyError: 'anthropic-tokenizer'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/user/project/main.py", line 15, in <module>
+    result = tokenizer.tokenize("Hello, world!")
+  File "/home/user/project/tokenizer.py", line 45, in tokenize
+    raise TokenizerError(f"Unknown token: {text!r}") from e
+tokenizer.TokenizerError: Unknown token: 'anthropic-tokenizer'
+
+Log entries:
+2024-03-15T10:30:00.123Z [INFO] Server started on http://0.0.0.0:8080
+2024-03-15T10:30:01.456Z [DEBUG] Loading model: deepseek-ai/DeepSeek-V3
+2024-03-15T10:30:15.789Z [WARN] GPU memory usage: 78.3% (62.6GB/80.0GB)
+2024-03-15T10:30:16.012Z [ERROR] CUDA out of memory. Tried to allocate 2.00 GiB. GPU 0 has 1.23 GiB free.
+2024-03-15T10:30:16.013Z [CRITICAL] Model loading failed, falling back to CPU inference
+2024-03-15T10:31:00.000Z [INFO] Request: POST /v1/tokenize | 200 | 23ms | tokens=42 | user=api-key-xxx
+
+HTTP responses:
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+X-Request-Id: req_abc123def456
+X-RateLimit-Remaining: 57
+
+HTTP/1.1 429 Too Many Requests
+Retry-After: 30
+X-RateLimit-Limit: 100
+X-RateLimit-Reset: 1710500000
+
+HTTP/1.1 500 Internal Server Error
+Content-Type: application/json
+{"error": {"type": "server_error", "message": "Internal server error", "code": "internal_error"}}
+
+
+=== CATEGORY: Chinese Text ===
+
+[维基百科 - 人工智能]
+人工智能（英語：artificial intelligence，缩写为AI），是指计算机系统执行通常与人类智慧相关的任务的能力，例如学习、推理、解决问题、感知和决策。它是计算机科学的一个研究领域，致力于开发和研究使机器能够感知其环境并利用学习和智能采取行动以最大限度地提高其实现既定目标的可能性的方法和软件。
+
+通常人工智能是指用普通電腦程式來呈現人類智能的技術。該詞也指出研究這樣的智能系統是否能夠實現，以及如何實現。同时，隨著醫學、神經科學、机器人学及統計學等方面的發展，普遍認為人類的部分職業也逐漸被其取代。
+
+人工智能於一般教材中的定义领域是“智慧主体的研究与设计”，智慧主体指一个可以观察周遭环境并作出行动以达致目标的系统。约翰·麦卡锡于1955年對人工智能的定义是「制造智能机器的科学与工程」。安德烈亚斯·卡普兰和迈克尔·海恩莱因（Michael Haenlein）将人工智能定义为“系统正确解释外部数据，从这些数据中学习，并利用这些知识通过灵活适应实现特定目标和任务的能力”。人工智能可以定義為模仿人類與人類思維相關的認知功能的機器或計算機，如學習和解決問題。人工智能是計算機科學的一個分支，它感知其環境並採取行動，最大限度地提高其成功機會。此外，人工智能能夠從過去的經驗中學習，做出合理的決策，並快速回應。因此，人工智能研究人員的科學目標是通過構建具有象徵意義的推理或推理的計算機程式來理解智慧。在計算基礎設施（維基數據：Q15411548）之外，人工智能的主要基础组成部分是：
+
+[维基百科 - 机器学习]
+机器学习（英語：machine learning，简称ML）是人工智能的一个分支。机器学习理论主要是设计和分析一些让计算机可以自动“学习”的算法。机器学习算法是一类从数据中自动分析获得规律，并利用规律对未知数据进行预测的算法。因为学习算法中涉及了大量的统计学理论，机器学习与推断统计学联系尤为密切，也被称为统计学习理论。算法设计方面，机器学习理论关注可以实现的，行之有效的学习算法（要防止錯誤累積）。很多推论问题属于非程序化決策，所以部分的机器学习研究是开发容易处理的近似算法。
+
+机器学习已广泛应用于数据挖掘、计算机视觉、自然语言处理、生物特征识别、搜索引擎、医学诊断、检测信用卡詐騙、证券市场分析、DNA序列测序、语音和手写识别、游戏和机器人等领域。机器学习在近30多年已发展为一门多领域科际整合，涉及概率论、统计学、逼近论、凸分析、计算复杂性理论、資訊理論等多门学科。
+
+另外，電腦科學家湯姆·米切爾（英语：Tom M. Mitchell）在其著作的Machine Learning一書中定義的機器學習為：
+
+[维基百科 - 自然语言处理]
+自然語言處理（英語：Natural Language Processing，缩写作 NLP）是人工智慧和語言學領域的交叉學科，研究计算机处理、理解与生成人类语言的技術。此領域探討如何處理及運用自然語言；自然語言處理包括多方面和步骤，基本有认知、理解、生成等部分。
+
+自然語言認知和理解是讓電腦把输入的語言变成结构化符号与语义关系，然后根据目的再處理。自然語言生成系統则是把計算機數據轉化為自然語言。
+
+自然语言处理要研制表示语言能力和语言应用的模型, 建立计算框架来实现并完善语言模型，并根据语言模型设计各种实用系统及探讨这些系统的评测技术。
+
+[维基百科 - 量子计算]
+量子计算机（英語：Quantum computer）是以量子力学为基础搭建、用于進行通用計算的設備。量子计算机使用量子比特来儲存數據，使用量子演算法操作數據。不同于电子计算机的比特只能处于0或1两种状态之一，量子比特可以处于这两个基态之间的叠加态，也就是说，它可以以一种抽象意义上的“中间状态”同时表现出两种基态的特性（即同时为0和1）。当对量子比特进行测量时，结果是一个经典比特的概率性输出。如果量子计算机以特定方式操控量子比特，就可以利用波的干涉效应来放大期望的测量结果。量子算法的设计正是围绕如何构造这样的操作流程，使得量子计算机能够高效、快速地完成计算任务。
+
+马约拉纳费米子就是它自己的反粒子，这一属性或許就是制造和實現量子计算机的关键。但量子计算机目前尚未达到可广泛应用于现实世界的实用阶段。构建高品質量子比特在工程上仍面临诸多挑战。如果一个物理量子比特无法充分与环境隔离，就会因为噪音影响计算过程而发生量子退相干。
+
+各国政府已在该领域投入大量资金，支持旨在开发具备更长相干时间和更低错误率的可扩展量子比特的实验研究。目前的实现方案包括：
+
+[维基百科 - 区块链]
+區塊鏈（英語：blockchain或block chain）是藉由密碼學與共識機制等技術建立與儲存龐大交易資料串鏈的點對點網路系統。
+
+每一個區塊包含了前一個區塊的加密雜湊、相應時間戳記以及交易資料（通常用默克爾樹（Merkle tree）演算法計算的雜湊值表示），這樣的設計使得區塊內容具有難以篡改的特性。但如果掌握區塊鏈節點51%及以上的運算力，就能操控區塊鏈的內容。而且如果一開始寫入的內容是錯誤的內容，那麼區塊鏈技術反而会讓錯誤的內容難以被篡改。
+
+目前區塊鏈技術最大的應用是加密貨幣，例如比特幣的發明。因為支付的本质是“将账户A中减少的金额增加到账户B中”。如果人们有一本公共账簿，记录了所有的账户至今为止的所有交易，那么对于任何一个账户，人们都可以计算出它当前拥有的金额数量。而公共区块链（公有鏈）恰恰是用于实现这个目的的公共账簿。在比特币体系中，比特币地址相当于账户，比特币数量相当于金额。
+
+[维基百科 - 5G]
+第五代移动通信技术（5th-Generation Mobile Communication Technology，简称5G）是最新一代移动通信技术，为 4G（LTE-A、WiMAX-A、LTE）系统后的演进。5G的性能目标是高数据速率、减少延迟、节省能源、降低成本、提高系统容量和大规模设备连接。5G 第一个演进标准3GPP Release 16于2020年7月3日完成，主要新增了超级上行技术、补充超高可靠低延迟通信和大规模机器类互联两大应用场景，并进一步提升能效和用户体验。，2021年12月高通与联发科技发布支持Release16的基带产品。GSM 协会预计到2025年全球5G网络将会覆盖超过17亿人。
+
+3GPP预计2025年左右商用3GPP Release 18（5G - Advanced）标准，预计实现提供20Gbps的下載速率与10Gbps的上傳速率。
+
+跟前几代技术类似，5G网络属于蜂窝网，它将服务地区根据地理位置分成一个个更小的蜂窝。蜂窝里的5G无线设备使用无线电波通过蜂窝里的本地天线来连接互联网和电话网。新一代通讯技术的主要优点在于，在增强型移动宽带 (eMBB)的场景下通过更大的带宽支持更快的下载速度（最终可支持20Gbps）。除了速度变快之外，得益于5G更大的带宽，在人员密集区域支撑更多的设备，进而提高网络服务质量。但是单纯4G手机雖并不能使用新的网络，平均速度有時差異並不大，所以5G的推廣更多是漸進式而非革命式的，客戶只需根據自己的需求升級即可。
+
+[维基百科 - 太阳系]
+太陽系[d]是由太陽和受到它引力束縛而圍繞著它公转的天体组成的行星系统。太阳系大約形成於46億年前，當時一個分子雲的密集區域坍塌，形成了太陽和原行星盤。太陽是一顆典型的主序恆星，通過在其核心處的氫融合成氦的核融合來保持流體靜力平衡，並從其外層的光球層釋放出這種能量。天文學家將其歸類為G型主序星。
+
+繞太陽運行的最大天體是八顆独占轨道的标准行星，由内向外分别是四顆岩石行星（水星、金星、地球和火星）、兩顆氣態巨行星（木星和土星）以及兩顆冰巨行星（天王星和海王星）。目前天文學界的共識[e]是太陽系至少有九顆矮行星：穀神星、亡神星、冥王星、妊神星、 創神星、鳥神星、共工星、鬩神星、和 賽德娜。有大量的太陽系小天體，如小行星、彗星、半人馬小行星、流星體和行星際塵雲。其中一些天體位於小行星帶（火星和木星軌道之間）和古柏帶中（海王星軌道外）[f]。六顆行星、七顆矮行星和其他天體都有天然衛星圍繞著運行。太陽系超過99.86%的質量在太陽中，其餘近90%的質量在木星和土星中。
+
+太陽系不斷被太陽的帶電粒子——太陽風淹沒，形成太陽圈。距離太陽約75-90AU [g]，太陽風停止之處，稱為日球層頂。這是太陽系到星際空間的邊界。太陽系的最外層區域是理論上的歐特雲，是長週期彗星的來源，延伸到半徑7014299195741400000♠2,000–200,000 AU。距離太陽系最近的恒星——毗鄰星位於 4.25光年（269,000天文單位）處，与太阳一起都屬於銀河系的猎户臂。
+
+[维基百科 - 光合作用]
+光合作用也称光能合成（英語：photosynthesis），是食物网基层的一些细胞生物利用感光色素吸收环境光（如日光）获取光能将水、二氧化碳或硫化氫等无机物转变成可以储存化学能的有机物（如碳水化合物）的生物过程，根据化学反应所产生的副产品可分为產氧光合作用（oxygenic photosynthesis）和不產氧光合作用（anoxygenic photosynthesis）两类，分别使用不同的感光色素，而且會因為不同環境改變反應速率。通俗意义上的“光合作用”主要指自元古宙后期至今一直占据地球生物圈主流地位的产氧光合作用。
+
+地球上的光合作用始于太古宙中期的原始微生物菌落中，使得自养生物不再依赖海底热泉提供化合作用所需的热能、无机物和酸碱度，生物圈得以脱离深海向浅海和潮间带扩展。光合作用也因此彻底取代化合作用成为主流初级生产模式。初期的光合作用主要是不产氧的，但随着蓝绿菌的演化辐射，产氧光合作用在元古宙成为主流。此类光合自养者（蓝绿菌和后来其与真核细胞发生内共生后演化出的藻类和植物）使用卟啉衍生物——叶绿素作为反应中心的感光色素，主要吸收可见光谱中的红蓝色波段（不吸收绿光，因此呈现绿色），并以此分解水获取氢正离子进行固碳将二氧化碳转换为碳水化合物，其过程中会释放游离态的单质氧气作为副产物，其理论最高能量轉換效率約為4.6～6％，实际效率仅有1.9～2.5％。光合自养者生产的有机物可以被不参与初级生产的异养生物（消费者和分解者）摄入并消化，然后通过食物链将生物能传递给其它营养级更高的生物供其生存和种群繁衍。光合作用因此是除深海以外絕大多數生态系统賴以维持的關鍵，也是地球碳循环和氧循环中最重要的一环。
+
+许多现生的微生物仍保留了不产氧光合作用的初级生产方式。一些厌氧菌（如绿硫细菌、紫细菌、酸杆菌和太阳杆菌）主要用菌绿素分解硫化氢获取氢离子和二氧化碳发生固碳反应并产生碳水化合物和硫，这种光合方式曾在硫化缺氧的元古宙中期十亿年期间占据生物圈主流。除此之外，一些古菌（如盐杆菌）可以用基于视黄醛的视紫质（菌紫质）来吸收绿光（因此呈现紫色）驱动跨膜蛋白中的离子泵直接生产三磷酸腺苷和化学能，这种更简单直接的光合作用很可能在古太古代就已经出现（参见紫色地球假说），是地球史上最早的一种利用日光生产有机物的生化现象，但在大氧化事件和休伦大冰期之后被彻底边缘化，现今这类古菌只能作为嗜极生物存在于其它生物都难以生存的火山硫磺温泉与缺氧的高盐湖泊和盐田中。
+
+[维基百科 - 基因编辑]
+基因组编辑（英語：genome editing）又称基因组工程、基因编辑，是基因工程的一种，指在活体基因组中进行DNA插入、删除、修改或替换的一项技术。基因组编辑与早期的基因工程技术（英语：Genetic engineering techniques）不同处是在：后者在宿主的基因组中进行随机插入基因物质，而前者则是在特定位置插入基因片段。透過可編程核酸酶進行基因操作所涉及的基本機制，是由限制酶內切核酸酶（FokI 和 Cas）識別目標基因組位點並結合效應DNA結合域（DBD）、目標DNA中的双股DNA断裂（DSB），並透過同源定向重組（HDR）或非同源性末端接合（NHEJ）修復双股DNA断裂。
+
+基因組編輯技術始於1990年代，早於目前常見的基於核酸酶的基因編輯平台的出現，但由於編輯效率低下，其應用受到限制。利用工程核酸酶進行基因組編輯，通过三类的人工核酸酶—— 包括锌指核酸酶（ZFNs）、類轉錄活化因子核酸酶（TALEN）和 CRISPR-Cas9 ——进行基因编辑的技术被Nature Methods选为2011年年度技术 。其中，CRISPR-Cas9技术也被Science选为2015年度重要技术突破。
+
+至2015年，除以上三类酶以外，归巢核酸内切酶（meganucleases）也成为基因编辑技术所使用的酶之一。到2017年，已有九类酶可用于基因编辑技术。
+
+[维基百科 - 丝绸之路]
+丝绸之路，简称丝路，指从汉唐古都长安/洛阳出發，經甘肅、新疆，到中亞、西亞、歐洲，並聯結地中海各國的陸上通道，最遠到達西亞諸國的陸上貿易通道，東漢時班超再次出使西域打通了荒廢已久的絲綢之路，将东端延伸到京师洛阳，西端延伸到歐洲（羅馬）。这条道路也被称为「陆上丝绸之路」，以区别日后另外两条冠以“丝绸之路”名称的交通路线。因为由这条路西运的货物中以絲綢製品的影響最大，故得此名。其基本走向定于两汉时期，包括南道、中道、北道三条路线。“丝绸之路”一词最早来自于德意志帝国地理学家費迪南·馮·李希霍芬男爵於1877年出版的一套五卷本的地图集。但实际上，丝绸之路并非是一条 “路”，而是一个穿越山川、沙漠和海洋且没有标识的道路网络，并且丝绸也只是货物中的一种。: 5
+
+广义的丝绸之路指从上古开始陆续形成的，遍及欧亚大陆甚至包括北非和东非在内的长途商业贸易和文化交流线路的总称。除了上述的路线之外，还包括约於前5世紀形成的草原絲綢之路、和与中古初年形成的西北丝绸之路，在宋代以後发挥巨大作用的海上絲綢之路開始興盛，但在宋初西北丝绸之路被取代，成为路上交流通道的則是南方丝绸之路。元代開始是古代海上活动最为频繁、海外贸易最为发达的时期，船運能力猛增。於是，海上丝绸之路的重要性超过了陆上丝绸之路，使歐亞交流達到了空前的程度。
+
+2014年6月22日，在杜哈举行的第38届的世界遗产委员会会议上，丝绸之路同京杭大运河一起，被联合国教科文组织列为世界遗产。
+
+[维基百科 - 故宫]
+故宮，又稱紫禁城（滿語：ᡩᠠᠪᡴᡡᡵᡳᡩᠣᡵᡤᡳᡥᠣᡨ᠋ᠣᠨ，穆麟德轉寫：dabkūri dorgi hoton[dabkūri dorgi hoton]错误：{{Transl}}：无法识别转译标准 $1（帮助）[dabkūri dorgi hoton]错误：{{Transl}}：拉丁字母轉寫第 14 個字元「穆」不是拉丁字母。（帮助）），是中国明清兩朝二十四位皇帝的皇宮。故宮始建于明成祖永樂四年（1406年），以南京故宫为蓝本营建，永樂十八年（1420年）落成。位於北京中軸線中心的故宮，占地面積72萬平方米，建築面積約15萬平方米，有大小宫殿七十多座。房屋九千余间。是世界上現存規模最大、最完整的宮殿型建築。北京故宫是第一批全国重点文物保护单位、第一批国家5A级旅游景区，1987年被选入《世界文化遺產》名录，亦為2024年7月27日所入選另一項世界遺產「北京中轴线——中国理想都城秩序的杰作」的一部分。故宮现为故宫博物院，藏品主要以明、清两代宫廷收藏为基础，是国家一级博物馆。
+
+故宫南北长961米，东西宽753米，四面围有高10米的城墙，外有59米宽的护城河环绕。有四座城门，南面为午门，北面为神武门，东面为东华门，西面为西华门。城墙的四角，各有一座风姿绰约的角楼，民间有九梁十八柱七十二条脊之说，来形容其结构的复杂。城内的建筑分为外朝和内廷两部分。外朝的中心为太和殿、中和殿、保和殿，统称三大殿，是国家举行大典礼的地方。三大殿左右两翼辅以文华殿、武英殿两组建筑。内廷的中心是乾清宫、交泰殿、坤宁宫，统称后三宫，是皇帝和皇后居住的正宫。其后为御花园。后三宫两侧排列着东、西六宫，是后妃们居住休息的地方。东六宫东侧是天穹宝殿等佛堂建筑，西六宫西侧是中正殿等佛堂建筑。外朝、内廷之外还有外东路、外西路两部分建筑。
+
+明初定都于南京应天府。建文年间，燕王朱棣自北平起兵，发动靖难之变。永樂元年（1403年），朱棣頒詔改北平为北京。从永乐元年至三年，多次下令从各地迁入人口至北京。永乐五年闰七月，朱棣颁诏开始营建紫禁城。主持营建工程为泰宁候陈珪、工部侍郎吴中、刑部侍郎张思恭、设计师潭柘寺无名和尚。大量以北方工匠为主体，包括部分南方工匠，如（今江苏）流传的石工陆祥、瓦工杨青等，在永乐五年五月到达北京。建造紫禁城和改造北京是同时进行的，以原来的元大都城为基础改建。紫禁城工程开始後不久，即受到长陵建设及永乐八年、十一年两次北伐蒙古战役影响而放慢，至永乐十六年六月方才开始重新开工。
+
+[维基百科 - 长城]
+长城是在中國大陸華北一帶歷朝修筑的大規模軍用隔離牆的统称，在古代曾抵御不同时期來自塞北的游牧帝国和部落联盟的侵袭。长城並非單一結構，而是分成多節矗立於險要之處，並設有多個關口，實際上亦是帝國邊境經濟貿易的重要一環，东西段與前後關卡加總起來可绵延上万華里（約4500-6000公里），因此又称作万里长城。
+
+现存的长城遗蹟主要为始建于14世纪的明长城，西起嘉峪關，東至虎山长城，长城遗址跨越吉林、辽宁、北京、天津、山西、陝西、宁夏、甘肅等15个省市自治区，总计有43,721处长城遗产，长城也是自人类文明以来最巨大的建筑物。1961年起，一批长城重要点段被陆续公布为全国重点文物保护单位。1987年，长城被联合国教科文组织列为世界文化遗产，该遗产目前不仅包含上述15个省、市、自治区境内的长城，还额外包括了湖南和四川境内的苗疆长城（南长城）等。
+
+2012年，国家文物局完成了长城资源认定工作，将春秋战国至明朝等各时代修筑的长城墙体、敌楼、壕堑、关隘、城堡以及烽火台等相关历史遗存认定为长城资源，将其他具备长城特征的文化遗产纳入《长城保护条例》的保护范畴。根据认定结论，各时代长城资源分布于北京、天津、河北、山西、内蒙古、辽宁、吉林、黑龙江、山东、河南、陕西、甘肃、青海、宁夏、新疆15个省（自治区、直辖市）404个县（市/区）。认定数据如下：各类长城资源遗存总数43,721处（座/段），其中墙体10,051段，壕堑/界壕1,764段，单体建筑29,510座，关、堡2,211座，其他遗存185处。墙壕遗存总长度21,196.18千米。
+
+[技术文档风格]
+深度学习模型的词表对比分析是自然语言处理领域的一个重要研究方向。通过比较不同模型的Tokenizer分词结果，可以揭示其训练数据的偏重差异。本项目采用Jaccard相似度、余弦相似度和加权重叠度三种指标进行量化分析。
+
+模型训练过程中，词表的构建通常采用字节对编码（Byte Pair Encoding, BPE）算法。该算法从基本字符集出发，通过迭代合并最高频的相邻字符对来扩展词表。不同的训练语料和合并次数会导致截然不同的词表结构。这种差异是我们进行跨模型对比的基础。
+
+向量数据库（Vector Database）是检索增强生成（RAG）系统的核心组件。常见的开源方案包括Milvus、Weaviate、Qdrant和Chroma。选择合适的向量数据库需要考虑数据规模、查询延迟、索引类型（HNSW、IVF、PQ）等因素。在大规模部署场景下，分布式架构和数据一致性也是重要的考量维度。
+
+大语言模型的推理优化技术主要包括以下几个方面：首先是量化技术，包括INT8、INT4和FP8等精度格式，可以在保持模型质量的同时大幅降低显存占用和计算量。其次是KV Cache优化，通过PagedAttention等技术减少Key-Value缓存的内存碎片。此外还有推测解码（Speculative Decoding）、Flash Attention、持续批处理（Continuous Batching）等技术。
+
+[科普文章风格]
+你有没有想过，当你在ChatGPT或者文心一言中输入一句话时，AI是怎么"理解"你的文字的？其实，AI并不能直接读取汉字或英文单词。它需要先把文字切分成一个个小片段，这些片段就叫做Token。
+
+比如"人工智能"这个词，在DeepSeek的词表中可能被切分为"人工"和"智能"两个Token；而在某些国际模型中，可能被切分为"人"、"工"、"智"、"能"四个单字Token。这种差异看似微小，实际上反映了模型训练时使用的中文语料的多少。中文语料越多，模型就越倾向于把常见的中文词组作为整体保留在词表中。
+
+为什么不同的大模型用不同的词表呢？这就好比不同的人有不同的词汇量。一个以中文为母语的人，可能把"量子纠缠"当作一个整体来理解；而一个刚学中文的外国人，可能需要把它拆成四个字来认识。
+
+大模型的"智商"其实很大程度上取决于它见过多少数据、用了多少算力来训练。一个在万亿Token上训练的模型，自然比只看过几百亿Token的模型"见识"更广。但这并不意味着越大越好——如何高效地利用计算资源，如何提高数据质量，这些都是当前研究的热点问题。
+
+[新闻报道风格]
+据新华社北京3月10日电，我国科研团队在人工智能领域取得重大突破。由中国科学院计算技术研究所和北京大学联合开展的研究项目，成功开发出新一代大语言模型评测框架。该框架能够全面评估模型在理解、推理、生成等多个维度的能力。
+
+国家发展和改革委员会近日发布《关于促进人工智能产业高质量发展的指导意见》。意见指出，要加强基础研究投入，推动大模型技术创新，培育新质生产力。同时，要注重人工智能安全治理和伦理规范建设，确保AI技术发展惠及全体人民。
+
+工业和信息化部数据显示，2024年我国人工智能核心产业规模超过6500亿元，同比增长约25%。全国已有超过200个人工智能大模型完成备案，涵盖通用大模型和行业大模型两大类别。在算力基础设施方面，全国智能算力总规模已超过230EFLOPS。
+
+教育部发布通知，将在全国高校推进人工智能通识教育。北京大学、清华大学、浙江大学、上海交通大学等高校率先开设面向全校本科生的AI课程，内容涵盖机器学习基础、大模型原理与应用、AI伦理与治理等模块。
+
+[古文与成语]
+学而时习之，不亦说乎？有朋自远方来，不亦乐乎？人不知而不愠，不亦君子乎？
+知之为知之，不知为不知，是知也。温故而知新，可以为师矣。
+三人行，必有我师焉。择其善者而从之，其不善者而改之。
+学而不思则罔，思而不学则殆。
+工欲善其事，必先利其器。己所不欲，勿施于人。
+
+常用成语集锦：
+举一反三、融会贯通、循序渐进、持之以恒、触类旁通、厚积薄发
+画蛇添足、杯弓蛇影、亡羊补牢、刻舟求剑、守株待兔、掩耳盗铃
+运筹帷幄、胸有成竹、博学多才、学富五车、才高八斗、出类拔萃
+千里之行始于足下、不积跬步无以至千里、工欲善其事必先利其器
+青出于蓝而胜于蓝、冰冻三尺非一日之寒、百闻不如一见
+
+唐诗宋词选摘：
+床前明月光，疑是地上霜。举头望明月，低头思故乡。
+春眠不觉晓，处处闻啼鸟。夜来风雨声，花落知多少。
+白日依山尽，黄河入海流。欲穷千里目，更上一层楼。
+大江东去，浪淘尽，千古风流人物。
+明月几时有，把酒问青天。不知天上宫阙，今夕是何年。
+
+[社交媒体/口语风格]
+今天天气超好，出去走走吧！感觉这家店的奶茶很不错
+刚看了DeepSeek-V3的论文，671B参数量太猛了吧，而且还是开源的！
+有没有人试过用anthropic-tokenizer来分析其他模型的词表？求分享经验~
+大家觉得Qwen3和DeepSeek-V3哪个中文能力更强？评测结果好像各有优劣
+这个bug搞了一下午都没修好，太难了 明天继续肝吧
+周末去看了电影，特效真的太震撼了，推荐！
+今天加班到10点，外卖都凉了... 不过项目终于上线了
+哈哈哈哈笑死我了这个meme太搞笑了
+感觉最近AI发展速度太快了，跟不上节奏
+请问有没有推荐的深度学习入门书？最好是中文的
+
+[正式公文风格]
+关于开展2024年度人工智能技术标准化工作的通知
+
+各有关单位：
+为贯彻落实《新一代人工智能发展规划》精神，加强人工智能领域标准化建设，现将有关事项通知如下：
+一、工作目标
+围绕大模型技术、数据安全、算法评估等重点领域，制定一批急需的国家标准和行业标准。
+二、重点任务
+（一）完善大模型评测标准体系
+（二）建立数据标注质量规范
+（三）制定模型安全评估指南
+（四）推动算法透明度标准研制
+三、进度安排
+第一阶段（1-3月）：完成标准需求调研和立项论证
+第二阶段（4-9月）：组织标准起草和征求意见
+第三阶段（10-12月）：完成标准审查和报批
+
+
+=== CATEGORY: Mixed / Edge Cases ===
+
+[中英混杂 - Code Switching]
+今天的meeting讨论了LLM的tokenization问题，主要focus在BPE和SentencePiece的区别
+这个model的performance真的很不错，accuracy达到了SOTA水平，比baseline高了3个点
+我们team用了3个A100 GPU training了大概48个hours，loss收敛得很快
+下周的deadline是submit paper到ACL 2025，还需要finalize一下experiment section
+请帮我review一下这个PR，主要是refactor了tokenizer module的代码结构
+刚onboard的新同事很nice，他之前在Google做过similar的project
+老板说这个feature要ASAP上线，但是QA那边还没sign off
+今天的standup提到了一个critical bug，影响了production环境的inference latency
+这个API的rate limit太低了，需要implement一个retry mechanism with exponential backoff
+我们的CI/CD pipeline又挂了，看起来是docker image的dependency问题
+这个issue我已经assign给你了，priority是P0，请尽快fix
+Sync一下进度：frontend那边的UI redesign已经merge了，backend的API还在code review
+我觉得这个approach不太scalable，可能需要重新design一下architecture
+昨天的tech talk讲的是RAG system的optimization，很有insight
+快来看这个demo，我用Claude API做了一个自动summarize的tool，效果很amazing
+
+[Emoji Comprehensive Test]
+Basic faces: 😀 😃 😄 😁 😆 😅 🤣 😂 🙂 🙃 😉 😊 😇 🥰 😍 🤩 😘 😗
+Thinking: 🤔 🤨 😐 😑 😶 🫥 😏 😒 🙄 😬 🤥 😌 😔 🤤 😴
+Gestures: 👋 🤚 🖐️ ✋ 🖖 👌 🤌 🤏 ✌️ 🤞 🤟 🤘 🤙 👈 👉 👆 🖕 👇 ☝️ 👍 👎 ✊ 👊 🤛 🤜 👏 🙌 🫶 👐 🤲 🤝 🙏
+ZWJ Sequences: 👨‍💻 👩‍🔬 👨‍🎨 👩‍⚕️ 👨‍🍳 👩‍🎓 👨‍✈️ 👩‍🚀 🧑‍💼 👨‍👩‍👧‍👦 👩‍❤️‍👨 🏳️‍🌈
+Skin tones: 👋🏻 👋🏼 👋🏽 👋🏾 👋🏿 👍🏻 👍🏼 👍🏽 👍🏾 👍🏿
+Flags: 🇨🇳 🇺🇸 🇬🇧 🇯🇵 🇰🇷 🇩🇪 🇫🇷 🇮🇳 🇧🇷 🇷🇺 🇦🇺 🇨🇦 🇸🇬 🇮🇱 🇺🇦
+Flag sequences: 🏳️ 🏴 🏁 🏳️‍🌈 🏳️‍⚧️ 🏴‍☠️
+Objects: 💻 📱 ⌨️ 🖥️ 🖨️ 💾 💿 📀 🔬 🔭 📡 🛰️ 🚀 ✈️ 🏠 🏢
+Animals: 🐕 🐈 🐁 🐘 🦁 🐯 🐻 🐼 🦊 🐰 🐷 🐔 🦅 🐍 🐢 🐠 🦋 🐝
+
+[Unicode Special Characters]
+Em dash: — En dash: – Ellipsis: … Smart quotes: "hello" 'world' «guillemets» ‹single›
+Fractions: ½ ¼ ¾ ⅓ ⅔ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅛ ⅜ ⅝ ⅞
+Superscripts: ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ ⁿ ⁱ ⁺ ⁻ ⁼ ⁽ ⁾
+Subscripts: ₀ ₁ ₂ ₃ ₄ ₅ ₆ ₇ ₈ ₉ ₊ ₋ ₌ ₍ ₎
+Symbols: © ® ™ § ¶ † ‡ • ‣ ◦ ° ± × ÷ ≈ ≠ ≤ ≥ ∞ √ ∑ ∏ ∫ ∂ ∆ ∇ ∈ ∉ ∋ ⊂ ⊃ ⊆ ⊇ ∪ ∩
+Currency: $ € £ ¥ ₹ ₿ ₩ ₽ ₫ ₺ ₴ ₸ ₦ ₡ ₲ 元 ¢
+Arrows: → ← ↑ ↓ ↔ ↕ ⇒ ⇐ ⇑ ⇓ ⇔ ⇕ ↗ ↘ ↙ ↖ ↩ ↪ ⤴ ⤵ ➡ ⬅ ⬆ ⬇
+Box drawing: ┌─┬─┐ │ │ │ ├─┼─┤ │ │ │ └─┴─┘ ╔═╦═╗ ║ ║ ║ ╠═╬═╣ ║ ║ ║ ╚═╩═╝
+Greek: α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ σ τ υ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω
+Cyrillic: А Б В Г Д Е Ж З И К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я
+Mathematical: ℕ ℤ ℚ ℝ ℂ ℵ ℶ ∀ ∃ ∄ ∅ ∇ ∂ ∆ ∏ ∑ ∫ ∬ ∭ ≡ ≢ ≪ ≫ ⊕ ⊗ ⊖
+
+[Accented and Non-ASCII Latin]
+Cafe naive resume uber facade pinata jalapeno senor manana
+Angstrom naivete protege vis-a-vis tete-a-tete
+Sao Paulo, Zurich, Munchen, Malmo, Lodz, Krakow, Gdansk, Goteborg
+Dvorak, Bronsted, Orsted, Godel, Mobius, Muller, Bohm, Schrodinger
+Creme brulee, entree, fiancee, soiree, piece de resistance
+With proper diacritics: Café naïve résumé über façade piñata jalapeño señor mañana
+Ångström naïveté protégé vis-à-vis tête-à-tête
+São Paulo, Zürich, München, Malmö, Łódź, Kraków, Gdańsk, Göteborg
+Dvořák, Brønsted, Ørsted, Gödel, Möbius, Müller, Böhm, Schrödinger
+Crème brûlée, entrée, fiancée, soirée, pièce de résistance
+
+[Multilingual Greetings]
+English: Hello, how are you today? Nice to meet you!
+French: Bonjour, comment allez-vous aujourd'hui? Enchanté!
+Spanish: ¡Hola! ¿Cómo estás hoy? ¡Mucho gusto!
+German: Hallo, wie geht es Ihnen heute? Freut mich!
+Italian: Ciao, come stai oggi? Piacere di conoscerti!
+Portuguese: Olá, como você está hoje? Prazer em conhecê-lo!
+Japanese: こんにちは、今日はお元気ですか？はじめまして！
+Korean: 안녕하세요, 오늘 기분이 어떠세요? 만나서 반갑습니다!
+Russian: Привет, как у вас дела сегодня? Приятно познакомиться!
+Arabic: مرحبا، كيف حالك اليوم؟ تشرفت بمعرفتك!
+Hindi: नमस्ते, आज आप कैसे हैं? आपसे मिलकर खुशी हुई!
+Thai: สวัสดีครับ วันนี้เป็นอย่างไรบ้าง? ยินดีที่ได้รู้จัก!
+Vietnamese: Xin chào, hôm nay bạn có khỏe không? Rất vui được gặp bạn!
+Turkish: Merhaba, bugün nasılsınız? Tanıştığımıza memnun oldum!
+Hebrew: !שלום, מה שלומך היום? נעים להכיר
+Greek: Γεια σας, πώς είστε σήμερα; Χαίρω πολύ!
+Polish: Cześć, jak się masz? Miło cię poznać!
+Czech: Ahoj, jak se máte? Těší mě!
+Hungarian: Szia, hogy vagy ma? Örülök, hogy megismerhetem!
+Finnish: Hei, miten voit tänään? Hauska tavata!
+Swedish: Hej, hur mår du idag? Trevligt att träffas!
+
+[Repetition and Pattern Tests]
+Single char: aaaaaaaaaa bbbbbbbbbb cccccccccc dddddddddd
+Pairs: ababababab cdcdcdcdcd efefefef ghghghgh
+Triples: abcabcabcabc xyzxyzxyzxyz 123123123123
+Words: hello hello hello hello world world world world
+Increasing: a aa aaa aaaa aaaaa aaaaaa aaaaaaa aaaaaaaa
+Decreasing: zzzzzzz zzzzzz zzzzz zzzz zzz zz z
+Alternating case: aAbBcCdD AaBbCcDd hElLo WoRlD
+Punctuation runs: ....... !!!!!!!! ???????? ~~~~~~~~ ------
+Mixed runs: a1b2c3d4e5 1a2b3c4d5e z9y8x7w6v5
+Palindromes: racecar, madam, level, noon, kayak, civic, rotor
+Near-duplicates: the the thr thee thhe thee the
+
+[Complex Mixed Content]
+The server at 192.168.1.100:8080 handled 1,234,567 requests in 3.5 hours, achieving 99.97% uptime with a p99 latency of 23ms. Total data transferred: 1.2TB across 45,678 unique sessions from IPs including 10.0.0.0/8 and 172.16.0.0/12 subnets. Error rate dropped from 0.03% to 0.001% after the v2.1.3-beta.4 hotfix deployed at 2024-03-15T14:30:00Z.
+
+训练配置: model=DeepSeek-V3, batch_size=32, lr=2e-5, warmup_steps=1000, total_steps=100000, fp16=True, gradient_accumulation_steps=8, max_grad_norm=1.0, weight_decay=0.01, seed=42, dataloader_num_workers=4
+
+Changelog v3.2.1 (2024-12-15):
+- Fixed: tokenizer.encode() crashes on text with null bytes (#1234)
+- Added: Support for GLM-4-Plus SentencePiece tokenizer (PR #1256)
+- Changed: Default chunk_size from 256 to 400 characters
+- Deprecated: Python 3.8 support will be removed in v4.0
+- Security: Updated dependency requests>=2.31.0 (CVE-2024-XXXXX)
+
+[Edge case: very long compound words]
+Supercalifragilisticexpialidocious
+Pneumonoultramicroscopicsilicovolcanoconiosis
+Donaudampfschifffahrtsgesellschaftskapitaen
+Rechtsschutzversicherungsgesellschaften
+Incomprehensibilities
+Antidisestablishmentarianism
+Honorificabilitudinitatibus
+Floccinaucinihilipilification
+Electroencephalographically
+Psychoneuroendocrinological
+
+电气化铁道牵引变电所变压器油中溶解气体分析
+中华人民共和国国家发展和改革委员会
+中国人民政治协商会议全国委员会常务委员会
+国家市场监督管理总局食品安全抽检监测信息系统
+
+[Whitespace edge cases]
+Tab-separated:	col1	col2	col3	col4
+Multiple spaces:  two   three    four     five
+Mixed whitespace: 	 	  	   
+Zero-width: word​word‌word‍word﻿word
+Non-breaking space: 100 km/h, Dr. Smith
+Ideographic space: 　全角空格

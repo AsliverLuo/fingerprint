@@ -1,0 +1,10 @@
+{
+  "model_name": "GLM-4-9B",
+  "vocab_size": 151329,
+  "full_vocab_extracted": 151343,
+  "full_vocab_normalized": 149783,
+  "tokenizer_class": "ChatGLM4Tokenizer",
+  "total_corpus_tokens": 52677,
+  "unique_corpus_tokens": 12132,
+  "fix_applied": "fix_glm_vocab.py"
+}

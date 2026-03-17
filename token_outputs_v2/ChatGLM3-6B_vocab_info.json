@@ -1,0 +1,9 @@
+{
+  "model_name": "ChatGLM3-6B",
+  "repo_id": "THUDM/chatglm3-6b",
+  "vocab_size": 64798,
+  "full_vocab_extracted": 64796,
+  "tokenizer_class": "ChatGLMTokenizer",
+  "total_corpus_tokens": 61723,
+  "unique_corpus_tokens": 10643
+}

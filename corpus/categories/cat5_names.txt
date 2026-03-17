@@ -1,0 +1,130 @@
+[Anthropic]
+Anthropic PBC is an American artificial intelligence (AI) company headquartered in San Francisco. It has developed a family of large language models (LLMs) named Claude. Anthropic operates as a public benefit corporation, which researches and develops AI to "study their safety properties at the technological frontier" and use this research to deploy safe models for the public.
+
+Anthropic was founded in 2021 by former members of OpenAI, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively. As of February 2026,[update] Anthropic has an estimated value of $380 billion.
+
+Anthropic was founded in 2021 by seven former employees of OpenAI, including siblings Daniela Amodei and Dario Amodei, the latter of whom was OpenAI's Vice President of Research.
+
+[OpenAI]
+OpenAI is an American artificial intelligence (AI) research organization comprising both a non-profit foundation and a controlled for-profit public benefit corporation (PBC), headquartered in San Francisco. It aims to develop "safe and beneficial" artificial general intelligence (AGI), which it defines as "highly autonomous systems that outperform humans at most economically valuable work".
+
+OpenAI is widely recognized for its development of the GPT family of large language models, the DALL-E series of text-to-image models, and the Sora series of text-to-video models, which have influenced industry research and commercial applications. Its release of ChatGPT in November 2022 has been credited with catalyzing widespread interest in generative AI.
+
+OpenAI was founded in 2015 in Delaware as a nonprofit. A for-profit subsidiary was created in 2019, and restructured in 2025 to operate more independently from the nonprofit. Microsoft previously invested over $13 billion into OpenAI, and provides Azure cloud computing resources. In October 2025, OpenAI conducted a $6.6 billion share sale that valued the company at $500 billion.
+
+[Google DeepMind]
+DeepMind Technologies Limited, trading as Google DeepMind or simply DeepMind, is a British-American artificial intelligence research laboratory which serves as a subsidiary of Alphabet Inc. Founded in the UK in 2010, it was acquired by Google in 2014 and merged with Google AI's Google Brain division to become Google DeepMind in April 2023. The company is headquartered in London, with research centres in the United States, Canada, France, Germany, and Switzerland.
+
+In 2014, DeepMind introduced neural Turing machines (neural networks that can access external memory like a conventional Turing machine). The company has created many neural network models trained with reinforcement learning to play video games and board games. It made headlines in 2016 after its AlphaGo program beat Lee Sedol, a Go world champion, in a five-game match, which was later featured in the documentary AlphaGo. A more general program, AlphaZero, beat the most powerful programs playing go, chess and shogi (Japanese chess) after a few days of play against itself using reinforcement learning. DeepMind has since trained models for game-playing (MuZero, AlphaStar), for geometry (AlphaGeometry), and for algorithm discovery (AlphaEvolve, AlphaDev, AlphaTensor).
+
+In 2020, DeepMind made significant advances in the problem of protein folding with AlphaFold, which achieved state of the art records on benchmark tests for protein folding prediction. In July 2022, it was announced that over 200 million predicted protein structures, representing virtually all known proteins, would be released on the AlphaFold database.
+
+[NVIDIA]
+Nvidia Corporation[a] (/ɛnˈvɪdiə/ en-VID-ee-ə) is an American technology company headquartered in Santa Clara, California. Founded on April 5, 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem, it develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for data science, high-performance computing, video games, and mobile and automotive applications. Nvidia has been described as a Big Tech company.
+
+Originally focused on GPUs for video gaming, Nvidia broadened their use into other markets, including artificial intelligence (AI), professional visualization, and supercomputing. The company's product lines include GeForce GPUs for gaming and creative workloads, and professional GPUs for edge computing, scientific research, and industrial applications. As of the first quarter of 2025, Nvidia held a 92% share of the discrete desktop and laptop GPU market.
+
+In the early 2000s, the company invested over a billion dollars to develop CUDA, a software platform and API that enabled GPUs to run massively parallel programs for a broad range of compute-intensive applications. As a result, as of 2025, Nvidia controlled more than 80% of the market for GPUs used in training and deploying AI models, and provided chips for over 75% of the world's TOP500 supercomputers. The company has also expanded into gaming hardware and services, with products such as the Shield Portable, Shield Tablet, and Shield TV, and operates the GeForce Now cloud gaming service. Furthermore, it has developed the Tegra line of mobile processors for smartphones, tablets, and automotive infotainment systems.
+
+[Geoffrey Hinton]
+Geoffrey Everest Hinton (born 6 December 1947) is a British-Canadian computer scientist, cognitive scientist, cognitive psychologist and Nobel Prize laureate known for his work on artificial neural networks, which earned him the title "the Godfather of AI". He is University Professor Emeritus at the University of Toronto.
+
+From 2013 to 2023, he divided his time working for Google Brain and the University of Toronto before publicly announcing his departure from Google in May 2023, citing concerns about the many risks of artificial intelligence (AI) technology. In 2017, he co-founded and became the chief scientific advisor of the Vector Institute in Toronto.
+
+With David Rumelhart and Ronald J. Williams, Hinton was co-author of a highly cited paper published in 1986 that popularised the backpropagation algorithm for training multi-layer neural networks, although they were not the first to propose the approach. Hinton is viewed as a leading figure in the deep learning community. The image-recognition milestone of the AlexNet designed in collaboration with his students Alex Krizhevsky and Ilya Sutskever for the ImageNet challenge 2012 was a breakthrough in the field of computer vision.
+
+[Yann LeCun]
+Yann André Le Cun (/ləˈkʌn/ lə-KUN; French: [ləkœ̃]; usually spelled LeCun; born 8 July 1960) is a French–American computer scientist working in the fields of artificial intelligence, machine learning, computer vision, robotics and image compression. He is the Jacob T. Schwartz Professor of Computer Science at the Courant Institute of Mathematical Sciences at New York University. He served as Chief AI Scientist at Meta Platforms before leaving to work on his own startup company.
+
+He is well known for his work on optical character recognition and computer vision using convolutional neural networks (CNNs). He is also one of the main creators of the DjVu image compression technology, alongside Léon Bottou and Patrick Haffner. He co-developed the Lush programming language with Léon Bottou.
+
+In 2018, LeCun, Yoshua Bengio, and Geoffrey Hinton received the Turing Award from the Association for Computing Machinery (ACM) for their work on deep learning. The four (including Jürgen Schmidhuber
+) are sometimes referred to as the "Godfathers of AI" and "Godfathers of Deep Learning".
+
+[Meta Platforms]
+Meta Platforms, Inc. (doing business as Meta) is an American multinational technology company headquartered in Menlo Park, California. Meta owns and operates several prominent social media platforms and communication services, including Facebook, Instagram, WhatsApp, Messenger, Threads, Manus and Moltbook. The company also operates an advertising network for its own sites and third parties; as of 2023[update], advertising accounted for 97.8 percent of its total revenue. Meta has been described as a part of Big Tech, which refers to the largest six tech companies in the United States, Alphabet (Google), Amazon, Apple, Meta (Facebook), Microsoft, and Nvidia, which are also the largest companies in the world by market capitalization.
+
+The company was originally established in 2004 as TheFacebook, Inc., and was renamed Facebook, Inc. in 2005. In 2021, it rebranded as Meta Platforms, Inc. to reflect a strategic shift toward developing the metaverse—an interconnected digital ecosystem spanning virtual and augmented reality technologies.
+
+In 2023, Meta was ranked 31st on the Forbes Global 2000 list of the world's largest public companies. As of 2022, it was the world's third-largest spender on research and development, with R&D expenses totaling US$35.3 billion.
+
+[Silicon Valley]
+Silicon Valley is a region in Northern California that is a global center for high technology and innovation. Located in the southern part of the San Francisco Bay Area, it corresponds roughly to the geographical area of the Santa Clara Valley.
+
+The cities of Sunnyvale, Mountain View, Palo Alto and Menlo Park are frequently cited as the birthplace of Silicon Valley. Other major Silicon Valley cities are San Jose, Santa Clara, Redwood City and Cupertino.  As of 2015, the San Jose Metropolitan Area has the third-highest GDP per capita in the world (after Zurich and Oslo), according to the Brookings Institution. As of June 2021, it also had the highest percentage of homes valued at $1 million or more in the United States.
+
+Silicon Valley is home to many of the world's largest high-tech corporations, including the headquarters of more than 30 businesses in the Fortune 1000, and thousands of startup companies. The Bay Area also accounts for one-third of all of the venture capital investment in the United States, which has helped it to become a leading hub and startup ecosystem for high-tech innovation, although the tech ecosystem has recently become more geographically dispersed. It was in Silicon Valley that the silicon-based integrated circuit, the microprocessor, and the microcomputer, among other technologies, were developed. As of 2021[update], Santa Clara and San Mateo Counties employed about a half million information technology workers.
+
+[中国科技公司与产品]
+科大讯飞股份有限公司总部位于安徽省合肥市高新技术开发区。讯飞星火MAX-175B是其旗下大语言模型的代表作之一。科大讯飞在智能语音和自然语言处理领域拥有多项核心技术专利，其语音识别技术在国际评测中多次获得第一名。该公司由刘庆峰于1999年创立，目前在深圳证券交易所上市，股票代码002230。
+
+阿里巴巴集团旗下的通义千问团队开发了Qwen3-235B-A22B，这是一个采用MoE架构的大语言模型，激活参数为22B。通义千问系列模型在多项中英文评测中表现优异。阿里云为通义千问提供了强大的算力支持。阿里巴巴集团由马云于1999年在杭州创立，总部位于浙江省杭州市余杭区。集团旗下还包括淘宝、天猫、支付宝、菜鸟网络、达摩院等多个业务板块。
+
+智谱AI（Zhipu AI）成立于2019年，由清华大学计算机系技术成果转化而来。公司开发了GLM-4-Plus系列模型，CEO为张鹏。GLM系列使用SentencePiece分词器，与DeepSeek和Qwen的BPE分词器家族不同。智谱AI的研究团队源自清华大学知识工程实验室（KEG），由唐杰教授带领。
+
+深度求索（DeepSeek）是杭州的一家人工智能公司，开发了DeepSeek-V3和DeepSeek-R1等大语言模型。DeepSeek-V3拥有671B参数，采用Mixture of Experts架构。该公司以开源策略著称，所有模型均在HuggingFace平台上公开发布。DeepSeek由幻方量化（High-Flyer）孵化，创始人为梁文锋。
+
+百度公司推出了文心一言（ERNIE Bot），基于文心大模型4.0。百度创始人李彦宏表示公司将全面拥抱AI时代。百度在搜索引擎、自动驾驶（Apollo）和AI云服务领域均有布局。文心大模型的名称来源于文心雕龙，百度总部位于北京市海淀区。
+
+腾讯推出了混元大模型，字节跳动推出了豆包（Doubao），商汤科技推出了日日新大模型。此外，月之暗面（Moonshot AI）的Kimi、零一万物的Yi系列、百川智能的Baichuan2也是中国AI领域的重要参与者。小米集团也发布了MiLM大模型，OPPO推出了AndesGPT。
+
+华为昇腾（Ascend）系列AI芯片为国产大模型训练提供算力支持。盘古大模型是华为在AI领域的重要布局。华为海思半导体有限公司总部位于深圳市。华为由任正非于1987年创立，是全球领先的信息与通信技术解决方案供应商。
+
+[中国高校与研究机构]
+清华大学计算机科学与技术系、北京大学信息科学技术学院、中国科学院计算技术研究所、上海交通大学人工智能研究院、浙江大学计算机科学与技术学院、复旦大学自然语言处理实验室、南京大学人工智能学院、中国科学技术大学、哈尔滨工业大学计算学部、西安交通大学人工智能学院、中山大学、武汉大学、同济大学、华中科技大学、北京航空航天大学、北京理工大学。
+
+清华大学自然语言处理组（THUNLP）在机器翻译、文本生成和知识图谱方面有深入研究。北京大学计算语言学研究所是中文信息处理领域的先驱。中国科学院自动化研究所在模式识别和智能系统方面有重要贡献。
+
+[国际AI研究机构与实验室]
+Stanford HAI (Human-Centered AI Institute) led by Fei-Fei Li, MIT CSAIL (Computer Science and Artificial Intelligence Laboratory), CMU LTI (Language Technologies Institute), UC Berkeley BAIR (Berkeley Artificial Intelligence Research), Google Brain (now merged into Google DeepMind led by Demis Hassabis), Meta FAIR (Fundamental AI Research led by Yann LeCun), Microsoft Research (MSR) with labs in Redmond, Beijing, and Cambridge, Allen Institute for AI (AI2) founded by Paul Allen, Mila (Quebec AI Institute led by Yoshua Bengio), INRIA (French national institute), Max Planck Institute for Intelligent Systems, ETH Zurich AI Center, KAIST AI, University of Toronto Vector Institute.
+
+[国际科技公司与创始人]
+Google (Alphabet Inc.) was founded by Larry Page and Sergey Brin at Stanford University in 1998. The company's headquarters, known as the Googleplex, is located in Mountain View, California. Google's CEO is Sundar Pichai. Google DeepMind, led by CEO Demis Hassabis, developed AlphaFold, AlphaGo, and the Gemini family of models.
+
+Apple Inc., founded by Steve Jobs, Steve Wozniak, and Ronald Wayne in 1976, is headquartered in Cupertino, California. Its current CEO is Tim Cook. Apple's AI efforts include Apple Intelligence and on-device machine learning frameworks like Core ML.
+
+Microsoft Corporation, founded by Bill Gates and Paul Allen in 1975, is headquartered in Redmond, Washington. CEO Satya Nadella has led the company's significant investment in OpenAI and integration of AI across products including Copilot, Azure OpenAI Service, and Microsoft 365.
+
+Amazon.com, Inc., founded by Jeff Bezos in 1994, is headquartered in Seattle, Washington. Under CEO Andy Jassy, Amazon Web Services (AWS) offers AI services including Amazon Bedrock, SageMaker, and partnerships with Anthropic.
+
+Tesla, Inc., founded in 2003 by Martin Eberhard and Marc Tarpenning (with Elon Musk as chairman and later CEO), is headquartered in Austin, Texas. Tesla's AI division, led by the Autopilot and FSD teams, works on computer vision and autonomous driving.
+
+NVIDIA Corporation, founded by Jensen Huang, Chris Malachowsky, and Curtis Priem in 1993, is headquartered in Santa Clara, California. NVIDIA's GPU products (H100, A100, H200, B100/B200 Blackwell) power the majority of AI training worldwide.
+
+[AI Models and Products - Comprehensive List]
+Large Language Models (Text Generation):
+OpenAI: GPT-4o, GPT-4o-mini, GPT-4-turbo, GPT-3.5-turbo, o1, o1-mini, o3-mini
+Anthropic: Claude-3.5-Sonnet, Claude-3-Opus, Claude-3-Haiku, Claude-3.5-Haiku
+Google: Gemini-2.0-Flash, Gemini-1.5-Pro, Gemini-1.5-Flash, Gemini-Ultra, PaLM-2
+Meta: LLaMA-3.1-405B, LLaMA-3-70B, LLaMA-3-8B, LLaMA-2-70B, Code Llama
+Mistral AI: Mistral-Large-2, Mistral-Medium, Mistral-7B, Mixtral-8x22B, Mixtral-8x7B
+Cohere: Command-R+, Command-R, Embed v3
+Chinese: Qwen2.5-72B, Qwen3-235B-A22B, DeepSeek-V3, DeepSeek-R1, GLM-4-Plus, Yi-34B, Yi-6B, Baichuan2-13B, InternLM2-20B, ERNIE Bot 4.0, Spark MAX-175B, Kimi, Doubao
+Others: Phi-3-medium, Phi-3-mini, Gemma-2-27B, Gemma-2-9B, Falcon-180B
+
+Image Generation Models:
+DALL-E 3 (OpenAI), Midjourney v6, Stable Diffusion XL, Stable Diffusion 3, Flux.1 (Black Forest Labs), Adobe Firefly, Ideogram 2.0, Imagen 3 (Google), Playground v2.5
+
+Audio and Speech Models:
+Whisper (OpenAI), Eleven Labs, VALL-E (Microsoft), Bark (Suno), MusicGen (Meta), AudioLM (Google), Stable Audio
+
+Video Generation Models:
+Sora (OpenAI), Runway Gen-3, Pika, Kling (Kuaishou), Veo (Google), Animate Anyone
+
+Developer Tools and IDEs:
+GitHub Copilot, Cursor, Windsurf, Amazon CodeWhisperer (now Amazon Q Developer), Tabnine, Replit AI, Codeium, Continue, Aider, Claude Code
+
+AI Hardware Accelerators:
+NVIDIA: H100, A100, H200, B100, B200, GB200, Blackwell Ultra, DGX systems
+AMD: MI300X, MI300A, MI250X, Instinct series
+Google: TPU v5p, TPU v5e, TPU v4
+Intel: Gaudi 2, Gaudi 3
+Huawei: Ascend 910B, Ascend 910C
+Groq: LPU (Language Processing Unit)
+Cerebras: CS-3, Wafer Scale Engine 3
+
+ML Frameworks and Libraries:
+PyTorch 2.x (Meta), TensorFlow 2.x (Google), JAX (Google), Hugging Face Transformers, vLLM, TensorRT-LLM, DeepSpeed (Microsoft), Megatron-LM (NVIDIA), ColossalAI, FairScale, FSDP, Triton (OpenAI), MLX (Apple), ONNX Runtime
+
+Tokenizer Libraries and Tools:
+tiktoken (OpenAI), SentencePiece (Google), HuggingFace tokenizers, anthropic-tokenizer, BPE (Byte Pair Encoding), WordPiece, Unigram

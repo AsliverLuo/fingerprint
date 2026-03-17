@@ -1,0 +1,9 @@
+{
+  "model_name": "DeepSeek-R1",
+  "repo_id": "deepseek-ai/DeepSeek-R1",
+  "vocab_size": 128000,
+  "full_vocab_extracted": 128815,
+  "tokenizer_class": "LlamaTokenizer",
+  "total_corpus_tokens": 45398,
+  "unique_corpus_tokens": 7999
+}

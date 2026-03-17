@@ -1,0 +1,9 @@
+{
+  "model_name": "Baichuan2-13B",
+  "repo_id": "baichuan-inc/Baichuan2-13B-Chat",
+  "vocab_size": 125696,
+  "full_vocab_extracted": 125696,
+  "tokenizer_class": "BaichuanTokenizer",
+  "total_corpus_tokens": 61184,
+  "unique_corpus_tokens": 10910
+}

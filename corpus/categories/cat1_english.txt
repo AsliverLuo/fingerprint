@@ -1,0 +1,372 @@
+[Wikipedia - Artificial intelligence]
+Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.
+
+High-profile applications of AI include advanced web search engines (e.g., Google Search); recommendation systems (used by YouTube, Amazon, and Netflix); virtual assistants (e.g., Google Assistant, Siri, and Alexa); autonomous vehicles (e.g., Waymo); generative and creative tools (e.g., language models and AI art); and superhuman play and analysis in strategy games (e.g., chess and Go). However, many AI applications are not perceived as AI: "A lot of cutting edge AI has filtered into general applications, often without being called AI because once something becomes useful enough and common enough it's not labeled AI anymore."
+
+[Wikipedia - Machine learning]
+Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus perform tasks without explicit instructions. Within a subdiscipline of machine learning, advances in the field of deep learning have allowed neural networks, a class of statistical algorithms, to surpass many previous machine learning approaches in performance.
+
+Statistics and mathematical optimisation (mathematical programming) methods compose the foundations of machine learning. Data mining is a related field of study, focusing on exploratory data analysis (EDA) through unsupervised learning.
+
+From a theoretical viewpoint, probably approximately correct learning provides a mathematical and statistical framework for describing machine learning. Most traditional machine learning and deep learning algorithms can be described as empirical risk minimisation under this framework.
+
+[Wikipedia - Solar System]
+The Solar System is the gravitationally bound system of the Sun and the masses that orbit it, most prominently its eight planets, of which Earth is one. The system formed about 4.6 billion years ago when a dense region of a molecular cloud collapsed, creating the Sun and a protoplanetary disc from which the orbiting bodies assembled.
+
+The Sun accounts for 99.86% of the Solar System's total mass. Inside the Sun's core, hydrogen is fused into helium, releasing energy that is emitted through the Sun's photosphere. This creates the heliosphere and a decreasing temperature gradient across the Solar System.
+
+The next most massive objects of the system are the eight planets, which by definition dominate the orbits they occupy. Closest to the Sun in order of increasing distance are the terrestrial planets – Mercury, Venus, Earth and Mars. These are the planets of the inner Solar System. Earth and Mars are the only planets that orbit within the Sun's habitable zone, in which sunlight can keep surface water liquid under atmospheric pressure. Beyond the frost line at about five astronomical units (AU),[d] are the planets of the outer Solar System: two gas giants – Jupiter and Saturn – and two ice giants – Uranus and Neptune. Jupiter and Saturn possess nearly 90% of the non-stellar mass of the Solar System.
+
+[Wikipedia - World War II]
+World War II,[b] or the Second World War (1 September 1939 – 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries participated. Tanks and aircraft played major roles, the latter enabling the strategic bombing of cities and delivery of the only nuclear weapons used in war. World War II was the deadliest conflict in history, causing the death of 60 to 75 million people. Millions died in genocides, including the Holocaust, and by massacres, starvation, and disease. After the Allied victory, Germany, Austria, Japan, and Korea were occupied, and German and Japanese leaders were tried for war crimes.
+
+The causes of World War II included unresolved tensions in the aftermath of World War I, and the rise of fascism in Europe and militarism in Japan. Key events preceding the war included Japan's invasion of Manchuria in 1931, the Spanish Civil War, the outbreak of the Second Sino-Japanese War in 1937, and Germany's annexations of Austria and the Sudetenland. World War II is generally considered to have begun on 1 September 1939, when Nazi Germany, under Adolf Hitler, invaded Poland, after which the United Kingdom and France declared war on Germany. Poland was also invaded by the Soviet Union in mid-September, and was partitioned between Germany and the Soviet Union under the Molotov–Ribbentrop Pact. In 1940, the Soviet Union annexed the Baltic states and parts of Finland and Romania, while Germany conquered Norway, Denmark, Belgium, Luxembourg, and the Netherlands. After the fall of France in June 1940, the war continued mainly between Germany, now assisted by Fascist Italy, and the British Empire/British Commonwealth, with fighting in the Balkans, Mediterranean, and Middle East, East Africa, the aerial Battle of Britain and the Blitz, and the naval Battle of the Atlantic. By mid-1941, Yugoslavia and Greece had also been defeated by Axis countries. In June 1941, Germany invaded the Soviet Union, opening the Eastern Front.
+
+In December 1941, Japan attacked American and British territories in Asia and the Pacific, including Pearl Harbor in Hawaii, leading the United States to enter the war against the Axis. Japan conquered much of coastal China and Southeast Asia, but its advances in the Pacific were halted in June 1942 at the Battle of Midway. In early 1943, Axis forces were defeated in North Africa and at Stalingrad in the Soviet Union. An Allied invasion of Italy in July resulted in the fall of its fascist regime, and Allied offensives in the Pacific and the Soviet Union forced the Axis to retreat on all fronts. In 1944, the Western Allies invaded France at Normandy, and the Soviet Union advanced into Central Europe. During the same period, Japan suffered major setbacks, including the crippling of its navy by the United States, the loss of key Western Pacific islands, and defeats in South-Central China and Burma.
+
+[Wikipedia - Renaissance]
+The Renaissance (UK: /rɪˈneɪsəns/ rin-AY-sənss, US: /ˈrɛnəsɑːns/ ⓘ REN-ə-sahnss)[a] is a European period of history and cultural movement, very roughly defined as covering the 14th through 17th centuries, though sometimes more narrowly defined for instance as only covering the 15th through 16th centuries. It marked the transition from the Middle Ages to modernity and was characterized by the European rediscovery and revival of the literary, philosophical, and artistic achievements of classical antiquity. Associated with great social change in most fields and disciplines, including art, architecture, politics, literature, exploration and science, the Renaissance was first centered in the Republic of Florence, then spread to the rest of Italy and later throughout Europe. The term rinascita ('rebirth') first appeared in Lives of the Artists (c. 1550) by Giorgio Vasari, while the corresponding French word renaissance was adopted into English as the term for this period during the 1830s.[b]
+
+The Renaissance's intellectual basis was founded in its version of humanism, derived from the concept of Roman humanitas and the rediscovery of classical Greek philosophy, such as that of Protagoras, who said that "man is the measure of all things". Although the invention of metal movable type sped the dissemination of ideas from the later 15th century, the changes of the Renaissance were not uniform across Europe: the first traces appear in Italy as early as the late 13th century, in particular with the writings of Dante and the paintings of Giotto.
+
+[Wikipedia - Photosynthesis]
+Photosynthesis (/ˌfoʊtəˈsɪnθəsɪs/ FOH-tə-SINTH-ə-sis) is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy — typically from sunlight — into the chemical energy necessary to fuel their metabolism. The term photosynthesis usually refers to oxygenic photosynthesis, a process that releases oxygen as a byproduct of water splitting. Photosynthetic organisms store the converted chemical energy within the bonds of intracellular organic compounds (complex compounds containing carbon), typically carbohydrates like sugars (mainly glucose, fructose and sucrose), starches, phytoglycogen and cellulose. When needing to use this stored energy, an organism's cells then metabolize the organic compounds through cellular respiration. Photosynthesis plays a critical role in producing and maintaining the oxygen content of the Earth's atmosphere, and it supplies most of the biological energy necessary for complex life on Earth.
+
+Some organisms also perform anoxygenic photosynthesis, which does not produce oxygen. Some bacteria (e.g. purple bacteria) use bacteriochlorophyll to split hydrogen sulfide as a reductant instead of water, releasing sulfur instead of oxygen, which was a dominant form of photosynthesis in the euxinic Canfield oceans during the Boring Billion. Archaea such as Halobacterium also perform a type of non-carbon-fixing anoxygenic photosynthesis, where the simpler photopigment retinal and its microbial rhodopsin derivatives are used to absorb green light and produce a proton (hydron) gradient across the cell membrane, and the subsequent ion movement powers transmembrane proton pumps to directly synthesize adenosine triphosphate (ATP), the "energy currency" of cells. Such archaeal photosynthesis might have been the earliest form of photosynthesis that evolved on Earth, as far back as the Paleoarchean, preceding that of cyanobacteria (see Purple Earth hypothesis).
+
+While the details may differ between species, the process always begins when light energy is absorbed by the reaction centers, proteins that contain photosynthetic pigments or chromophores. In plants, these pigments are chlorophylls (a porphyrin derivative that absorbs the red and blue spectra of light, thus reflecting green) held inside chloroplasts, abundant in leaf cells. In cyanobacteria, they are embedded in the plasma membrane. In these light-dependent reactions, some energy is used to strip electrons from suitable substances, such as water, producing oxygen gas. The hydrogen freed by the splitting of water is used in the creation of two important molecules that participate in energetic processes: reduced nicotinamide adenine dinucleotide phosphate (NADPH) and ATP.
+
+[Wikipedia - Quantum mechanics]
+Quantum mechanics is the fundamental physical theory that describes the behavior of matter and of light; its unusual characteristics typically occur at and below the scale of atoms.: 1.1  It is the foundation of all quantum physics, which includes quantum chemistry, quantum biology, quantum field theory, quantum technology, and quantum information science.
+
+Quantum mechanics can describe many systems that classical physics cannot. Classical physics can describe many aspects of nature at an ordinary (macroscopic and (optical) microscopic) scale, but is not sufficient for describing them at very small submicroscopic (atomic and subatomic) scales. Classical mechanics can be derived from quantum mechanics as an approximation that is valid at ordinary scales.
+
+Quantum systems have bound states that are quantized to discrete values of energy, momentum, angular momentum, and other quantities, in contrast to classical systems where these quantities can be measured continuously. Measurements of quantum systems show characteristics of both particles and waves (wave–particle duality), and there are limits to how accurately the value of a physical quantity can be predicted prior to its measurement, given a complete set of initial conditions (the uncertainty principle).
+
+Quantum mechanics arose gradually from theories to explain observations that could not be reconciled with classical physics, such as Max Planck's solution in 1900 to the black-body radiation problem, and the correspondence between energy and frequency in Albert Einstein's 1905 paper, which explained the photoelectric effect. These early attempts to understand microscopic phenomena, now known as the "old quantum theory", led to the full development of quantum mechanics in the mid-1920s by Niels Bohr, Erwin Schrödinger, Werner Heisenberg, Max Born, Paul Dirac and others. The modern theory is formulated in various specially developed mathematical formalisms. In one of them, a mathematical entity called the wave function provides information, in the form of probability amplitudes, about what measurements of a particle's energy, momentum, and other physical properties may yield.
+
+[Wikipedia - Climate change]
+Present-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. Climate change in a broader sense also includes previous long-term changes to Earth's climate. The modern-day rise in global temperatures is driven by human activities, especially fossil fuel (coal, oil and natural gas) burning since the Industrial Revolution. Fossil fuel use, deforestation, and some agricultural and industrial practices release greenhouse gases. These gases absorb some of the heat that the Earth radiates after it warms from sunlight, warming the lower atmosphere. Earth's atmosphere now has roughly 50% more carbon dioxide, the main gas driving global warming, than it did at the end of the pre-industrial era, reaching levels not seen for millions of years.
+
+Climate change has an increasingly large impact on the environment. Deserts are expanding, while heat waves and wildfires are becoming more common. Amplified warming in the Arctic has contributed to thawing permafrost, retreat of glaciers and sea ice decline. Higher temperatures are also causing more intense storms, droughts, and other weather extremes. Rapid environmental change in mountains, coral reefs, and the Arctic is forcing many species to relocate or become extinct. Even if efforts to minimize future warming are successful, some effects will continue for centuries. These include ocean heating, ocean acidification and sea level rise.
+
+Climate change threatens people with increased flooding, extreme heat, increased food and water scarcity, more disease, and economic loss. Human migration and conflict can also be a result. The World Health Organization calls climate change one of the biggest threats to global health in the 21st century. Societies and ecosystems will experience more severe risks without action to limit warming. Adapting to climate change through efforts like flood control measures or drought-resistant crops partially reduces climate change risks, although some limits to adaptation have already been reached. Poorer communities are responsible for a small share of global emissions, yet have the least ability to adapt and are most vulnerable to climate change.
+
+[Wikipedia - DNA]
+Deoxyribonucleic acid (pronunciationⓘ; DNA) is a polymer composed of two polynucleotide chains that coil around each other to form a double helix. The polymer carries genetic instructions for the development, functioning, growth and reproduction of all known organisms and many viruses. DNA and ribonucleic acid (RNA) are nucleic acids. Alongside proteins, lipids and complex carbohydrates (polysaccharides), nucleic acids are one of the four major types of macromolecules that are essential for all known forms of life.
+
+The two DNA strands are known as polynucleotides as they are composed of simpler monomeric units called nucleotides. Each nucleotide is composed of one of four nitrogen-containing nucleobases (cytosine [C], guanine [G], adenine [A] or thymine [T]), a sugar called deoxyribose, and a phosphate group. The nucleotides are joined to one another in a chain by covalent bonds (known as the phosphodiester linkage) between the sugar of one nucleotide and the phosphate of the next, resulting in an alternating sugar-phosphate backbone. The nitrogenous bases of the two separate polynucleotide strands are bound together, according to base pairing rules (A with T and C with G), with hydrogen bonds to make double-stranded DNA. The complementary nitrogenous bases are divided into two groups, the single-ringed pyrimidines and the double-ringed purines. In DNA, the pyrimidines are thymine and cytosine; the purines are adenine and guanine.
+
+[Wikipedia - Olympic Games]
+The modern Olympic Games (Olympics; French: Jeux olympiques)[a] are the world's preeminent international sporting events. They feature summer and winter sports events in which thousands of athletes from around the world participate in a variety of athletic competitions. The Olympic Games, open to both amateur and professional athletes, involve more than 200 teams, each team representing a sovereign state or territory. The Games often, but not always, substitute for any world championships during the year in which they take place. The Olympics are staged every four years. Since 1994, they have alternated between the Summer and Winter Olympics every two years during the four-year Olympiad.
+
+Their creation was inspired by the ancient Olympic Games, held in Olympia, Greece, from the 8th century BC to the 4th century AD. Baron Pierre de Coubertin founded the International Olympic Committee (IOC) in 1894, leading to the first modern Games in Athens in 1896. The IOC is the governing body of the Olympic Movement, which encompasses all entities and individuals involved in the Olympic Games. The Olympic Charter defines their structure and authority.
+
+The evolution of the Olympic Movement during the 20th and 21st centuries has resulted in numerous changes to the Olympic Games. Some of these adjustments include the creation of the Winter Olympic Games for snow and ice sports, the Paralympic Games for athletes with disabilities, the Youth Olympic Games for athletes aged 14 to 18, the five Continental Games (Pan American, African, Asian, European, and Pacific), and the World Games for sports that are not contested in the Olympic Games. The IOC also endorses the Deaflympics and the Special Olympics. The IOC has adapted to a variety of economic, political, and technological advancements. The abuse of amateur rules prompted the IOC to shift away from pure amateurism, as envisioned by Coubertin, to the acceptance of professional athletes participating at the Games. The growing importance of mass media has created the issue of corporate sponsorship and general commercialisation of the Games. World Wars I and II led to the cancellation of the 1916, 1940, and 1944 Olympics; large-scale boycotts during the Cold War limited participation in the 1980 and 1984 Olympics; and the 2020 Olympics were postponed until 2021 because of the COVID-19 restrictions.
+
+[Wikipedia - Shakespeare]
+William Shakespeare[a] (c. 23 April 1564[b] – 23 April 1616)[c] was an English playwright, poet and actor. He is widely regarded as the greatest writer in the English language and the world's pre-eminent dramatist. He is often called England's national poet and the "Bard of Avon" or simply "the Bard". His extant works, including collaborations, consist of some 39 plays, 154 sonnets, three long narrative poems and a few other verses, some of uncertain authorship. His plays have been translated into every major living language and are performed more often than those of any other playwright. Shakespeare remains arguably the most influential writer in the English language, and his works continue to be studied and reinterpreted.
+
+Shakespeare was born and raised in Stratford-upon-Avon, Warwickshire. At the age of 18, he married Anne Hathaway, with whom he had three children: Susanna, and twins Hamnet and Judith. Sometime between 1585 and 1592 he began a successful career in London as an actor, writer, and part-owner ("sharer") of a playing company called the Lord Chamberlain's Men, later known as the King's Men after the ascension of King James VI of Scotland to the English throne. At age 49 (around 1613) he appears to have retired to Stratford, where he died three years later. Few records of Shakespeare's private life survive; this has stimulated considerable speculation about such matters as his physical appearance, his sexuality, his religious beliefs and even certain fringe theories as to whether the works attributed to him were written by others.
+
+[Wikipedia - Internet]
+The Internet (or internet)[a] is the global system of interconnected computer networks that uses the Internet protocol suite (TCP/IP)[b] to communicate between networks and devices. It is a network of networks that comprises private, public, academic, business, and government networks of local to global scope, linked by electronic, wireless, and optical networking technologies. The Internet carries a vast range of information services and resources, such as the interlinked hypertext documents and applications of the World Wide Web (WWW), electronic mail, discussion groups, internet telephony, streaming media and file sharing.
+
+Most traditional communication media, including telephone, radio, television, paper mail, newspapers, and print publishing, have been transformed by the Internet, giving rise to new media such as email, online music, digital newspapers, news aggregators, and audio and video streaming websites. The Internet has enabled and accelerated new forms of personal interaction through instant messaging, Internet forums, and social networking services. Online shopping has also grown to occupy a significant market across industries, enabling firms to extend brick and mortar presences to serve larger markets. Business-to-business and financial services on the Internet affect supply chains across entire industries.
+
+[Wikipedia - Biodiversity]
+Biodiversity is the variability of life on Earth. It can be measured on various levels, for example, genetic variability, species diversity, ecosystem diversity and phylogenetic diversity. Diversity is not distributed evenly on Earth—it is greater in the tropics as a result of the warm climate and high primary productivity in the region near the equator. Tropical forest ecosystems cover less than one-fifth of Earth's terrestrial area and contain about 50% of the world's species. There are latitudinal gradients in species diversity for both marine and terrestrial taxa.
+
+Since life began on Earth, six  major mass extinctions and several minor events have led to large and sudden drops in biodiversity. The Phanerozoic aeon (the last 540 million years) marked a rapid growth in biodiversity via the Cambrian explosion. In this period, the majority of multicellular phyla first appeared. The next 400 million years included repeated, massive biodiversity losses. Those events have been classified as mass extinction events. In the Carboniferous, rainforest collapse may have led to a great loss of plant and animal life. The Permian–Triassic extinction event, 251 million years ago, was the worst; vertebrate recovery took 30 million years.
+
+[Wikipedia - Human brain]
+The human brain is the central organ of the nervous system, and with the spinal cord, comprises the central nervous system. It consists of the cerebrum, the brainstem and the cerebellum. The brain controls most of the activities of the body, processing, integrating, and coordinating the information it receives from the sensory nervous system. The brain integrates sensory information and coordinates instructions sent to the rest of the body.
+
+The cerebrum, the largest part of the human brain, consists of two cerebral hemispheres. Each hemisphere has an inner core composed of white matter, and an outer surface – the cerebral cortex – composed of grey matter. The cortex has an outer layer, the neocortex, and an inner allocortex. The neocortex is made up of six neuronal layers, while the allocortex has three or four. Each hemisphere is divided into four lobes – the frontal, parietal, temporal, and occipital lobes. The frontal lobe is associated with executive functions including self-control, planning, reasoning, and abstract thought, while the occipital lobe is dedicated to vision. Within each lobe, cortical areas are associated with specific functions, such as the sensory, motor, and association regions. Although the left and right hemispheres are broadly similar in shape and function, some functions are associated with one side, such as language in the left and visual-spatial ability in the right. The hemispheres are connected by commissural nerve tracts, the largest being the corpus callosum.
+
+[Wikipedia - Democracy]
+Democracy (from Ancient Greek: δημοκρατία, romanized: dēmokratía, from dēmos 'people' and krátos 'rule') is a form of government in which political power is vested in the people or the population of a state. Under a minimalist definition of democracy, rulers are elected through competitive elections while more expansive or maximalist definitions link democracy to guarantees of civil liberties and human rights in addition to competitive elections.
+
+In a direct democracy, the people have the direct authority to deliberate and decide legislation. In a representative democracy, the people choose governing officials through elections to do so. The definition of "the people" and the ways authority is shared among them or delegated by them have changed over time and at varying rates in different countries. Features of democracy often include freedom of assembly, association, personal property, freedom of religion and speech, citizenship, consent of the governed, voting rights, freedom from unwarranted governmental deprivation of the right to life and liberty, and minority rights.
+
+The notion of democracy has evolved considerably over time. Throughout history, one can find evidence of direct democracy, in which communities make decisions through popular assembly. Today, the dominant form of democracy is representative democracy, where citizens elect government officials to govern on their behalf such as in a parliamentary or presidential democracy. In the common variant of liberal democracy, the powers of the majority are exercised within the framework of a representative democracy, but a constitution and supreme court limit the majority and protect the minority—usually through securing the enjoyment by all of certain individual rights, such as freedom of speech or freedom of association.
+
+[Wikipedia - Vaccination]
+Vaccination is the administration of a vaccine to help the immune system develop immunity from a disease. Vaccines contain a microorganism or virus in a weakened, live or killed state, or proteins or toxins from the organism. In stimulating the body's adaptive immunity, they help prevent sickness from an infectious disease. When a sufficiently large percentage of a population has been vaccinated, herd immunity results. Herd immunity protects those who may be immunocompromised and cannot get a vaccine because even a weakened version would harm them.
+
+The effectiveness of vaccination has been widely studied and verified. Vaccination is the most effective method of preventing infectious diseases; widespread immunity due to vaccination is largely responsible for the worldwide eradication of smallpox and the elimination of diseases such as polio and tetanus from much of the world. According to the World Health Organization (WHO), vaccination prevents 3.5–5 million deaths per year. A WHO-funded study by The Lancet estimates that, during the 50-year period starting in 1974, vaccination prevented 154 million deaths, including 146 million among children under age 5. However, some diseases have seen rising cases due to relatively low vaccination rates attributable partly to vaccine hesitancy.
+
+[Wikipedia - Black hole]
+A black hole is an astronomical body so compact that its gravity prevents anything, including light, from escaping. Albert Einstein's theory of general relativity, which describes gravitation as the curvature of spacetime, predicts that any sufficiently compact mass will form a black hole. The boundary of no escape is called the event horizon. In general relativity, crossing a black hole's event horizon seals an object's fate but produces no locally detectable change. General relativity also predicts that every black hole should have a central singularity, where the curvature of spacetime is infinite.
+
+Objects whose gravitational fields are too strong for light to escape were first considered in the 18th century. In 1916, the first solution of general relativity that would characterise a black hole was found. By the late 1950s, this solution began to be interpreted physically as a region of space from which nothing can escape. Black holes were long considered a mathematical curiosity; it was not until the 1960s that theoretical work showed they were a generic prediction of general relativity. The first widely-accepted black hole was Cygnus X-1, identified by several researchers independently in 1971.
+
+Black holes typically form when very massive stars collapse at the end of their life cycle. After a black hole has formed, it can grow by absorbing mass from its surroundings. Supermassive black holes of millions of solar masses may form by absorbing stars and merging with other black holes, or via direct collapse of gas clouds. There is consensus that supermassive black holes exist in the centres of most galaxies.
+
+[Wikipedia - Antibiotic]
+An antibiotic is a type of antimicrobial substance active against bacteria. It is the most important type of antibacterial agent for fighting bacterial infections, and antibiotic medications are widely used in the treatment and prevention of such infections. They may either kill or inhibit the growth of bacteria. A limited number of antibiotics also possess antiprotozoal activity. Antibiotics are not effective against viruses such as the ones which cause the common cold or influenza. Drugs which inhibit growth of viruses are termed antiviral drugs or antivirals. Antibiotics are also not effective against fungi. Drugs which inhibit growth of fungi are called antifungal drugs.
+
+Sometimes, the term antibiotic—literally "opposing life", from the Greek roots ἀντι anti, "against" and βίος bios, "life"—is broadly used to refer to any substance used against microbes, but in the usual medical usage, antibiotics (such as penicillin) are those produced naturally (by one microorganism fighting another), whereas non-antibiotic antibacterials (such as sulfonamides and antiseptics) are fully synthetic. However, both classes have the same effect of killing or preventing the growth of microorganisms, and both are included in antimicrobial chemotherapy. "Antibacterials" include bactericides, bacteriostatics, antibacterial soaps, and chemical disinfectants, whereas antibiotics are an important class of antibacterials used more specifically in medicine and sometimes in livestock feed.
+
+The earliest use of antibiotics was found in northern Sudan, where ancient Sudanese societies as early as 350–550 CE were systematically consuming antibiotics as part of their diet. Chemical analyses of Nubian skeletons show consistent, high levels of tetracycline, a powerful antibiotic. Researchers believe they were brewing beverages from grain fermented with Streptomyces, a bacterium that naturally produces tetracycline. This intentional routine use of antibiotics marks a foundational moment in medical history.
+
+[Wikipedia - Evolution]
+Evolution is the change in the heritable characteristics of biological populations over successive generations. It occurs when evolutionary processes such as genetic drift and natural selection act on genetic variation, resulting in certain characteristics becoming more or less common within a population over successive generations. The process of evolution has given rise to biodiversity at every level of biological organisation.
+
+The scientific theory of evolution by natural selection was conceived independently by two British naturalists, Charles Darwin and Alfred Russel Wallace, in the mid-19th century as an explanation for why organisms are adapted to their physical and biological environments. The theory was first set out in detail in Darwin's book On the Origin of Species. Evolution by natural selection is established by observable facts about living organisms: (1) more offspring are often produced than can possibly survive; (2) traits vary among individuals with respect to their morphology, physiology, and behaviour; (3) different traits confer different rates of survival and reproduction (differential fitness); and (4) traits can be passed from generation to generation (heritability of fitness). In successive generations, members of a population are therefore more likely to be replaced by the offspring of parents with favourable characteristics for that environment.
+
+In the early 20th century, competing ideas of evolution were refuted and evolution was combined with Mendelian inheritance and population genetics to give rise to modern evolutionary theory. In this synthesis the basis for heredity is in DNA molecules that pass information from generation to generation. The processes that change DNA in a population include natural selection, genetic drift, mutation, and gene flow.
+
+[Wikipedia - Programming language]
+Execution of a program requires an implementation. There are two main approaches for implementing a programming language – compilation, where programs are compiled ahead-of-time to machine code, and interpretation, where programs are directly executed. In addition to these two extremes, some implementations use hybrid approaches such as just-in-time compilation and bytecode interpreters.
+
+The design of programming languages has been strongly influenced by computer architecture, with most imperative languages designed around the ubiquitous von Neumann architecture. While early programming languages were closely tied to the hardware, modern languages often hide hardware details via abstraction in an effort to enable better software with less effort.
+
+[Gutenberg - Alice in Wonderland]
+There was a table set out under a tree in front of the house, and the
+March Hare and the Hatter were having tea at it: a Dormouse was sitting
+between them, fast asleep, and the other two were using it as a
+cushion, resting their elbows on it, and talking over its head. “Very
+uncomfortable for the Dormouse,” thought Alice; “only, as it’s asleep,
+I suppose it doesn’t mind.”
+
+The table was a large one, but the three were all crowded together at
+one corner of it: “No room! No room!” they cried out when they saw
+Alice coming. “There’s _plenty_ of room!” said Alice indignantly, and
+she sat down in a large arm-chair at one end of the table.
+
+“Have some wine,” the March Hare said in an encouraging tone.
+
+Alice looked all round the table, but there was nothing on it but tea.
+“I don’t see any wine,” she remarked.
+
+“There isn’t any,” said the March Hare.
+
+“Then it wasn’t very civil of you to offer it,” said Alice angrily.
+
+“It wasn’t very civil of you to sit down without being invited,” said
+the March Hare.
+
+“I didn’t know it was _your_ table,” said Alice; “it’s laid for a great
+many more than three.”
+
+“Your hair wants cutting,” said the Hatter. He had been looking at
+Alice for some time with great curiosity, and this was his first
+speech.
+
+“You should learn not to make personal remarks,” Alice said with some
+severity; “it’s very rude.”
+
+The Hatter opened his eyes very wide on hearing this; but all he _said_
+was, “Why is a raven like a writing-desk?”
+
+“Come, we shall have some fun now!” thought Alice. “I’m glad they’ve
+begun asking riddles.—I believe I can guess that,” she added aloud.
+
+“Do you mean that you think you can find out the answer to it?” said
+the March Hare.
+
+[Gutenberg - Pride and Prejudice]
+This was spoken jestingly, but it appeared to her so just a picture of
+Mr. Darcy, that she would not trust herself with an answer; and,
+therefore, abruptly changing the conversation, talked on indifferent
+matters till they reached the Parsonage. There, shut into her own room,
+as soon as their visitor left them, she could think without interruption
+of all that she had heard. It was not to be supposed that any other
+people could be meant than those with whom she was connected. There
+could not exist in the world _two_ men over whom Mr. Darcy could have
+such boundless influence. That he had been concerned in the measures
+taken to separate Mr. Bingley and Jane, she had never doubted; but she
+had always attributed to Miss Bingley the principal design and
+arrangement of them. If his own vanity, however, did not mislead him,
+_he_ was the cause--his pride and caprice were the cause--of all that
+Jane had suffered, and still continued to suffer. He had ruined for a
+while every hope of happiness for the most affectionate, generous heart
+in the world; and no one could say how lasting an evil he might have
+inflicted.
+
+“There were some very strong objections against the lady,” were Colonel
+Fitzwilliam’s words; and these strong objections probably were, her
+having one uncle who was a country attorney, and another who was in
+business in London.
+
+“To Jane herself,” she exclaimed, “there could be no possibility of
+objection,--all loveliness and goodness as she is! Her understanding
+excellent, her mind improved, and her manners captivating. Neither could
+anything be urged against my father, who, though with some
+peculiarities, has abilities which Mr. Darcy himself need not disdain,
+and respectability which he will probably never reach.” When she thought
+of her mother, indeed, her confidence gave way a little; but she would
+not allow that any objections _there_ had material weight with Mr.
+Darcy, whose pride, she was convinced, would receive a deeper wound from
+the want of importance in his friend’s connections than from their want
+of sense; and she was quite decided, at last, that he had been partly
+governed by this worst kind of pride, and partly by the wish of
+retaining Mr. Bingley for his sister.
+
+[Gutenberg - Frankenstein]
+“The book from which Felix instructed Safie was Volney’s _Ruins
+of Empires_. I should not have understood the purport of this book had not
+Felix, in reading it, given very minute explanations. He had chosen this
+work, he said, because the declamatory style was framed in imitation of the
+Eastern authors. Through this work I obtained a cursory knowledge of history
+and a view of the several empires at present existing in the world; it gave
+me an insight into the manners, governments, and religions of the different
+nations of the earth. I heard of the slothful Asiatics, of the stupendous
+genius and mental activity of the Grecians, of the wars and wonderful virtue
+of the early Romans—of their subsequent degenerating—of the
+decline of that mighty empire, of chivalry, Christianity, and kings. I heard
+of the discovery of the American hemisphere and wept with Safie over the
+hapless fate of its original inhabitants.
+
+“These wonderful narrations inspired me with strange feelings. Was
+man, indeed, at once so powerful, so virtuous and magnificent, yet so
+vicious and base? He appeared at one time a mere scion of the evil
+principle and at another as all that can be conceived of noble and
+godlike. To be a great and virtuous man appeared the highest honour
+that can befall a sensitive being; to be base and vicious, as many on
+record have been, appeared the lowest degradation, a condition more
+abject than that of the blind mole or harmless worm. For a long time I
+could not conceive how one man could go forth to murder his fellow, or
+even why there were laws and governments; but when I heard details of
+vice and bloodshed, my wonder ceased and I turned away with disgust and
+loathing.
+
+“Every conversation of the cottagers now opened new wonders to me.
+While I listened to the instructions which Felix bestowed upon the
+Arabian, the strange system of human society was explained to me. I
+heard of the division of property, of immense wealth and squalid
+poverty, of rank, descent, and noble blood.
+
+[Gutenberg - Sherlock Holmes]
+red silk, but
+was a good deal discoloured. There was no maker’s name; but, as Holmes
+had remarked, the initials “H. B.” were scrawled upon one side. It was
+pierced in the brim for a hat-securer, but the elastic was missing. For
+the rest, it was cracked, exceedingly dusty, and spotted in several
+places, although there seemed to have been some attempt to hide the
+discoloured patches by smearing them with ink.
+
+“I can see nothing,” said I, handing it back to my friend.
+
+“On the contrary, Watson, you can see everything. You fail, however, to
+reason from what you see. You are too timid in drawing your
+inferences.”
+
+“Then, pray tell me what it is that you can infer from this hat?”
+
+He picked it up and gazed at it in the peculiar introspective fashion
+which was characteristic of him. “It is perhaps less suggestive than it
+might have been,” he remarked, “and yet there are a few inferences
+which are very distinct, and a few others which represent at least a
+strong balance of probability. That the man was highly intellectual is
+of course obvious upon the face of it, and also that he was fairly
+well-to-do within the last three years, although he has now fallen upon
+evil days. He had foresight, but has less now than formerly, pointing
+to a moral retrogression, which, when taken with the decline of his
+fortunes, seems to indicate some evil influence, probably drink, at
+work upon him. This may account also for the obvious fact that his wife
+has ceased to love him.”
+
+“My dear Holmes!”
+
+“He has, however, retained some degree of self-respect,” he continued,
+disregarding my remonstrance. “He is a man who leads a sedentary life,
+goes out little, is out of training entirely, is middle-aged, has
+grizzled hair which he has had cut within the last few days, and which
+he anoints with lime-cream. These are the more patent facts which are
+to be deduced from his hat. Also, by the way, that it is extremely
+improbable that he has gas laid on in his house.”
+
+“You are certainly joking, Holmes.”
+
+“Not in the least. Is it possible that even now, when I give you these
+results, you are unable to see how they are attained?”
+
+“I have no doubt that I am very stupid, but I must confess that I am
+unable to follow you. For example, how did you deduce that this man was
+intellectual?”
+
+For answer Holmes clapped the hat upon his head. It came right over the
+forehead and settled upon the bridge of his nose. “It is a question of
+cubic capacity,” said he; “a man with so large a brain must have
+something in it.”
+
+“The decline of his fortunes, then?”
+
+“This hat is three years old. These flat brims curled at the edge came
+in then. It is a hat of the very best quality. Look at the band of
+ribbed silk and the excellent lining. If this man could afford to buy
+so expensive a hat three years ago, and has had no hat since, then he
+has assuredly gone down in the world.”
+
+“Well, that is clear enough, certainly. But how about the foresight and
+the moral retrogression?”
+
+Sherlock Holmes laughed. “Here is the foresight,” said he putting his
+finger upon the little disc and loop of the hat-securer. “They are
+never sold upon hats. If this man ordered one, it is a sign of a
+certain amount of foresight, since he went out of his way to take this
+precaution against the wind. But since we see that he has broken the
+elastic and has not troubled to replace it, it is obvious that he has
+less foresight now than formerly, which is a distinc
+
+[Gutenberg - A Tale of Two Cities]
+All things, however, were in their places; all was quiet; and he lay
+asleep, his white hair picturesque on the untroubled pillow, and his
+hands lying quiet on the coverlet. She put her needless candle in the
+shadow at a distance, crept up to his bed, and put her lips to his;
+then, leaned over him, and looked at him.
+
+Into his handsome face, the bitter waters of captivity had worn; but, he
+covered up their tracks with a determination so strong, that he held the
+mastery of them even in his sleep. A more remarkable face in its quiet,
+resolute, and guarded struggle with an unseen assailant, was not to be
+beheld in all the wide dominions of sleep, that night.
+
+She timidly laid her hand on his dear breast, and put up a prayer that
+she might ever be as true to him as her love aspired to be, and as his
+sorrows deserved. Then, she withdrew her hand, and kissed his lips once
+more, and went away. So, the sunrise came, and the shadows of the leaves
+of the plane-tree moved upon his face, as softly as her lips had moved
+in praying for him.
+
+CHAPTER XVIII.
+Nine Days
+
+The marriage-day was shining brightly, and they were ready outside the
+closed door of the Doctor’s room, where he was speaking with Charles
+Darnay. They were ready to go to church; the beautiful bride, Mr.
+Lorry, and Miss Pross--to whom the event, through a gradual process of
+reconcilement to the inevitable, would have been one of absolute bliss,
+but for the yet lingering consideration that her brother Solomon should
+have been the bridegroom.
+
+“And so,” said Mr. Lorry, who could not sufficiently admire the bride,
+and who had been moving round her to take in every point of her quiet,
+pretty dress; “and so it was for this, my sweet Lucie, that I brought
+you across the Channel, such a baby! Lord bless me! How little I thought
+what I was doing! How lightly I valued the obligation I was conferring
+on my friend Mr. Charles!”
+
+[English - Various styles and topics]
+
+The remarkable advances in renewable energy technology over the past decade have fundamentally altered the global energy landscape. Solar photovoltaic costs have declined by approximately 90 percent since 2010, making solar power competitive with or cheaper than fossil fuels in many markets. Wind energy has experienced similar cost reductions, particularly for offshore installations where larger turbines and improved manufacturing techniques have driven economies of scale.
+
+In the realm of modern architecture, sustainable design principles have moved from niche concern to mainstream practice. Green building certifications such as LEED and BREEAM now influence the planning and construction of commercial and residential buildings worldwide. Architects increasingly incorporate passive heating and cooling strategies, natural ventilation systems, and locally sourced materials into their designs.
+
+The history of mathematics reveals a fascinating interplay between abstract thought and practical application. Ancient Babylonian mathematicians developed sophisticated methods for solving quadratic equations nearly four thousand years ago, while Greek geometers like Euclid established the axiomatic method that remains foundational to mathematical reasoning today. The development of calculus by Newton and Leibniz in the seventeenth century opened entirely new domains of scientific inquiry.
+
+Global supply chains have undergone dramatic restructuring in recent years, driven by a combination of geopolitical tensions, pandemic disruptions, and growing awareness of environmental impacts. Companies that once optimized purely for cost efficiency are now building resilience through diversification of suppliers, nearshoring of critical manufacturing, and investment in digital supply chain monitoring technologies.
+
+The field of marine biology continues to reveal astonishing discoveries about ocean ecosystems. Deep-sea expeditions using advanced remotely operated vehicles have documented thriving communities of organisms around hydrothermal vents, challenging previous assumptions about the limits of life. Meanwhile, coral reef systems face unprecedented threats from ocean acidification, rising temperatures, and human activities such as overfishing and coastal development.
+
+Educational philosophy has evolved considerably since the early twentieth century. Progressive educators like John Dewey advocated for experiential learning and democratic classrooms, while more recent approaches emphasize metacognition, growth mindsets, and culturally responsive teaching. The rapid adoption of technology in education, accelerated by the global pandemic, has raised important questions about digital equity, screen time, and the irreplaceable value of in-person human interaction.
+
+The psychology of decision-making has been transformed by behavioral economics research. Daniel Kahneman and Amos Tversky's prospect theory demonstrated systematic biases in human judgment, including loss aversion, anchoring effects, and the availability heuristic. These insights have practical applications in fields ranging from public health policy to financial regulation, where choice architecture and nudging techniques can guide people toward better outcomes without restricting their freedom.
+
+Contemporary literature reflects the increasingly interconnected nature of global culture. Novels by authors such as Chimamanda Ngozi Adichie, Haruki Murakami, and Elena Ferrante explore themes of identity, migration, and belonging that resonate across cultural boundaries. The rise of literary translation has made works from previously underrepresented languages more accessible to English-speaking audiences, enriching the global literary conversation.
+
+Urban planning in the twenty-first century must balance competing demands for housing, transportation, green space, and economic development. Transit-oriented development strategies aim to concentrate higher-density housing and commercial activity near public transportation hubs, reducing automobile dependency and associated emissions. Mixed-use zoning, pedestrian-friendly streetscapes, and protected cycling infrastructure are increasingly recognized as essential components of livable cities.
+
+The science of nutrition has grown more nuanced as researchers move beyond simple calorie counting to examine the complex interactions between diet, gut microbiome, genetics, and metabolic health. Large-scale epidemiological studies have highlighted the benefits of plant-rich dietary patterns, while precision nutrition approaches promise to tailor dietary recommendations to individual biological profiles.

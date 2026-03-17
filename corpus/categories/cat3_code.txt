@@ -1,0 +1,1418 @@
+// === Python - Collections ===
+// Source: github.com/python/cpython
+
+################################################################################
+
+class _OrderedDictKeysView(_collections_abc.KeysView):
+
+    def __reversed__(self):
+        yield from reversed(self._mapping)
+
+class _OrderedDictItemsView(_collections_abc.ItemsView):
+
+    def __reversed__(self):
+        for key in reversed(self._mapping):
+            yield (key, self._mapping[key])
+
+class _OrderedDictValuesView(_collections_abc.ValuesView):
+
+    def __reversed__(self):
+        for key in reversed(self._mapping):
+            yield self._mapping[key]
+
+class _Link(object):
+    __slots__ = 'prev', 'next', 'key', '__weakref__'
+
+class OrderedDict(dict):
+    'Dictionary that remembers insertion order'
+    # An inherited dict maps keys to values.
+    # The inherited dict provides __getitem__, __len__, __contains__, and get.
+    # The remaining methods are order-aware.
+    # Big-O running times for all methods are the same as regular dictionaries.
+
+    # The internal self.__map dict maps keys to links in a doubly linked list.
+    # The circular doubly linked list starts and ends with a sentinel element.
+    # The sentinel element never gets deleted (this simplifies the algorithm).
+    # The sentinel is in self.__hardroot with a weakref proxy in self.__root.
+    # The prev links are weakref proxies (to prevent circular references).
+    # Individual links are kept alive by the hard reference in self.__map.
+    # Those hard references disappear when a key is deleted from an OrderedDict.
+
+    def __new__(cls, /, *args, **kwds):
+        "Create the ordered dict object and set up the underlying structures."
+        self = dict.__new__(cls)
+        self.__hardroot = _Link()
+        self.__root = root = _proxy(self.__hardroot)
+        root.prev = root.next = root
+        self.__map = {}
+        return self
+
+    def __init__(self, other=(), /, **kwds):
+        '''Initialize an ordered dictionary.  The signature is the same as
+        regular dictionaries.  Keyword argument order is preserved.
+        '''
+        self.__update(other, **kwds)
+
+    def __setitem__(self, key, value,
+                    dict_setitem=dict.__setitem__, proxy=_proxy, Link=_Link):
+        'od.__setitem__(i, y) <==> od[i]=y'
+        # Setting a new item creates a new link at the end of the linked list,
+        # and the inherited dictionary is updated with the new key/value pair.
+        if key not in self:
+            self.__map[key] = link = Link()
+            root = self.__root
+            last = root.prev
+            link.prev, link.next, link.key = last, root, key
+            last.next = link
+            root.prev = proxy(link)
+        dict_setitem(self, key, value)
+
+    def __delitem__(self, key, dict_delitem=dict.__delitem__):
+        'od.__delitem__(y) <==> del od[y]'
+        # Deleting an existing item uses self.__map to find the link which gets
+        # removed by updating the links in the predecessor and successor nodes.
+        dict_delitem(self, key)
+        link = self.__map.pop(key)
+        link_prev = link.prev
+        link_next = link.next
+        link_prev.next = link_next
+        link_next.prev = link_prev
+        link.prev = None
+        link.next = None
+
+    def __iter__(self):
+        'od.__iter__() <==> iter(od)'
+        # Traverse the linked list in order.
+        root = self.__root
+        curr = root.next
+        while curr is not root:
+            yield curr.key
+            curr = curr.next
+
+    def __reversed__(self):
+        'od.__reversed__() <==> reversed(od)'
+        # Traverse the linked list in reverse order.
+        root = self.__root
+        curr = root.prev
+        while curr is not root:
+            yield curr.key
+            curr = curr.prev
+
+    def clear(self):
+        'od.clear() -> None.  Remove all items from od.'
+        root = self.__root
+        root.prev = root.next = root
+        self.__map.clear()
+        dict.clear(self)
+
+    def popitem(self, last=True):
+        '''Remove and return a (key, value) pair from the dictionary.
+
+        Pairs are returned in LIFO order if last is true or FIFO order if false.
+        '''
+        if not self:
+            raise KeyError('dictionary is empty')
+        root = self.__root
+        if last:
+            link = root.prev
+            link_prev = link.prev
+            link_prev.next = root
+            root.prev = link_prev
+        else:
+            link = root.next
+            link_next = link.next
+            root.next = link_next
+            link_next.prev = root
+        key = link.key
+        del self.__map[key]
+        value = dict.pop(self, key)
+        return key, value
+
+    def move_to_end(self, key, last=True):
+        '''Move an existing element to the end (or beginning if last is false).
+
+        Raise KeyError if the element does not exist.
+        '''
+        link = self.__map[key]
+        link_prev = link.prev
+        link_next = link.next
+        soft_link = link_next.prev
+
+// === Python - Django ORM ===
+// Source: github.com/django/django
+
+class BaseIterable:
+    def __init__(
+        self, queryset, chunked_fetch=False, chunk_size=GET_ITERATOR_CHUNK_SIZE
+    ):
+        self.queryset = queryset
+        self.chunked_fetch = chunked_fetch
+        self.chunk_size = chunk_size
+
+    async def _async_generator(self):
+        # Generators don't actually start running until the first time you call
+        # next() on them, so make the generator object in the async thread and
+        # then repeatedly dispatch to it in a sync thread.
+        sync_generator = self.__iter__()
+
+        def next_slice(gen):
+            return list(islice(gen, self.chunk_size))
+
+        while True:
+            chunk = await sync_to_async(next_slice)(sync_generator)
+            for item in chunk:
+                yield item
+            if len(chunk) < self.chunk_size:
+                break
+
+    # __aiter__() is a *synchronous* method that has to then return an
+    # *asynchronous* iterator/generator. Thus, nest an async generator inside
+    # it.
+    # This is a generic iterable converter for now, and is going to suffer a
+    # performance penalty on large sets of items due to the cost of crossing
+    # over the sync barrier for each chunk. Custom __aiter__() methods should
+    # be added to each Iterable subclass, but that needs some work in the
+    # Compiler first.
+    def __aiter__(self):
+        return self._async_generator()
+
+class ModelIterable(BaseIterable):
+    """Iterable that yields a model instance for each row."""
+
+    def __iter__(self):
+        queryset = self.queryset
+        db = queryset.db
+        compiler = queryset.query.get_compiler(using=db)
+        fetch_mode = queryset._fetch_mode
+        # Execute the query. This will also fill compiler.select, klass_info,
+        # and annotations.
+        results = compiler.execute_sql(
+            chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+        )
+        select, klass_info, annotation_col_map = (
+            compiler.select,
+            compiler.klass_info,
+            compiler.annotation_col_map,
+        )
+        model_cls = klass_info["model"]
+        select_fields = klass_info["select_fields"]
+        model_fields_start, model_fields_end = select_fields[0], select_fields[-1] + 1
+        init_list = [
+            f[0].target.attname for f in select[model_fields_start:model_fields_end]
+        ]
+        related_populators = get_related_populators(klass_info, select, db, fetch_mode)
+        known_related_objects = [
+            (
+                field,
+                related_objs,
+                attnames := [
+                    (
+                        field.attname
+                        if from_field == "self"
+                        else queryset.model._meta.get_field(from_field).attname
+                    )
+                    for from_field in field.from_fields
+                ],
+                operator.attrgetter(*attnames),
+            )
+            for field, related_objs in queryset._known_related_objects.items()
+        ]
+        peers = []
+        for row in compiler.results_iter(results):
+            obj = model_cls.from_db(
+                db,
+                init_list,
+                row[model_fields_start:model_fields_end],
+                fetch_mode=fetch_mode,
+            )
+            if fetch_mode.track_peers:
+                peers.append(weak_ref(obj))
+                obj._state.peers = peers
+            for rel_populator in related_populators:
+                rel_populator.populate(row, obj)
+            if annotation_col_map:
+                for attr_name, col_pos in annotation_col_map.items():
+                    setattr(obj, attr_name, row[col_pos])
+
+            # Add the known related objects to the model.
+            for field, rel_objs, rel_attnames, rel_getter in known_related_objects:
+                # Avoid overwriting objects loaded by, e.g., select_related().
+                if field.is_cached(obj):
+                    continue
+                # Avoid fetching potentially deferred attributes that would
+                # result in unexpected queries.
+                if any(attname not in obj.__dict__ for attname in rel_attnames):
+                    continue
+                rel_obj_id = rel_getter(obj)
+                try:
+                    rel_obj = rel_objs[rel_obj_id]
+                except KeyError:
+                    pass  # May happen in qs1 | qs2 scenarios.
+
+// === TypeScript - Vue3 ===
+// Source: github.com/vuejs/core
+
+declare const RefSymbol: unique symbol
+export declare const RawSymbol: unique symbol
+
+export interface Ref<T = any, S = T> {
+  get value(): T
+  set value(_: S)
+  /**
+   * Type differentiator only.
+   * We need this to be in public d.ts but don't want it to show up in IDE
+   * autocomplete, so we use a private Symbol instead.
+   */
+  [RefSymbol]: true
+}
+
+/**
+ * Checks if a value is a ref object.
+ *
+ * @param r - The value to inspect.
+ * @see {@link https://vuejs.org/api/reactivity-utilities.html#isref}
+ */
+export function isRef<T>(r: Ref<T> | unknown): r is Ref<T>
+/*@__NO_SIDE_EFFECTS__*/
+export function isRef(r: any): r is Ref {
+  return r ? r[ReactiveFlags.IS_REF] === true : false
+}
+
+/**
+ * Takes an inner value and returns a reactive and mutable ref object, which
+ * has a single property `.value` that points to the inner value.
+ *
+ * @param value - The object to wrap in the ref.
+ * @see {@link https://vuejs.org/api/reactivity-core.html#ref}
+ */
+export function ref<T>(
+  value: T,
+): [T] extends [Ref] ? IfAny<T, Ref<T>, T> : Ref<UnwrapRef<T>, UnwrapRef<T> | T>
+export function ref<T = any>(): Ref<T | undefined>
+/*@__NO_SIDE_EFFECTS__*/
+export function ref(value?: unknown) {
+  return createRef(value, false)
+}
+
+declare const ShallowRefMarker: unique symbol
+
+export type ShallowRef<T = any, S = T> = Ref<T, S> & {
+  [ShallowRefMarker]?: true
+}
+
+/**
+ * Shallow version of {@link ref}.
+ *
+ * @example
+ * ```js
+ * const state = shallowRef({ count: 1 })
+ *
+ * // does NOT trigger change
+ * state.value.count = 2
+ *
+ * // does trigger change
+ * state.value = { count: 2 }
+ * ```
+ *
+ * @param value - The "inner value" for the shallow ref.
+ * @see {@link https://vuejs.org/api/reactivity-advanced.html#shallowref}
+ */
+export function shallowRef<T>(
+  value: T,
+): Ref extends T
+  ? T extends Ref
+    ? IfAny<T, ShallowRef<T>, T>
+    : ShallowRef<T>
+  : ShallowRef<T>
+export function shallowRef<T = any>(): ShallowRef<T | undefined>
+/*@__NO_SIDE_EFFECTS__*/
+export function shallowRef(value?: unknown) {
+  return createRef(value, true)
+}
+
+function createRef(rawValue: unknown, shallow: boolean) {
+  if (isRef(rawValue)) {
+    return rawValue
+  }
+  return new RefImpl(rawValue, shallow)
+}
+
+/**
+ * @internal
+ */
+class RefImpl<T = any> {
+  _value: T
+  private _rawValue: T
+
+  dep: Dep = new Dep()
+
+  public readonly [ReactiveFlags.IS_REF] = true
+  public readonly [ReactiveFlags.IS_SHALLOW]: boolean = false
+
+  constructor(value: T, isShallow: boolean) {
+    this._rawValue = isShallow ? value : toRaw(value)
+    this._value = isShallow ? value : toReactive(value)
+    this[ReactiveFlags.IS_SHALLOW] = isShallow
+
+// === Rust - HashMap ===
+// Source: github.com/rust-lang/rust
+
+    #[must_use]
+    #[stable(feature = "rust1", since = "1.0.0")]
+    pub fn new() -> HashMap<K, V, RandomState> {
+        Default::default()
+    }
+
+    /// Creates an empty `HashMap` with at least the specified capacity.
+    ///
+    /// The hash map will be able to hold at least `capacity` elements without
+    /// reallocating. This method is allowed to allocate for more elements than
+    /// `capacity`. If `capacity` is zero, the hash map will not allocate.
+    ///
+    /// # Examples
+    ///
+    /// ```
+    /// use std::collections::HashMap;
+    /// let mut map: HashMap<&str, i32> = HashMap::with_capacity(10);
+    /// ```
+    #[inline]
+    #[must_use]
+    #[stable(feature = "rust1", since = "1.0.0")]
+    pub fn with_capacity(capacity: usize) -> HashMap<K, V, RandomState> {
+        HashMap::with_capacity_and_hasher(capacity, Default::default())
+    }
+}
+
+impl<K, V, A: Allocator> HashMap<K, V, RandomState, A> {
+    /// Creates an empty `HashMap` using the given allocator.
+    ///
+    /// The hash map is initially created with a capacity of 0, so it will not allocate until it
+    /// is first inserted into.
+    ///
+    /// # Examples
+    ///
+    /// ```
+    /// use std::collections::HashMap;
+    /// let mut map: HashMap<&str, i32> = HashMap::new();
+    /// ```
+    #[inline]
+    #[must_use]
+    #[unstable(feature = "allocator_api", issue = "32838")]
+    pub fn new_in(alloc: A) -> Self {
+        HashMap::with_hasher_in(Default::default(), alloc)
+    }
+
+    /// Creates an empty `HashMap` with at least the specified capacity using
+    /// the given allocator.
+    ///
+    /// The hash map will be able to hold at least `capacity` elements without
+    /// reallocating. This method is allowed to allocate for more elements than
+    /// `capacity`. If `capacity` is zero, the hash map will not allocate.
+    ///
+    /// # Examples
+    ///
+    /// ```
+    /// use std::collections::HashMap;
+    /// let mut map: HashMap<&str, i32> = HashMap::with_capacity(10);
+    /// ```
+    #[inline]
+    #[must_use]
+    #[unstable(feature = "allocator_api", issue = "32838")]
+    pub fn with_capacity_in(capacity: usize, alloc: A) -> Self {
+        HashMap::with_capacity_and_hasher_in(capacity, Default::default(), alloc)
+    }
+}
+
+impl<K, V, S> HashMap<K, V, S> {
+    /// Creates an empty `HashMap` which will use the given hash builder to hash
+    /// keys.
+    ///
+    /// The created map has the default initial capacity.
+    ///
+    /// Warning: `hash_builder` is normally randomly generated, and
+    /// is designed to allow HashMaps to be resistant to attacks that
+    /// cause many collisions and very poor performance. Setting it
+    /// manually using this function can expose a DoS attack vector.
+    ///
+    /// The `hash_builder` passed should implement the [`BuildHasher`] trait for
+    /// the `HashMap` to be useful, see its documentation for details.
+    ///
+    /// # Examples
+    ///
+    /// ```
+    /// use std::collections::HashMap;
+    /// use std::hash::RandomState;
+    ///
+    /// let s = RandomState::new();
+    /// let mut map = HashMap::with_hasher(s);
+    /// map.insert(1, 2);
+    /// ```
+    #[inline]
+    #[must_use]
+    #[stable(feature = "hashmap_build_hasher", since = "1.7.0")]
+    #[rustc_const_stable(feature = "const_collections_with_hasher", since = "1.85.0")]
+    pub const fn with_hasher(hash_builder: S) -> HashMap<K, V, S> {
+        HashMap { base: base::HashMap::with_hasher(hash_builder) }
+    }
+
+    /// Creates an empty `HashMap` with at least the specified capacity, using
+    /// `hasher` to hash the keys.
+    ///
+    /// The hash map will be able to hold at least `capacity` elements without
+    /// reallocating. This method is allowed to allocate for more elements than
+    /// `capacity`. If `capacity` is zero, the hash map will not allocate.
+    ///
+    /// Warning: `hasher` is normally randomly generated, and
+    /// is designed to allow HashMaps to be resistant to attacks that
+    /// cause many collisions and very poor performance. Setting it
+    /// manually using this function can expose a DoS attack vector.
+    ///
+    /// The `hasher` passed should implement the [`BuildHasher`] trait for
+    /// the `HashMap` to be useful, see its documentation for details.
+    ///
+    /// # Examples
+    ///
+    /// ```
+    /// use std::collections::HashMap;
+    /// use std::hash::RandomState;
+    ///
+    /// let s = RandomState::new();
+    /// let mut map = HashMap::with_capacity_and_hasher(10, s);
+    /// map.insert(1, 2);
+    /// ```
+    #[inline]
+    #[must_use]
+    #[stable(feature = "hashmap_build_hasher", since = "1.7.0")]
+    pub fn with_capacity_and_hasher(capacity: usize, hasher: S) -> HashMap<K, V, S> {
+        HashMap { base: base::HashMap::with_capacity_and_hasher(capacity, hasher) }
+    }
+}
+
+impl<K, V, S, A: Allocator> HashMap<K, V, S, A> {
+    /// Creates an empty `HashMap` which will use the given hash builder and
+    /// allocator.
+    ///
+    /// The created map has the default initial capacity.
+    ///
+    /// Warning: `hash_builder` is normally randomly generated, and
+    /// is designed to allow HashMaps to be resistant to attacks that
+    /// cause many collisions and very poor performance. Setting it
+    /// manually using this function can expose a DoS attack vector.
+    ///
+    /// The `hash_builder` passed should implement the [`BuildHasher`] trait for
+    /// the `HashMap` to be useful, see its documentation for details.
+    #[inline]
+
+// === Go - HTTP Server ===
+// Source: github.com/golang/go
+
+}
+
+func (c *conn) hijacked() bool {
+	c.mu.Lock()
+	defer c.mu.Unlock()
+	return c.hijackedv
+}
+
+// c.mu must be held.
+func (c *conn) hijackLocked() (rwc net.Conn, buf *bufio.ReadWriter, err error) {
+	if c.hijackedv {
+		return nil, nil, ErrHijacked
+	}
+	c.r.abortPendingRead()
+
+	c.hijackedv = true
+	rwc = c.rwc
+	rwc.SetDeadline(time.Time{})
+
+	if c.r.hasByte {
+		if _, err := c.bufr.Peek(c.bufr.Buffered() + 1); err != nil {
+			return nil, nil, fmt.Errorf("unexpected Peek failure reading buffered byte: %v", err)
+		}
+	}
+	c.bufw.Reset(rwc)
+	buf = bufio.NewReadWriter(c.bufr, c.bufw)
+
+	c.setState(rwc, StateHijacked, runHooks)
+	return
+}
+
+// This should be >= 512 bytes for DetectContentType,
+// but otherwise it's somewhat arbitrary.
+const bufferBeforeChunkingSize = 2048
+
+// chunkWriter writes to a response's conn buffer, and is the writer
+// wrapped by the response.w buffered writer.
+//
+// chunkWriter also is responsible for finalizing the Header, including
+// conditionally setting the Content-Type and setting a Content-Length
+// in cases where the handler's final output is smaller than the buffer
+// size. It also conditionally adds chunk headers, when in chunking mode.
+//
+// See the comment above (*response).Write for the entire write flow.
+type chunkWriter struct {
+	res *response
+
+	// header is either nil or a deep clone of res.handlerHeader
+	// at the time of res.writeHeader, if res.writeHeader is
+	// called and extra buffering is being done to calculate
+	// Content-Type and/or Content-Length.
+	header Header
+
+	// wroteHeader tells whether the header's been written to "the
+	// wire" (or rather: w.conn.buf). this is unlike
+	// (*response).wroteHeader, which tells only whether it was
+	// logically written.
+	wroteHeader bool
+
+	// set by the writeHeader method:
+	chunking bool // using chunked transfer encoding for reply body
+}
+
+var (
+	crlf       = []byte("\r\n")
+	colonSpace = []byte(": ")
+)
+
+func (cw *chunkWriter) Write(p []byte) (n int, err error) {
+	if !cw.wroteHeader {
+		cw.writeHeader(p)
+	}
+	if cw.res.req.Method == "HEAD" {
+		// Eat writes.
+		return len(p), nil
+	}
+	if cw.chunking {
+		_, err = fmt.Fprintf(cw.res.conn.bufw, "%x\r\n", len(p))
+		if err != nil {
+			cw.res.conn.rwc.Close()
+			return
+		}
+	}
+	n, err = cw.res.conn.bufw.Write(p)
+	if cw.chunking && err == nil {
+		_, err = cw.res.conn.bufw.Write(crlf)
+	}
+	if err != nil {
+		cw.res.conn.rwc.Close()
+	}
+	return
+}
+
+func (cw *chunkWriter) flush() error {
+	if !cw.wroteHeader {
+		cw.writeHeader(nil)
+	}
+	return cw.res.conn.bufw.Flush()
+}
+
+func (cw *chunkWriter) close() {
+	if !cw.wroteHeader {
+		cw.writeHeader(nil)
+	}
+	if cw.chunking {
+		bw := cw.res.conn.bufw // conn's bufio writer
+		// zero chunk to mark EOF
+		bw.WriteString("0\r\n")
+		if trailers := cw.res.finalTrailers(); trailers != nil {
+			trailers.Write(bw) // the writer handles noting errors
+		}
+		// final blank line after the trailers (whether
+		// present or not)
+		bw.WriteString("\r\n")
+	}
+}
+
+// A response represents the server side of an HTTP response.
+type response struct {
+	conn             *conn
+	req              *Request // request for this response
+
+// === Python - Requests ===
+// Source: github.com/psf/requests
+
+def request(method, url, **kwargs):
+    """Constructs and sends a :class:`Request <Request>`.
+
+    :param method: method for the new :class:`Request` object: ``GET``, ``OPTIONS``, ``HEAD``, ``POST``, ``PUT``, ``PATCH``, or ``DELETE``.
+    :param url: URL for the new :class:`Request` object.
+    :param params: (optional) Dictionary, list of tuples or bytes to send
+        in the query string for the :class:`Request`.
+    :param data: (optional) Dictionary, list of tuples, bytes, or file-like
+        object to send in the body of the :class:`Request`.
+    :param json: (optional) A JSON serializable Python object to send in the body of the :class:`Request`.
+    :param headers: (optional) Dictionary of HTTP Headers to send with the :class:`Request`.
+    :param cookies: (optional) Dict or CookieJar object to send with the :class:`Request`.
+    :param files: (optional) Dictionary of ``'name': file-like-objects`` (or ``{'name': file-tuple}``) for multipart encoding upload.
+        ``file-tuple`` can be a 2-tuple ``('filename', fileobj)``, 3-tuple ``('filename', fileobj, 'content_type')``
+        or a 4-tuple ``('filename', fileobj, 'content_type', custom_headers)``, where ``'content_type'`` is a string
+        defining the content type of the given file and ``custom_headers`` a dict-like object containing additional headers
+        to add for the file.
+    :param auth: (optional) Auth tuple to enable Basic/Digest/Custom HTTP Auth.
+    :param timeout: (optional) How many seconds to wait for the server to send data
+        before giving up, as a float, or a :ref:`(connect timeout, read
+        timeout) <timeouts>` tuple.
+    :type timeout: float or tuple
+    :param allow_redirects: (optional) Boolean. Enable/disable GET/OPTIONS/POST/PUT/PATCH/DELETE/HEAD redirection. Defaults to ``True``.
+    :type allow_redirects: bool
+    :param proxies: (optional) Dictionary mapping protocol to the URL of the proxy.
+    :param verify: (optional) Either a boolean, in which case it controls whether we verify
+            the server's TLS certificate, or a string, in which case it must be a path
+            to a CA bundle to use. Defaults to ``True``.
+    :param stream: (optional) if ``False``, the response content will be immediately downloaded.
+    :param cert: (optional) if String, path to ssl client cert file (.pem). If Tuple, ('cert', 'key') pair.
+    :return: :class:`Response <Response>` object
+    :rtype: requests.Response
+
+    Usage::
+
+      >>> import requests
+      >>> req = requests.request('GET', 'https://httpbin.org/get')
+      >>> req
+      <Response [200]>
+    """
+
+    # By using the 'with' statement we are sure the session is closed, thus we
+    # avoid leaving sockets open which can trigger a ResourceWarning in some
+    # cases, and look like a memory leak in others.
+    with sessions.Session() as session:
+        return session.request(method=method, url=url, **kwargs)
+
+def get(url, params=None, **kwargs):
+    r"""Sends a GET request.
+
+    :param url: URL for the new :class:`Request` object.
+    :param params: (optional) Dictionary, list of tuples or bytes to send
+        in the query string for the :class:`Request`.
+    :param \*\*kwargs: Optional arguments that ``request`` takes.
+    :return: :class:`Response <Response>` object
+    :rtype: requests.Response
+    """
+
+    return request("get", url, params=params, **kwargs)
+
+def options(url, **kwargs):
+    r"""Sends an OPTIONS request.
+
+    :param url: URL for the new :class:`Request` object.
+    :param \*\*kwargs: Optional arguments that ``request`` takes.
+    :return: :class:`Response <Response>` object
+    :rtype: requests.Response
+    """
+
+    return request("options", url, **kwargs)
+
+def head(url, **kwargs):
+    r"""Sends a HEAD request.
+
+    :param url: URL for the new :class:`Request` object.
+    :param \*\*kwargs: Optional arguments that ``request`` takes. If
+        `allow_redirects` is not provided, it will be set to `False` (as
+        opposed to the default :meth:`request` behavior).
+    :return: :class:`Response <Response>` object
+
+// === Python - Click ===
+// Source: github.com/pallets/click
+
+def _complete_visible_commands(
+    ctx: Context, incomplete: str
+) -> cabc.Iterator[tuple[str, Command]]:
+    """List all the subcommands of a group that start with the
+    incomplete value and aren't hidden.
+
+    :param ctx: Invocation context for the group.
+    :param incomplete: Value being completed. May be empty.
+    """
+    multi = t.cast(Group, ctx.command)
+
+    for name in multi.list_commands(ctx):
+        if name.startswith(incomplete):
+            command = multi.get_command(ctx, name)
+
+            if command is not None and not command.hidden:
+                yield name, command
+
+def _check_nested_chain(
+    base_command: Group, cmd_name: str, cmd: Command, register: bool = False
+) -> None:
+    if not base_command.chain or not isinstance(cmd, Group):
+        return
+
+    if register:
+        message = (
+            f"It is not possible to add the group {cmd_name!r} to another"
+            f" group {base_command.name!r} that is in chain mode."
+        )
+    else:
+        message = (
+            f"Found the group {cmd_name!r} as subcommand to another group "
+            f" {base_command.name!r} that is in chain mode. This is not supported."
+        )
+
+    raise RuntimeError(message)
+
+def batch(iterable: cabc.Iterable[V], batch_size: int) -> list[tuple[V, ...]]:
+    return list(zip(*repeat(iter(iterable), batch_size), strict=False))
+
+@contextmanager
+def augment_usage_errors(
+    ctx: Context, param: Parameter | None = None
+) -> cabc.Iterator[None]:
+    """Context manager that attaches extra information to exceptions."""
+    try:
+        yield
+    except BadParameter as e:
+        if e.ctx is None:
+            e.ctx = ctx
+        if param is not None and e.param is None:
+            e.param = param
+        raise
+    except UsageError as e:
+        if e.ctx is None:
+            e.ctx = ctx
+        raise
+
+def iter_params_for_processing(
+    invocation_order: cabc.Sequence[Parameter],
+    declaration_order: cabc.Sequence[Parameter],
+) -> list[Parameter]:
+    """Returns all declared parameters in the order they should be processed.
+
+    The declared parameters are re-shuffled depending on the order in which
+    they were invoked, as well as the eagerness of each parameters.
+
+    The invocation order takes precedence over the declaration order. I.e. the
+    order in which the user provided them to the CLI is respected.
+
+    This behavior and its effect on callback evaluation is detailed at:
+    https://click.palletsprojects.com/en/stable/advanced/#callback-evaluation-order
+    """
+
+    def sort_key(item: Parameter) -> tuple[bool, float]:
+        try:
+            idx: float = invocation_order.index(item)
+        except ValueError:
+            idx = float("inf")
+
+        return not item.is_eager, idx
+
+    return sorted(declaration_order, key=sort_key)
+
+class ParameterSource(enum.Enum):
+    """This is an :class:`~enum.Enum` that indicates the source of a
+    parameter's value.
+
+    Use :meth:`click.Context.get_parameter_source` to get the
+    source for a parameter by name.
+
+    .. versionchanged:: 8.0
+        Use :class:`~enum.Enum` and drop the ``validate`` method.
+
+    .. versionchanged:: 8.0
+        Added the ``PROMPT`` value.
+    """
+
+    COMMANDLINE = enum.auto()
+    """The value was provided by the command line args."""
+
+// === Python - FastAPI ===
+// Source: github.com/tiangolo/fastapi
+
+class FastAPI(Starlette):
+    """
+    `FastAPI` app class, the main entrypoint to use FastAPI.
+
+    Read more in the
+    [FastAPI docs for First Steps](https://fastapi.tiangolo.com/tutorial/first-steps/).
+
+    ## Example
+
+    ```python
+    from fastapi import FastAPI
+
+    app = FastAPI()
+    ```
+    """
+
+    def __init__(
+        self: AppType,
+        *,
+        debug: Annotated[
+            bool,
+            Doc(
+                """
+                Boolean indicating if debug tracebacks should be returned on server
+                errors.
+
+                Read more in the
+                [Starlette docs for Applications](https://www.starlette.dev/applications/#instantiating-the-application).
+                """
+            ),
+        ] = False,
+        routes: Annotated[
+            list[BaseRoute] | None,
+            Doc(
+                """
+                **Note**: you probably shouldn't use this parameter, it is inherited
+                from Starlette and supported for compatibility.
+
+                ---
+
+                A list of routes to serve incoming HTTP and WebSocket requests.
+                """
+            ),
+            deprecated(
+                """
+                You normally wouldn't use this parameter with FastAPI, it is inherited
+                from Starlette and supported for compatibility.
+
+                In FastAPI, you normally would use the *path operation methods*,
+                like `app.get()`, `app.post()`, etc.
+                """
+            ),
+        ] = None,
+        title: Annotated[
+            str,
+            Doc(
+                """
+                The title of the API.
+
+                It will be added to the generated OpenAPI (e.g. visible at `/docs`).
+
+                Read more in the
+                [FastAPI docs for Metadata and Docs URLs](https://fastapi.tiangolo.com/tutorial/metadata/#metadata-for-api).
+
+                **Example**
+
+                ```python
+                from fastapi import FastAPI
+
+                app = FastAPI(title="ChimichangApp")
+                ```
+                """
+            ),
+        ] = "FastAPI",
+        summary: Annotated[
+            str | None,
+            Doc(
+                """
+                A short summary of the API.
+
+                It will be added to the generated OpenAPI (e.g. visible at `/docs`).
+
+                Read more in the
+                [FastAPI docs for Metadata and Docs URLs](https://fastapi.tiangolo.com/tutorial/metadata/#metadata-for-api).
+
+                **Example**
+
+                ```python
+                from fastapi import FastAPI
+
+                app = FastAPI(summary="Deadpond's favorite app. Nuff said.")
+                ```
+                """
+            ),
+        ] = None,
+        description: Annotated[
+            str,
+            Doc(
+                '''
+                A description of the API. Supports Markdown (using
+                [CommonMark syntax](https://commonmark.org/)).
+
+                It will be added to the generated OpenAPI (e.g. visible at `/docs`).
+
+                Read more in the
+                [FastAPI docs for Metadata and Docs URLs](https://fastapi.tiangolo.com/tutorial/metadata/#metadata-for-api).
+
+                **Example**
+
+                ```python
+                from fastapi import FastAPI
+
+                app = FastAPI(
+                    description="""
+                                ChimichangApp API helps you do awesome stuff. 🚀
+
+                                ## Items
+
+                                You can **read items**.
+
+                                ## Users
+
+                                You will be able to:
+
+                                * **Create users** (_not implemented_).
+                                * **Read users** (_not implemented_).
+
+                                """
+                )
+                ```
+                '''
+            ),
+        ] = "",
+        version: Annotated[
+            str,
+            Doc(
+                """
+                The version of the API.
+
+                **Note** This is the version of your application, not the version of
+
+-- SQL - Complex Analytics Query
+WITH monthly_stats AS (
+    SELECT 
+        DATE_TRUNC('month', created_at) AS month,
+        model_name,
+        COUNT(*) AS token_count,
+        AVG(frequency) AS avg_freq,
+        PERCENTILE_CONT(0.95) WITHIN GROUP (ORDER BY frequency) AS p95_freq
+    FROM token_frequencies
+    WHERE created_at >= '2024-01-01'
+    GROUP BY 1, 2
+),
+ranked AS (
+    SELECT *,
+        ROW_NUMBER() OVER (PARTITION BY month ORDER BY token_count DESC) AS rank,
+        LAG(token_count) OVER (PARTITION BY model_name ORDER BY month) AS prev_count
+    FROM monthly_stats
+)
+SELECT 
+    month,
+    model_name,
+    token_count,
+    avg_freq,
+    p95_freq,
+    CASE 
+        WHEN prev_count IS NULL THEN NULL
+        ELSE ROUND((token_count - prev_count)::numeric / prev_count * 100, 2)
+    END AS growth_pct
+FROM ranked
+WHERE rank <= 5
+ORDER BY month DESC, rank;
+
+CREATE INDEX CONCURRENTLY idx_token_freq_model 
+    ON token_frequencies (model_name, frequency DESC)
+    WHERE frequency > 0;
+
+-- SQL - Window Functions and CTEs
+WITH RECURSIVE category_tree AS (
+    SELECT id, name, parent_id, 1 AS depth, CAST(name AS VARCHAR(1000)) AS path
+    FROM categories WHERE parent_id IS NULL
+    UNION ALL
+    SELECT c.id, c.name, c.parent_id, ct.depth + 1, 
+           CAST(ct.path || ' > ' || c.name AS VARCHAR(1000))
+    FROM categories c JOIN category_tree ct ON c.parent_id = ct.id
+    WHERE ct.depth < 5
+)
+SELECT * FROM category_tree ORDER BY path;
+
+-- SQL - Pivot and Aggregation
+SELECT 
+    product_category,
+    SUM(CASE WHEN quarter = 'Q1' THEN revenue ELSE 0 END) AS q1_revenue,
+    SUM(CASE WHEN quarter = 'Q2' THEN revenue ELSE 0 END) AS q2_revenue,
+    SUM(CASE WHEN quarter = 'Q3' THEN revenue ELSE 0 END) AS q3_revenue,
+    SUM(CASE WHEN quarter = 'Q4' THEN revenue ELSE 0 END) AS q4_revenue,
+    SUM(revenue) AS total_revenue,
+    ROUND(SUM(revenue) / NULLIF(SUM(units_sold), 0), 2) AS avg_price_per_unit
+FROM quarterly_sales
+WHERE fiscal_year = 2024
+GROUP BY ROLLUP (product_category)
+HAVING SUM(revenue) > 10000
+ORDER BY total_revenue DESC;
+
+#!/bin/bash
+# === Shell - Automated Corpus Collection Pipeline ===
+set -euo pipefail
+IFS=$'\n\t'
+
+readonly CORPUS_DIR="${HOME}/project/corpus"
+readonly LOG_FILE="${CORPUS_DIR}/collection.log"
+readonly MAX_RETRIES=3
+readonly CHUNK_SIZE=400
+
+log() { echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*" | tee -a "$LOG_FILE"; }
+
+collect_wikipedia() {
+    local topic="$1"
+    local output="${CORPUS_DIR}/wiki_${topic}.txt"
+    
+    for ((i=1; i<=MAX_RETRIES; i++)); do
+        if curl -sfL "https://en.wikipedia.org/wiki/${topic}" \
+            -H "User-Agent: CorpusBuilder/1.0" \
+            -o "${output}.html" 2>/dev/null; then
+            
+            sed -e 's/<[^>]*>//g' -e '/^$/d' "${output}.html" > "$output"
+            local size=$(wc -c < "$output")
+            log "OK: ${topic} (${size} bytes)"
+            rm -f "${output}.html"
+            return 0
+        fi
+        log "RETRY ${i}/${MAX_RETRIES}: ${topic}"
+        sleep $((i * 2))
+    done
+    log "FAIL: ${topic}"
+    return 1
+}
+
+process_jsonl() {
+    local input="$1"
+    local output="$2"
+    
+    jq -r '.text' "$input" | while IFS= read -r line; do
+        echo "$line" | fold -s -w 80
+    done > "$output"
+    
+    local lines=$(wc -l < "$output")
+    local bytes=$(wc -c < "$output")
+    log "Processed: ${lines} lines, ${bytes} bytes"
+}
+
+main() {
+    mkdir -p "$CORPUS_DIR"
+    log "Starting corpus collection..."
+    
+    local topics=("Artificial_intelligence" "Machine_learning" "Natural_language_processing")
+    local success=0 fail=0
+    
+    for topic in "${topics[@]}"; do
+        if collect_wikipedia "$topic"; then
+            ((success++))
+        else
+            ((fail++))
+        fi
+        sleep 2
+    done
+    
+    cat "${CORPUS_DIR}"/wiki_*.txt > "${CORPUS_DIR}/raw_corpus.txt"
+    local total=$(wc -c < "${CORPUS_DIR}/raw_corpus.txt")
+    log "Done: ${success} succeeded, ${fail} failed, total ${total} bytes"
+}
+
+main "$@"
+
+# === Python - Data Science / Pandas ===
+import pandas as pd
+import numpy as np
+from scipy.stats import spearmanr
+from sklearn.metrics.pairwise import cosine_similarity
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+def analyze_tokenizer_similarity(hit_vectors_path: str, labels_path: str):
+    """Complete tokenizer similarity analysis pipeline."""
+    
+    df = pd.read_csv(hit_vectors_path)
+    labels = pd.read_csv(labels_path)
+    
+    model_names = df['model_name'].values
+    paths = df['path'].values
+    vectors = df.iloc[:, 2:].values.astype(np.float64)
+    
+    n_models = len(model_names)
+    
+    # 1. Jaccard Similarity
+    jaccard_sim = np.zeros((n_models, n_models))
+    for i in range(n_models):
+        for j in range(n_models):
+            intersection = np.sum(np.minimum(vectors[i], vectors[j]))
+            union = np.sum(np.maximum(vectors[i], vectors[j]))
+            jaccard_sim[i, j] = intersection / union if union > 0 else 0.0
+    
+    # 2. Cosine Similarity
+    cos_sim = cosine_similarity(vectors)
+    
+    # 3. Weighted Overlap
+    weighted_sim = np.zeros((n_models, n_models))
+    for i in range(n_models):
+        for j in range(n_models):
+            min_sum = np.sum(np.minimum(vectors[i], vectors[j]))
+            max_sum = np.sum(np.maximum(vectors[i], vectors[j]))
+            weighted_sim[i, j] = min_sum / max_sum if max_sum > 0 else 0.0
+    
+    # Visualization
+    fig, axes = plt.subplots(1, 3, figsize=(24, 7))
+    for ax, sim, title in zip(axes,
+                               [jaccard_sim, cos_sim, weighted_sim],
+                               ['Jaccard', 'Cosine', 'Weighted Overlap']):
+        sns.heatmap(sim, xticklabels=model_names, yticklabels=model_names,
+                    annot=True, fmt='.3f', cmap='YlOrRd', ax=ax,
+                    vmin=0, vmax=1, square=True)
+        ax.set_title(title, fontsize=14, fontweight='bold')
+        ax.tick_params(axis='x', rotation=45)
+    
+    plt.tight_layout()
+    plt.savefig('analysis/similarity_heatmap.png', dpi=150, bbox_inches='tight')
+    
+    rho, p_value = spearmanr(labels['tokenizer_family'].values, jaccard_sim.mean(axis=1))
+    
+    return {
+        'jaccard': jaccard_sim,
+        'cosine': cos_sim,
+        'weighted': weighted_sim,
+        'spearman_rho': rho,
+        'spearman_p': p_value
+    }
+
+# === Python - Async Web Scraper ===
+import asyncio
+import aiohttp
+from dataclasses import dataclass, field
+from typing import Optional
+from urllib.parse import urljoin, urlparse
+
+@dataclass
+class CrawlResult:
+    url: str
+    status: int
+    content_type: str
+    body: str = ""
+    error: Optional[str] = None
+    links: list[str] = field(default_factory=list)
+
+class AsyncCrawler:
+    def __init__(self, max_concurrent: int = 10, timeout: int = 30):
+        self.semaphore = asyncio.Semaphore(max_concurrent)
+        self.timeout = aiohttp.ClientTimeout(total=timeout)
+        self.visited: set[str] = set()
+        self.results: list[CrawlResult] = []
+    
+    async def fetch(self, session: aiohttp.ClientSession, url: str) -> CrawlResult:
+        async with self.semaphore:
+            try:
+                async with session.get(url, timeout=self.timeout) as response:
+                    body = await response.text()
+                    return CrawlResult(
+                        url=url,
+                        status=response.status,
+                        content_type=response.content_type or "",
+                        body=body[:10000],
+                    )
+            except Exception as e:
+                return CrawlResult(url=url, status=0, content_type="", error=str(e))
+    
+    async def crawl(self, urls: list[str]) -> list[CrawlResult]:
+        async with aiohttp.ClientSession() as session:
+            tasks = [self.fetch(session, url) for url in urls if url not in self.visited]
+            self.visited.update(urls)
+            results = await asyncio.gather(*tasks, return_exceptions=True)
+            for r in results:
+                if isinstance(r, CrawlResult):
+                    self.results.append(r)
+            return self.results
+
+# === JavaScript/TypeScript - Modern Patterns ===
+// Tokenizer comparison web interface
+import React, { useState, useEffect, useMemo, useCallback } from 'react';
+import { createContext, useContext, useReducer } from 'react';
+
+interface TokenizerModel {
+  name: string;
+  vocabSize: number;
+  family: string;
+  path: 'A' | 'B';
+  hitVector: number[];
+}
+
+interface ComparisonState {
+  models: TokenizerModel[];
+  selectedPair: [string, string] | null;
+  similarityMetric: 'jaccard' | 'cosine' | 'weighted';
+  loading: boolean;
+  error: string | null;
+}
+
+type Action =
+  | { type: 'SET_MODELS'; payload: TokenizerModel[] }
+  | { type: 'SELECT_PAIR'; payload: [string, string] }
+  | { type: 'SET_METRIC'; payload: ComparisonState['similarityMetric'] }
+  | { type: 'SET_LOADING'; payload: boolean }
+  | { type: 'SET_ERROR'; payload: string | null };
+
+function comparisonReducer(state: ComparisonState, action: Action): ComparisonState {
+  switch (action.type) {
+    case 'SET_MODELS':
+      return { ...state, models: action.payload, loading: false };
+    case 'SELECT_PAIR':
+      return { ...state, selectedPair: action.payload };
+    case 'SET_METRIC':
+      return { ...state, similarityMetric: action.payload };
+    case 'SET_LOADING':
+      return { ...state, loading: action.payload };
+    case 'SET_ERROR':
+      return { ...state, error: action.payload, loading: false };
+    default:
+      return state;
+  }
+}
+
+const useTokenizerComparison = () => {
+  const [state, dispatch] = useReducer(comparisonReducer, {
+    models: [],
+    selectedPair: null,
+    similarityMetric: 'jaccard',
+    loading: true,
+    error: null,
+  });
+
+  const similarity = useMemo(() => {
+    if (!state.selectedPair) return null;
+    const [a, b] = state.selectedPair;
+    const modelA = state.models.find(m => m.name === a);
+    const modelB = state.models.find(m => m.name === b);
+    if (!modelA || !modelB) return null;
+
+    const vecA = modelA.hitVector;
+    const vecB = modelB.hitVector;
+
+    switch (state.similarityMetric) {
+      case 'jaccard': {
+        const intersection = vecA.reduce((sum, v, i) => sum + Math.min(v, vecB[i]), 0);
+        const union = vecA.reduce((sum, v, i) => sum + Math.max(v, vecB[i]), 0);
+        return union > 0 ? intersection / union : 0;
+      }
+      case 'cosine': {
+        const dot = vecA.reduce((sum, v, i) => sum + v * vecB[i], 0);
+        const magA = Math.sqrt(vecA.reduce((sum, v) => sum + v * v, 0));
+        const magB = Math.sqrt(vecB.reduce((sum, v) => sum + v * v, 0));
+        return magA * magB > 0 ? dot / (magA * magB) : 0;
+      }
+      default:
+        return null;
+    }
+  }, [state.selectedPair, state.similarityMetric, state.models]);
+
+  return { state, dispatch, similarity };
+};
+
+// === C++ - Template Metaprogramming ===
+#include <iostream>
+#include <vector>
+#include <string>
+#include <unordered_map>
+#include <algorithm>
+#include <memory>
+#include <functional>
+#include <stdexcept>
+#include <cassert>
+
+namespace tokenizer {
+
+template <typename CharT = char>
+class BPETokenizer {
+public:
+    using StringT = std::basic_string<CharT>;
+    using VocabMap = std::unordered_map<StringT, int>;
+    using MergeRule = std::pair<StringT, StringT>;
+    
+    explicit BPETokenizer(const std::string& vocab_path) {
+        load_vocab(vocab_path);
+    }
+    
+    std::vector<StringT> tokenize(const StringT& text) const {
+        std::vector<StringT> tokens;
+        auto words = pre_tokenize(text);
+        
+        for (const auto& word : words) {
+            auto subtokens = apply_bpe(word);
+            tokens.insert(tokens.end(), subtokens.begin(), subtokens.end());
+        }
+        return tokens;
+    }
+    
+    size_t vocab_size() const noexcept { return vocab_.size(); }
+    
+    bool contains(const StringT& token) const {
+        return vocab_.find(token) != vocab_.end();
+    }
+
+private:
+    VocabMap vocab_;
+    std::vector<MergeRule> merges_;
+    
+    void load_vocab(const std::string& path) {
+        // Load vocabulary from file
+    }
+    
+    std::vector<StringT> pre_tokenize(const StringT& text) const {
+        std::vector<StringT> words;
+        StringT current;
+        for (const auto& ch : text) {
+            if (std::isspace(ch)) {
+                if (!current.empty()) {
+                    words.push_back(std::move(current));
+                    current.clear();
+                }
+                current += ch;
+            } else {
+                current += ch;
+            }
+        }
+        if (!current.empty()) words.push_back(current);
+        return words;
+    }
+    
+    std::vector<StringT> apply_bpe(const StringT& word) const {
+        std::vector<StringT> result = {word};
+        for (const auto& [left, right] : merges_) {
+            // Merge adjacent pairs matching the rule
+        }
+        return result;
+    }
+};
+
+}  // namespace tokenizer
+
+int main() {
+    try {
+        tokenizer::BPETokenizer<> tok("vocab.json");
+        auto tokens = tok.tokenize("Hello, world! This is a test.");
+        
+        std::cout << "Vocab size: " << tok.vocab_size() << std::endl;
+        std::cout << "Tokens: [";
+        for (size_t i = 0; i < tokens.size(); ++i) {
+            std::cout << "\"" << tokens[i] << "\"";
+            if (i + 1 < tokens.size()) std::cout << ", ";
+        }
+        std::cout << "]" << std::endl;
+        
+    } catch (const std::exception& e) {
+        std::cerr << "Error: " << e.what() << std::endl;
+        return 1;
+    }
+    return 0;
+}
+
+# === Rust - Async and Error Handling ===
+use std::collections::HashMap;
+use std::path::Path;
+use tokio::fs;
+use serde::{Deserialize, Serialize};
+use anyhow::{Context, Result};
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+struct TokenEntry {
+    text: String,
+    frequency: u64,
+    model_count: usize,
+}
+
+#[derive(Debug, Serialize, Deserialize)]
+struct VocabFingerprint {
+    model_name: String,
+    path_type: char,
+    hit_vector: Vec<u8>,
+}
+
+async fn load_core_vocab(path: &Path) -> Result<Vec<String>> {
+    let content = fs::read_to_string(path)
+        .await
+        .with_context(|| format!("Failed to read vocab file: {}", path.display()))?;
+    
+    let tokens: Vec<String> = serde_json::from_str(&content)
+        .context("Failed to parse vocab JSON")?;
+    
+    assert!(tokens.len() == 1000, "Expected 1000 core tokens, got {}", tokens.len());
+    Ok(tokens)
+}

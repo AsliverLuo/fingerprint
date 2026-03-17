@@ -1,0 +1,125 @@
+[中英混杂 - Code Switching]
+今天的meeting讨论了LLM的tokenization问题，主要focus在BPE和SentencePiece的区别
+这个model的performance真的很不错，accuracy达到了SOTA水平，比baseline高了3个点
+我们team用了3个A100 GPU training了大概48个hours，loss收敛得很快
+下周的deadline是submit paper到ACL 2025，还需要finalize一下experiment section
+请帮我review一下这个PR，主要是refactor了tokenizer module的代码结构
+刚onboard的新同事很nice，他之前在Google做过similar的project
+老板说这个feature要ASAP上线，但是QA那边还没sign off
+今天的standup提到了一个critical bug，影响了production环境的inference latency
+这个API的rate limit太低了，需要implement一个retry mechanism with exponential backoff
+我们的CI/CD pipeline又挂了，看起来是docker image的dependency问题
+这个issue我已经assign给你了，priority是P0，请尽快fix
+Sync一下进度：frontend那边的UI redesign已经merge了，backend的API还在code review
+我觉得这个approach不太scalable，可能需要重新design一下architecture
+昨天的tech talk讲的是RAG system的optimization，很有insight
+快来看这个demo，我用Claude API做了一个自动summarize的tool，效果很amazing
+
+[Emoji Comprehensive Test]
+Basic faces: 😀 😃 😄 😁 😆 😅 🤣 😂 🙂 🙃 😉 😊 😇 🥰 😍 🤩 😘 😗
+Thinking: 🤔 🤨 😐 😑 😶 🫥 😏 😒 🙄 😬 🤥 😌 😔 🤤 😴
+Gestures: 👋 🤚 🖐️ ✋ 🖖 👌 🤌 🤏 ✌️ 🤞 🤟 🤘 🤙 👈 👉 👆 🖕 👇 ☝️ 👍 👎 ✊ 👊 🤛 🤜 👏 🙌 🫶 👐 🤲 🤝 🙏
+ZWJ Sequences: 👨‍💻 👩‍🔬 👨‍🎨 👩‍⚕️ 👨‍🍳 👩‍🎓 👨‍✈️ 👩‍🚀 🧑‍💼 👨‍👩‍👧‍👦 👩‍❤️‍👨 🏳️‍🌈
+Skin tones: 👋🏻 👋🏼 👋🏽 👋🏾 👋🏿 👍🏻 👍🏼 👍🏽 👍🏾 👍🏿
+Flags: 🇨🇳 🇺🇸 🇬🇧 🇯🇵 🇰🇷 🇩🇪 🇫🇷 🇮🇳 🇧🇷 🇷🇺 🇦🇺 🇨🇦 🇸🇬 🇮🇱 🇺🇦
+Flag sequences: 🏳️ 🏴 🏁 🏳️‍🌈 🏳️‍⚧️ 🏴‍☠️
+Objects: 💻 📱 ⌨️ 🖥️ 🖨️ 💾 💿 📀 🔬 🔭 📡 🛰️ 🚀 ✈️ 🏠 🏢
+Animals: 🐕 🐈 🐁 🐘 🦁 🐯 🐻 🐼 🦊 🐰 🐷 🐔 🦅 🐍 🐢 🐠 🦋 🐝
+
+[Unicode Special Characters]
+Em dash: — En dash: – Ellipsis: … Smart quotes: "hello" 'world' «guillemets» ‹single›
+Fractions: ½ ¼ ¾ ⅓ ⅔ ⅕ ⅖ ⅗ ⅘ ⅙ ⅚ ⅛ ⅜ ⅝ ⅞
+Superscripts: ⁰ ¹ ² ³ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ ⁿ ⁱ ⁺ ⁻ ⁼ ⁽ ⁾
+Subscripts: ₀ ₁ ₂ ₃ ₄ ₅ ₆ ₇ ₈ ₉ ₊ ₋ ₌ ₍ ₎
+Symbols: © ® ™ § ¶ † ‡ • ‣ ◦ ° ± × ÷ ≈ ≠ ≤ ≥ ∞ √ ∑ ∏ ∫ ∂ ∆ ∇ ∈ ∉ ∋ ⊂ ⊃ ⊆ ⊇ ∪ ∩
+Currency: $ € £ ¥ ₹ ₿ ₩ ₽ ₫ ₺ ₴ ₸ ₦ ₡ ₲ 元 ¢
+Arrows: → ← ↑ ↓ ↔ ↕ ⇒ ⇐ ⇑ ⇓ ⇔ ⇕ ↗ ↘ ↙ ↖ ↩ ↪ ⤴ ⤵ ➡ ⬅ ⬆ ⬇
+Box drawing: ┌─┬─┐ │ │ │ ├─┼─┤ │ │ │ └─┴─┘ ╔═╦═╗ ║ ║ ║ ╠═╬═╣ ║ ║ ║ ╚═╩═╝
+Greek: α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ σ τ υ φ χ ψ ω Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω
+Cyrillic: А Б В Г Д Е Ж З И К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я
+Mathematical: ℕ ℤ ℚ ℝ ℂ ℵ ℶ ∀ ∃ ∄ ∅ ∇ ∂ ∆ ∏ ∑ ∫ ∬ ∭ ≡ ≢ ≪ ≫ ⊕ ⊗ ⊖
+
+[Accented and Non-ASCII Latin]
+Cafe naive resume uber facade pinata jalapeno senor manana
+Angstrom naivete protege vis-a-vis tete-a-tete
+Sao Paulo, Zurich, Munchen, Malmo, Lodz, Krakow, Gdansk, Goteborg
+Dvorak, Bronsted, Orsted, Godel, Mobius, Muller, Bohm, Schrodinger
+Creme brulee, entree, fiancee, soiree, piece de resistance
+With proper diacritics: Café naïve résumé über façade piñata jalapeño señor mañana
+Ångström naïveté protégé vis-à-vis tête-à-tête
+São Paulo, Zürich, München, Malmö, Łódź, Kraków, Gdańsk, Göteborg
+Dvořák, Brønsted, Ørsted, Gödel, Möbius, Müller, Böhm, Schrödinger
+Crème brûlée, entrée, fiancée, soirée, pièce de résistance
+
+[Multilingual Greetings]
+English: Hello, how are you today? Nice to meet you!
+French: Bonjour, comment allez-vous aujourd'hui? Enchanté!
+Spanish: ¡Hola! ¿Cómo estás hoy? ¡Mucho gusto!
+German: Hallo, wie geht es Ihnen heute? Freut mich!
+Italian: Ciao, come stai oggi? Piacere di conoscerti!
+Portuguese: Olá, como você está hoje? Prazer em conhecê-lo!
+Japanese: こんにちは、今日はお元気ですか？はじめまして！
+Korean: 안녕하세요, 오늘 기분이 어떠세요? 만나서 반갑습니다!
+Russian: Привет, как у вас дела сегодня? Приятно познакомиться!
+Arabic: مرحبا، كيف حالك اليوم؟ تشرفت بمعرفتك!
+Hindi: नमस्ते, आज आप कैसे हैं? आपसे मिलकर खुशी हुई!
+Thai: สวัสดีครับ วันนี้เป็นอย่างไรบ้าง? ยินดีที่ได้รู้จัก!
+Vietnamese: Xin chào, hôm nay bạn có khỏe không? Rất vui được gặp bạn!
+Turkish: Merhaba, bugün nasılsınız? Tanıştığımıza memnun oldum!
+Hebrew: !שלום, מה שלומך היום? נעים להכיר
+Greek: Γεια σας, πώς είστε σήμερα; Χαίρω πολύ!
+Polish: Cześć, jak się masz? Miło cię poznać!
+Czech: Ahoj, jak se máte? Těší mě!
+Hungarian: Szia, hogy vagy ma? Örülök, hogy megismerhetem!
+Finnish: Hei, miten voit tänään? Hauska tavata!
+Swedish: Hej, hur mår du idag? Trevligt att träffas!
+
+[Repetition and Pattern Tests]
+Single char: aaaaaaaaaa bbbbbbbbbb cccccccccc dddddddddd
+Pairs: ababababab cdcdcdcdcd efefefef ghghghgh
+Triples: abcabcabcabc xyzxyzxyzxyz 123123123123
+Words: hello hello hello hello world world world world
+Increasing: a aa aaa aaaa aaaaa aaaaaa aaaaaaa aaaaaaaa
+Decreasing: zzzzzzz zzzzzz zzzzz zzzz zzz zz z
+Alternating case: aAbBcCdD AaBbCcDd hElLo WoRlD
+Punctuation runs: ....... !!!!!!!! ???????? ~~~~~~~~ ------
+Mixed runs: a1b2c3d4e5 1a2b3c4d5e z9y8x7w6v5
+Palindromes: racecar, madam, level, noon, kayak, civic, rotor
+Near-duplicates: the the thr thee thhe thee the
+
+[Complex Mixed Content]
+The server at 192.168.1.100:8080 handled 1,234,567 requests in 3.5 hours, achieving 99.97% uptime with a p99 latency of 23ms. Total data transferred: 1.2TB across 45,678 unique sessions from IPs including 10.0.0.0/8 and 172.16.0.0/12 subnets. Error rate dropped from 0.03% to 0.001% after the v2.1.3-beta.4 hotfix deployed at 2024-03-15T14:30:00Z.
+
+训练配置: model=DeepSeek-V3, batch_size=32, lr=2e-5, warmup_steps=1000, total_steps=100000, fp16=True, gradient_accumulation_steps=8, max_grad_norm=1.0, weight_decay=0.01, seed=42, dataloader_num_workers=4
+
+Changelog v3.2.1 (2024-12-15):
+- Fixed: tokenizer.encode() crashes on text with null bytes (#1234)
+- Added: Support for GLM-4-Plus SentencePiece tokenizer (PR #1256)
+- Changed: Default chunk_size from 256 to 400 characters
+- Deprecated: Python 3.8 support will be removed in v4.0
+- Security: Updated dependency requests>=2.31.0 (CVE-2024-XXXXX)
+
+[Edge case: very long compound words]
+Supercalifragilisticexpialidocious
+Pneumonoultramicroscopicsilicovolcanoconiosis
+Donaudampfschifffahrtsgesellschaftskapitaen
+Rechtsschutzversicherungsgesellschaften
+Incomprehensibilities
+Antidisestablishmentarianism
+Honorificabilitudinitatibus
+Floccinaucinihilipilification
+Electroencephalographically
+Psychoneuroendocrinological
+
+电气化铁道牵引变电所变压器油中溶解气体分析
+中华人民共和国国家发展和改革委员会
+中国人民政治协商会议全国委员会常务委员会
+国家市场监督管理总局食品安全抽检监测信息系统
+
+[Whitespace edge cases]
+Tab-separated:	col1	col2	col3	col4
+Multiple spaces:  two   three    four     five
+Mixed whitespace: 	 	  	   
+Zero-width: word​word‌word‍word﻿word
+Non-breaking space: 100 km/h, Dr. Smith
+Ideographic space: 　全角空格

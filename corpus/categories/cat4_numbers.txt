@@ -1,0 +1,240 @@
+[Integers of various sizes]
+Small: 0, 1, 2, 3, 5, 7, 10, 13, 42, 64, 99, 100, 128, 255, 256, 512, 999
+Medium: 1000, 1024, 2048, 4096, 8192, 10000, 32768, 65535, 65536, 99999
+Large: 100000, 131072, 1000000, 1048576, 10000000, 100000000, 999999999
+Very large: 1000000000, 2147483647, 4294967295, 9999999999, 1000000000000
+Negative: -1, -7, -42, -100, -255, -1000, -999999, -2147483648
+Hex: 0x0, 0xFF, 0x1A3F, 0xDEADBEEF, 0xCAFEBABE, 0x7FFFFFFF
+Octal: 0o7, 0o77, 0o777, 0o1234, 0o177777
+Binary: 0b0, 0b1, 0b1010, 0b11111111, 0b1000000000000000
+
+Powers of two: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536, 131072, 262144, 524288, 1048576, 2097152, 4194304, 8388608, 16777216, 33554432, 67108864, 134217728, 268435456, 536870912, 1073741824, 2147483648, 4294967296
+
+Fibonacci sequence: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465
+
+Prime numbers up to 500: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 157, 163, 167, 173, 179, 181, 191, 193, 197, 199, 211, 223, 227, 229, 233, 239, 241, 251, 257, 263, 269, 271, 277, 281, 283, 293, 307, 311, 313, 317, 331, 337, 347, 349, 353, 359, 367, 373, 379, 383, 389, 397, 401, 409, 419, 421, 431, 433, 439, 443, 449, 457, 461, 463, 467, 479, 487, 491, 499
+
+[Floating point numbers]
+Simple: 0.0, 0.1, 0.5, 1.0, 3.14, 2.72, 1.41, 1.73, 0.001, 0.0001
+High precision: 3.14159265358979323846, 2.71828182845904523536, 1.41421356237309504880
+More precision: 1.73205080756887729353, 2.23606797749978969641, 1.61803398874989484820
+Scientific: 1e0, 1e3, 1e6, 1e9, 1e-3, 1e-6, 1e-9, 1e12, 1e15, 1e-12, 1e-15
+Standard form: 2.998e8, 6.022e23, 1.602e-19, 6.626e-34, 1.381e-23, 9.109e-31
+Negative: -3.14, -0.001, -2.998e8, -273.15, -459.67
+Special: Infinity, -Infinity, NaN, 0.0, -0.0
+Repeating decimals: 0.333333333, 0.666666667, 0.142857142857, 0.090909090909
+Irrational approximations: sqrt(2)=1.414213562, sqrt(3)=1.732050808, sqrt(5)=2.236067977, sqrt(7)=2.645751311
+
+Physical constants:
+  Speed of light: 299792458 m/s = 2.998e8 m/s
+  Planck constant: 6.62607015e-34 J·s
+  Reduced Planck: 1.054571817e-34 J·s
+  Boltzmann constant: 1.380649e-23 J/K
+  Avogadro number: 6.02214076e23 mol^-1
+  Electron mass: 9.1093837015e-31 kg
+  Proton mass: 1.67262192369e-27 kg
+  Neutron mass: 1.67492749804e-27 kg
+  Elementary charge: 1.602176634e-19 C
+  Gravitational constant: 6.67430e-11 m^3 kg^-1 s^-2
+  Vacuum permittivity: 8.8541878128e-12 F/m
+  Vacuum permeability: 1.25663706212e-6 N/A^2
+  Fine structure constant: 7.2973525693e-3
+  Rydberg constant: 10973731.568160 m^-1
+  Stefan-Boltzmann: 5.670374419e-8 W m^-2 K^-4
+  Gas constant: 8.314462618 J/(mol·K)
+  Atomic mass unit: 1.66053906660e-27 kg
+
+[Date and time formats]
+ISO 8601: 2024-01-15, 2024-06-30, 2024-12-31, 2025-03-10, 2023-07-04, 2022-11-28
+US format: 01/15/2024, 06/30/2024, 12/31/2024, 03/10/2025, 07/04/2023, 11/28/2022
+EU format: 15/01/2024, 30/06/2024, 31/12/2024, 10/03/2025, 04/07/2023, 28/11/2022
+Compact: 20240115, 20240630, 20241231, 20250310, 20230704, 20221128
+Long form: January 15, 2024; June 30th, 2024; December 31st, 2024; March 10, 2025
+Chinese: 2024年1月15日, 2024年6月30日, 2025年3月10日, 2023年7月4日
+Japanese: 2024年1月15日 (月), 2024年6月30日 (日), 令和6年1月15日
+Korean: 2024년 1월 15일, 2024년 6월 30일
+
+24-hour time: 00:00:00, 06:30:15, 09:15:30, 12:00:00, 14:30:00, 18:45:22, 23:59:59
+12-hour time: 12:00 AM, 6:30 AM, 9:15 AM, 12:00 PM, 2:30 PM, 6:45 PM, 11:59 PM
+ISO 8601 datetime: 2024-01-15T09:30:00Z, 2024-06-30T14:30:00+08:00, 2024-12-31T23:59:59-05:00
+Unix timestamps: 1704067200, 1719705600, 1735689600, 0, 2147483647, 1000000000
+Duration: 2h 30m 15s, PT2H30M15S, 90 minutes, 1.5 hours, 3600 seconds
+Relative: 3 days ago, 2 weeks from now, last Monday, next Friday, yesterday, tomorrow
+Cron: 0 9 * * 1-5, */15 * * * *, 0 0 1 * *, 30 14 * * 0
+
+[Currency and financial data]
+USD: $0.01, $0.99, $1.00, $9.99, $42.50, $100.00, $999.99, $1,234.56
+USD large: $10,000.00, $100,000.00, $1,000,000.00, $1,234,567,890.12, $999,999,999.99
+EUR: €0.99, €45.00, €1,234.56, €999,999.99, €12,345,678.90
+GBP: £9.99, £45.50, £999.99, £1,234,567.89, £10,000,000.00
+JPY: ¥100, ¥1,980, ¥12,800, ¥999,999, ¥1,234,567, ¥123,456,789
+CNY: ¥2,580, ¥12,800, ¥99,999, ¥1,234,567.89, 人民币 12,345.67 元, 人民币 1,000,000.00 元
+Other: ₹999, ₹12,345, ₩15,000, ₩1,234,567, ₿0.00234, ₿1.23456789, CHF 1,234.56, CAD $99.99, AUD $150.00, SGD $2,345.67, HKD $7,800.00, TWD $30,000
+
+Financial metrics - Company A:
+Revenue: $4,567,890.12 | Growth: +23.4% YoY | Margin: 18.7%
+Market cap: $2.87T | P/E ratio: 28.3x | EPS: $6.73
+Dividend yield: 1.52% | Beta: 0.93 | 52-week range: $124.17 - $199.62
+EBITDA: $890M | Debt/Equity: 0.45 | ROE: 156.7%
+Quarterly revenue: Q1 $12.3B, Q2 $13.5B, Q3 $14.2B, Q4 $15.1B
+Free cash flow: $3.2B | Operating income: $5.6B | Net income: $4.1B
+Total assets: $365.7B | Total liabilities: $287.9B | Shareholders' equity: $77.8B
+
+Financial metrics - Company B:
+Revenue: ¥298,765,432,100 | Growth: +15.2% YoY | Margin: 22.3%
+Market cap: ¥4.5T | P/E ratio: 35.7x | EPS: ¥234.56
+ROA: 8.9% | Current ratio: 2.1 | Quick ratio: 1.8
+Revenue breakdown: 国内 65%, 海外 35%
+
+Stock prices: AAPL $187.32 (+1.24%), GOOGL $141.80 (-0.53%), MSFT $404.72 (+0.89%), AMZN $178.25 (+2.15%), NVDA $721.33 (+3.67%), TSLA $175.10 (-1.92%), META $474.99 (+0.31%)
+
+Exchange rates (2024-03-10):
+USD/EUR: 0.9178 | USD/GBP: 0.7856 | USD/JPY: 147.23 | USD/CNY: 7.1892
+EUR/GBP: 0.8560 | GBP/JPY: 187.40 | AUD/USD: 0.6589 | USD/CHF: 0.8789
+USD/CAD: 1.3478 | USD/INR: 82.87 | USD/KRW: 1326.50 | BTC/USD: 68,432.50
+
+[Mathematical expressions and formulas]
+Algebra:
+f(x) = 3x^2 + 2x - 7
+g(x, y) = x^2*y - x*y^2 + 2xy
+h(t) = e^(-t/tau) * sin(2*pi*f*t + phi)
+Quadratic formula: x = (-b +/- sqrt(b^2 - 4ac)) / 2a
+Cubic: ax^3 + bx^2 + cx + d = 0
+Polynomial: P(x) = a_n*x^n + a_(n-1)*x^(n-1) + ... + a_1*x + a_0
+
+Calculus:
+integral from 0 to infinity of e^(-x^2) dx = sqrt(pi)/2
+d/dx [sin(x)] = cos(x)
+d/dx [e^x] = e^x
+d/dx [ln(x)] = 1/x
+d/dx [x^n] = n*x^(n-1)
+partial f / partial x = 2xy + y^2
+nabla^2 phi = partial^2 phi/partial x^2 + partial^2 phi/partial y^2 + partial^2 phi/partial z^2
+lim(n->infinity) (1 + 1/n)^n = e
+integral of x^n dx = x^(n+1)/(n+1) + C for n != -1
+Taylor series: e^x = sum(n=0 to inf) x^n / n! = 1 + x + x^2/2! + x^3/3! + ...
+Fourier transform: F(omega) = integral from -inf to inf of f(t)*e^(-i*omega*t) dt
+Laplace transform: L{f(t)} = integral from 0 to inf of f(t)*e^(-st) dt
+
+Linear Algebra:
+Matrix A = [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+Matrix B = [[a, b], [c, d]], det(B) = ad - bc
+Eigenvalue equation: Av = lambda*v
+||v|| = sqrt(v_1^2 + v_2^2 + ... + v_n^2)
+A^(-1)*A = A*A^(-1) = I
+Trace: tr(A) = sum of diagonal elements
+Matrix multiplication: (AB)_ij = sum_k A_ik * B_kj
+Singular value decomposition: A = U * Sigma * V^T
+Rank: rank(A) = dim(col(A)) = dim(row(A))
+
+Statistics:
+Mean: mu = sum(i=1 to n) x_i / n
+Variance: sigma^2 = sum(i=1 to n) (x_i - mu)^2 / (n-1)
+Standard deviation: sigma = sqrt(variance)
+Bayes' theorem: P(A|B) = P(B|A) * P(A) / P(B)
+z-score: z = (x - mu) / sigma
+R^2 = 1 - SS_res / SS_tot
+Correlation: r = cov(X,Y) / (sigma_X * sigma_Y)
+Chi-squared: chi^2 = sum (O_i - E_i)^2 / E_i
+t-statistic: t = (x_bar - mu_0) / (s / sqrt(n))
+F-statistic: F = MSB / MSW
+Normal distribution: f(x) = (1/(sigma*sqrt(2*pi))) * e^(-(x-mu)^2 / (2*sigma^2))
+Binomial: P(X=k) = C(n,k) * p^k * (1-p)^(n-k)
+Poisson: P(X=k) = (lambda^k * e^(-lambda)) / k!
+Entropy: H(X) = -sum P(x) * log2(P(x))
+KL divergence: D_KL(P||Q) = sum P(x) * log(P(x)/Q(x))
+
+Complexity:
+O(1), O(log n), O(sqrt(n)), O(n), O(n log n), O(n^2), O(n^3), O(2^n), O(n!)
+Theta(n log n), Omega(n), o(n^2)
+Master theorem: T(n) = aT(n/b) + f(n)
+Amortized: O(1) for dynamic array append
+Space complexity: O(n) for merge sort, O(log n) for quicksort (average), O(1) for heapsort
+
+[Set theory and logic]
+For all x in R: x^2 >= 0
+There exists n in N: n > 10^9
+A union B, A intersect B, A \ B, A subset B, A subseteq B
+De Morgan: not(A and B) iff (not A or not B)
+not(A or B) iff (not A and not B)
+Distributive: A and (B or C) iff (A and B) or (A and C)
+Modus ponens: if (P -> Q) and P, then Q
+Modus tollens: if (P -> Q) and not Q, then not P
+Contrapositive: (P -> Q) iff (not Q -> not P)
+Power set: |P(S)| = 2^|S|
+Cardinality: |N| = |Z| = |Q| = aleph_0, |R| = 2^aleph_0 = c
+
+Famous identities:
+Euler: e^(i*pi) + 1 = 0
+Pythagorean: a^2 + b^2 = c^2
+Fibonacci: F(n) = F(n-1) + F(n-2), F(0)=0, F(1)=1
+Golden ratio: phi = (1 + sqrt(5)) / 2 = 1.6180339887...
+e = lim(n->inf) (1 + 1/n)^n = 2.7182818284...
+Catalan number: C_n = (2n)! / ((n+1)! * n!)
+Stirling's approximation: n! ~ sqrt(2*pi*n) * (n/e)^n
+Basel problem: sum(n=1 to inf) 1/n^2 = pi^2/6
+
+[Network addresses and identifiers]
+IPv4: 0.0.0.0, 127.0.0.1, 192.168.1.1, 10.0.0.1, 172.16.0.1, 255.255.255.0, 255.255.255.255
+IPv4 private: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16
+IPv4 special: 169.254.0.0/16 (link-local), 224.0.0.0/4 (multicast)
+IPv4 CIDR: 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 0.0.0.0/0
+IPv6: ::1, ::, fe80::1, 2001:0db8:85a3:0000:0000:8a2e:0370:7334
+IPv6 short: 2001:db8::1, fe80::1ff:fe23:4567:890a, ::ffff:192.0.2.1
+Port numbers: :22 (SSH), :80 (HTTP), :443 (HTTPS), :3000, :3306 (MySQL), :5432 (PostgreSQL), :6379 (Redis), :8080, :8443, :27017 (MongoDB), :9200 (Elasticsearch)
+MAC address: 00:1A:2B:3C:4D:5E, FF:FF:FF:FF:FF:FF, AA:BB:CC:DD:EE:FF
+
+UUIDs: 550e8400-e29b-41d4-a716-446655440000, 6ba7b810-9dad-11d1-80b4-00c04fd430c8
+SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+MD5: d41d8cd98f00b204e9800998ecf8427e
+Base64: SGVsbG8gV29ybGQh, dG9rZW5pemVy, YXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2U=
+
+Coordinates:
+37.7749 N, 122.4194 W  (San Francisco)
+31.2304 N, 121.4737 E  (Shanghai)
+35.6762 N, 139.6503 E  (Tokyo)
+51.5074 N, 0.1278 W   (London)
+48.8566 N, 2.3522 E   (Paris)
+40.7128 N, 74.0060 W  (New York)
+-33.8688 S, 151.2093 E (Sydney)
+55.7558 N, 37.6173 E  (Moscow)
+GPS decimal: 37.422160, -122.084270  (Googleplex)
+GPS DMS: 37d25'19.8"N 122d5'3.4"W
+
+[Measurement units and conversions]
+Length: 1 inch = 2.54 cm, 1 foot = 30.48 cm, 1 mile = 1.609 km, 1 meter = 3.281 feet
+Mass: 1 pound = 453.592 g, 1 kg = 2.205 lbs, 1 ounce = 28.3495 g, 1 ton = 907.185 kg
+Volume: 1 gallon = 3.785 L, 1 liter = 0.264 gallons, 1 cup = 236.588 mL, 1 fl oz = 29.574 mL
+Temperature: F = C * 9/5 + 32, C = (F - 32) * 5/9, K = C + 273.15
+  Water boils: 100 C = 212 F = 373.15 K
+  Water freezes: 0 C = 32 F = 273.15 K
+  Absolute zero: -273.15 C = -459.67 F = 0 K
+  Room temperature: 20 C = 68 F = 293.15 K
+  Body temperature: 37 C = 98.6 F = 310.15 K
+Data: 1 KB = 1024 bytes, 1 MB = 1048576 bytes, 1 GB = 1073741824 bytes, 1 TB = 1099511627776 bytes
+Speed: 1 m/s = 3.6 km/h = 2.237 mph, Mach 1 = 343 m/s = 1235 km/h
+Pressure: 1 atm = 101325 Pa = 760 mmHg = 14.696 psi
+Energy: 1 eV = 1.602e-19 J, 1 calorie = 4.184 J, 1 kWh = 3.6e6 J
+Power: 1 horsepower = 745.7 W, 1 BTU/h = 0.293 W
+
+[Data sizes in context]
+Model parameters: GPT-4 ~1.8T params, DeepSeek-V3 671B params, LLaMA-3 70B params
+Training tokens: GPT-4 ~13T tokens, DeepSeek-V3 14.8T tokens, LLaMA-3 15T tokens
+Vocabulary sizes: GPT-4 100000, DeepSeek-V3 128000, LLaMA-3 128256, Qwen3 150000+
+Model sizes (FP16): 70B = ~140 GB, 8B = ~16 GB, 671B MoE = ~1.3 TB
+Context lengths: 4096, 8192, 16384, 32768, 65536, 131072, 1048576 tokens
+Batch sizes: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096
+Learning rates: 1e-3, 3e-4, 1e-4, 5e-5, 2e-5, 1e-5, 5e-6
+
+[Numbers in natural language context]
+The population of Tokyo is approximately 13,960,000 as of 2023, making it the world's largest metropolitan area with over 37 million people in the greater region. The city covers an area of 2,194 square kilometers.
+
+The speed of light is exactly 299,792,458 meters per second, or roughly 3.0e8 m/s. In a vacuum, light travels approximately 9.461 trillion kilometers in one year, a distance known as a light-year. The nearest star to Earth, Proxima Centauri, is about 4.24 light-years away.
+
+The human body contains approximately 37.2 trillion cells. The brain alone has roughly 86 billion neurons, each forming an average of 7,000 synaptic connections. The total length of blood vessels in the human body is estimated at 100,000 kilometers.
+
+Global GDP in 2023 was approximately $105.57 trillion, with the United States contributing about $25.46 trillion (24.1%), China about $17.96 trillion (17.0%), and Japan about $4.23 trillion (4.0%). Per capita GDP varies from over $100,000 in Luxembourg to under $300 in Burundi.
+
+The Earth is approximately 4.543 billion years old. The universe is estimated to be 13.787 billion years old. The observable universe has a diameter of about 93 billion light-years and contains approximately 2 trillion galaxies. Our Milky Way galaxy alone contains between 100 and 400 billion stars.
+
+In computing, a 64-bit integer can represent values from -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807. A 32-bit float has about 7 decimal digits of precision, while a 64-bit double has about 15-17 decimal digits. The largest representable double is approximately 1.7976931348623157e+308.

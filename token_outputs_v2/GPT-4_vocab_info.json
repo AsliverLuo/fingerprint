@@ -1,0 +1,11 @@
+{
+  "model_name": "GPT-4",
+  "encoding": "cl100k_base",
+  "vocab_size": 100277,
+  "tokenizer_type": "BPE (tiktoken)",
+  "path": "B",
+  "method": "tiktoken offline",
+  "total_tokens": 58010,
+  "unique_tokens": 10384,
+  "full_vocab_extracted": 100261
+}

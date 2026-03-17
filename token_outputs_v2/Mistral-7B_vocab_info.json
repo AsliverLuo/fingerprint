@@ -1,0 +1,9 @@
+{
+  "model_name": "Mistral-7B",
+  "repo_id": "mistralai/Mistral-7B-v0.3",
+  "vocab_size": 32768,
+  "full_vocab_extracted": 32768,
+  "tokenizer_class": "TokenizersBackend",
+  "total_corpus_tokens": 67087,
+  "unique_corpus_tokens": 8980
+}
